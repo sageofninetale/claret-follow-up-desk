@@ -2,7 +2,7 @@
 
 The prototype reads a mailbox export and a CRM export. In production the same pipeline runs inside Claret's own Microsoft tenant.
 
-## 1. Reading mail: Microsoft Graph, read-only
+## 1. Reading mail: Microsoft Graph, read only
 - An Entra ID app registration with the application permission `Mail.Read` only. No send, no delete.
 - An Exchange application access policy limits the app to the 10 outreach mailboxes, not the whole tenant.
 - The loader in `lib/data.ts` already reads Graph message JSON (`conversationId`, `from.emailAddress`, `toRecipients`, `internetMessageHeaders`, `body`), so the switch is a change of source, not of format.
