@@ -1,4 +1,4 @@
-# Follow-up Desk: the outreach follow-up agent for Claret Capital
+# Follow-up Desk: the outreach follow up agent for Claret Capital
 
 ## The problem (and what it costs)
 Claret's 10 bankers email VC-backed companies from Outlook and track them in a CRM. Nothing tracks what happens after the first email: no flag when a follow-up is due, no list of unanswered threads, no shared view of who is talking to whom. That costs about half a day per person per week (roughly 5 banker-days every week across the team), plus missed follow-ups and the same company being contacted by two people.
