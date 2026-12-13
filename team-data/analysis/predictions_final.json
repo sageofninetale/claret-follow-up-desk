@@ -1,0 +1,2442 @@
+{
+ "AAQkAGI2uO2K7bEyHNdghue__DHwbqRQeMZjhaXH5_5QIWAG7lspkaTJ3YugH8_-=": {
+  "extracted": {
+   "meeting": "2026-12-29T14:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Kindra and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2J_kIpEZh0BUZ3NK-P8NaQN-wXpIVof2C--_6M6iFlyI2wM-P-RISpe_V=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Marek,",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2iuOFrYFmT1mBNqqf3eIN0BA8cxw0N6tfgAiup3X4YeP3awHh1np-4wdZ=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Wim,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI25XJxr9-qlbzupIpZeNlqnRMEmndW8_RmhO-hSdXUp0scT99NcFlt7uM4=": {
+  "extracted": {
+   "meeting": "2026-12-11T14:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Great, Friday 11 December at 14:00 works. Speak then.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2_-1IUHmiCRO-Dzij73erZLMRjjTJQtPGwLGahWwTN-e0YWrkHMTEx9Vg=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Lotte,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2pM_Y3x2M-4CRTS2K5-dq6ZwtkpX6vJ6pX5uj_MY5pLLpR9nrO5jXGpr4=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Sara,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2RGP8I7CRxnLimVeCes1ZBJkd4VKgyYcdygIH1a-_AqnTIse6qg3Fx_UC=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sounds interesting.",
+  "action": "reply",
+  "due_date": "2026-11-27"
+ },
+ "AAQkAGI24hwIdVtT0oDA1mPo3PFy_lepjQVBO_ossmyCGNTSKIOtQBXuU7dDcZOa=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Luca,",
+  "action": "follow_up",
+  "due_date": "2026-12-02"
+ },
+ "AAQkAGI2eR1EHGFOS-FtIMpvWThiBx3HVDyiQkvpfbitcw4svNfQLFqPzOc2_hGy=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to have a call.",
+  "action": "reply",
+  "due_date": "2026-11-25"
+ },
+ "AAQkAGI2ceMLaZxza_P2E-qc3azcEn7aVLt0wD1MZP6wVR49tQOo5G97RZDDRVe4=": {
+  "extracted": {
+   "revisit_date": "2027-01-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Interesting, but we've parked all financing conversations until Q1.",
+  "action": "park_until",
+  "due_date": "2027-01-01"
+ },
+ "AAQkAGI2xynqxV9TbGukdsnR4dDFgTm0v-Uc6FFBx1Zhf6BPbg8XaS-10_h9hFII=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Hugo,",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2c5AEE9JdUD5gitphQPe69WIoAJCa1sGxFUmJPggiREuC0dpRZIu6uDKQ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Leila,",
+  "action": "follow_up",
+  "due_date": "2026-12-21"
+ },
+ "AAQkAGI2qYOldjLTk3bKcOuN2WvIWIuUMof30XJdFW4R7tYh-0sGNANhSyLFpyJW=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Let me discuss with our CFO and come back to you with a few times next week.",
+  "action": "reply",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2dNBEypA14qGiufOSwfbIPejjk8K0DSfgYMrmMEKXbJTfTIU0gI_0cwAd=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Paula,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI21qy6-ivANmYHjJ1a43lAXSDVADttfdFmAkdC9IPfFO11-kAhH0_dJSfs=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI20r7cMfI8ofURLznQX9oACTrWx82KelNUVvyJYQlNOZgh95IW6ETbqY1A=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hi Freya,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2t_6QAfHNfeeaYaq07Vx0JZxkx69WvHBZbWYZ6BVWXUr8XCk9OP4iFyxd=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Ingrid,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2uqoY1xMpHYCISl2jpji5hf-7iu9DvClbyyCcw3c3yOqFKaatavgF0jXZ=": {
+  "extracted": {
+   "return_date": "2027-01-04"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "Out of office: back Monday 4 January.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-05"
+ },
+ "AAQkAGI2iC_2ZgAqSh1xjvUu5jeNsh8CHUqbMKdVlXa7G3BWoX3GQr_F2AKj3cOn=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI2pBXg2UkvWRM1yTYMe0BFRmB-eBGz6lMlAS3QOoZZf_BcAHqqJMCZvUpE=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Viktor,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2qd34E9nViDDcExoAQPp-l6idLyedX3AVC1bmvb0dz37jxT2_ruoXhAIy=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hi Mateo,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2I0mrYxIuKCqc1xZPT9Rieoj6aKEs2O-GR4Ly11y0vk_-M3ULHjfV3MS1=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Sebastian,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI22FyhtWqmBW5DXenX8QaIIahmhFpUI3eg0_Y9YzEk3yj0RldhZhLJoRHa=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S093"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Thanks, but we're well funded for now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2V7497xgrkQqI7_v2vm6H9ug_WDtA3_mniBQ4apqEsr9ORlV_YTUX6Xji=": {
+  "extracted": {
+   "meeting": "2026-12-07T16:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Olivia Mancini has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2So01ra5xnBuhicRR-vCHCqEPj4M2_tvrlQNmZ6qBkeUGRsYN5nfl_zQg=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We don't need anything at the moment.",
+  "action": "park_until",
+  "due_date": "2027-02-24"
+ },
+ "AAQkAGI22xGg77J698E-mPaPNx7GC-jwdv58gFgne1EXN8tJgxVBBLWwOM4nHWle=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Margot,",
+  "action": "follow_up",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI2DdQEgUodbWaHMdsbAQFnOSm3ftJr3YEj7vVuq7ryC_8JyyARVbE59hLn=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Amara Moreau",
+    "title": "COO",
+    "email": "amoreau@tessarabioworks.co"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Financing sits with our COO, Amara Moreau.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2RuMXI1HZkkLD1qINLqgK5sX45L_ELPE7ZY529w2IetNDDZm_EDdjLw-W=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-11-19"
+ },
+ "AAQkAGI2DbUwyP4HjVZmedHHnWLp8iVabX4cp4Oy-d2x0BRXZZ7-vChPjPMvOt6K=": {
+  "extracted": {
+   "bounced_address": "adiren.laurent@lumilyterra.ai"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to adiren.laurent@lumilyterra.ai couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2zK-SfNGMpVlbJtyb3Xnl-EGWOpAsarOdOG_5rKKM-SBdsXdQ2R4KHGDC=": {
+  "extracted": {
+   "bounced_address": "elnea@tamra.ai"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to elnea@tamra.ai couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2dUBgVzQqEdU8yhpaTmWHJpjxgCnWbQbjIky4Z3xi1qugReX5x6fvOX-x=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Anna Haddad",
+    "title": "VP Finance",
+    "email": "anna@valeotherapeutics.eu"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "I'm not the right person for this.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2TH1iLrlQz-6lsM89GqXwo1hGXX03eTvr13HzdeAvffwnCP-CkuLFRvxK=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but we're not interested in venture debt.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-09"
+ },
+ "AAQkAGI2Z28oNWN96MTLRYeiIbRp1XifPDG_4SRem_1T601qxlmzgV43GzAJQXds=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S062"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2kelPPF_WEom1N3_yF8azVBNVQjOQTMSJrDQqpKkRyn8hyTRKTunqWupE=": {
+  "extracted": {
+   "revisit_date": "2027-02-01",
+   "reactivation_signal": "S079"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not for now, I'm afraid.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2-A73hIBG_NzTiFNfyIyy_IGzTAW25j1DouMk9QBxaE_HOtHB1lvlx7Fb=": {
+  "extracted": {
+   "revisit_date": "2027-06-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not for now, I'm afraid.",
+  "action": "park_until",
+  "due_date": "2027-06-01"
+ },
+ "AAQkAGI2YRBm7In7Q5ai_9qRxaXdeNIeVK2t0qx9mx3TMNWlNlh1U9njnM38GKG5=": {
+  "extracted": {
+   "revisit_date": "2027-04-01",
+   "reactivation_signal": "S066"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We're mid-raise right now (Series C), so I'd rather revisit this in April once that's done.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2i_vMgNOtfmA3mQpTJjkQ3Lq57KAoFF32Cb6e3jrJ-T2WFAsAjVpC5dUp=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Thanks, but we're well funded for now.",
+  "action": "park_until",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2Kq6VHDKm2BeiF_5Asq6aNtq854o8wPZWVzf12UuvVQwY4irNtXePhdRj=": {
+  "extracted": {
+   "meeting": "2026-12-23T10:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Sanne Haddad has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2J3mKfL0b99GyBn7e7x9Zu7YUSFsNdPttO30_z4kg-ktwNW_vjJAi5PGG=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Jakob,",
+  "action": "follow_up",
+  "due_date": "2026-12-21"
+ },
+ "AAQkAGI2sbay4buaP8ZyoonkiuIzzwHkcOZv1qwCGnbCRAYbPuwK0gveVKK-GB6f=": {
+  "extracted": {
+   "return_date": "2027-01-07"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Thursday 7 January with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-08"
+ },
+ "AAQkAGI29cxqSU01oSW0Z56g0Csbu-akABjXnGY6qRqT0Kd1m-RMqb4deqpUsmO1=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Elena,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2xYA7nR0eaoLlv5ZCZ52nL1XHhsrOBsnp5CMjz-8_OwJT74NEW0RMz6zd=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Kofi,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2x47Iq64xCiIY80wKupXdA8-b5g9aMqQP6tc0Nsp7RJekzEbBspXMLUyZ=": {
+  "extracted": {
+   "return_date": "2026-12-30"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Wednesday 30 December with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2026-12-31"
+ },
+ "AAQkAGI2txrwry21yqqGkZbZKBpS4ch9kjumOnRyNeMMBQ1F8MlV7UMNMWSTJ5W9=": {
+  "extracted": {
+   "return_date": "2027-01-07"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "Hi, I'm currently on annual leave and will be back on 7 January.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-08"
+ },
+ "AAQkAGI21mTTT7w51dAQM2-gleusErKma4dAP4k1Ox1DHt9s4dVZQ8KUhkBEu4p0=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks for reaching out, but we'll pass.",
+  "action": "close_and_suppress",
+  "due_date": "2027-12-04"
+ },
+ "AAQkAGI2pO38VJ8wUunHK8gPH-19Yx0iXCGlpbue-CP6L9HTgNXQbVaZnZ0SIxkq=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Yes, happy to chat.",
+  "action": "reply",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI2E__TQDqevFfMZl2YTeOfYnGEWn8TiwV7E8N5_sH29mULrNhmJ0HxgbKx=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Gabriel,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2efjcn2M9uZmR1d-7FuuE-kuEA9bOVX1TS7s62ZBs1NTbwv6wG05NetHO=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Paula,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2vrIsgG2juvdKKQp5hZFbq-sJcfQsxjdalk0Ty-PFCKf9NN944ewzDUv_=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "We've looked at venture debt before and decided against it.",
+  "action": "close_and_suppress",
+  "due_date": "2027-12-02"
+ },
+ "AAQkAGI2PGa2JRLYGXcZN-ILABLdLLVNVDrmGEAo1TRUh1gGWRjPeDW0N7OcpXLB=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Ingrid,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2foj0N214kPY9CwdBHg_mKeJJAii-YPRsUs_fqX9p8EKIuuEuQ9mLyQ5Z=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI2ahTr3qRJjUp70ulwKCDzd87hoyINYcDiBsNllsEA25UPXKkTQ9cSFqur=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Henrik,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2Q2UKrbKIX4ZlqrirtwE028gULxpKI9df5x5Fcgc6hDV6vaCBz_yB3BAz=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Aleksander,",
+  "action": "follow_up",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI2bJgOKgA38WO-6_9WUZ5WVw1TFyHQItMNl4eedfcYbg3-Xj-teHXtGBIg=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Theo,",
+  "action": "follow_up",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI28J8E35QHON4o81X5eAidH5NauKiXf4gEyh26tjObl2r1Xw8w63EUMH7a=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We haven't used venture debt before but I'm open to it.",
+  "action": "reply",
+  "due_date": "2026-11-17"
+ },
+ "AAQkAGI2F7KS9VqdHUEcJk2WT_aBsznQCyQ2VmsCKp3TvXC2glNuLBlydxZXlv_9=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Nadia,",
+  "action": "follow_up",
+  "due_date": "2026-11-23"
+ },
+ "AAQkAGI2DGNOJrTUs5SnbicCPbc_lcEPky9YfPmydznOmICcTp5y6YiQRj6i8SBy=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-11-10"
+ },
+ "AAQkAGI2e1XsOT8QVNHXdgxkV8FaylgFlNZpAdY-FnO-5Sb9Jddfl8gvT-Thh3c-=": {
+  "extracted": {
+   "bounced_address": "t.richter@tirria.tech"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to t.richter@tirria.tech couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2Wl9QnA4lBeIWXGrgHaoAm_bWDzUW3_C16_BcuLa0XznZqdC5yqKL7sCX=": {
+  "extracted": {
+   "revisit_date": "2027-03-01",
+   "reactivation_signal": "S073"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not for now, I'm afraid.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2_gs4mslm4Dg6lqSuj_okaZgxyGjsm9a3jinLxGn9-Z1Yy3uR6xhPS_AL=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We haven't used venture debt before but I'm open to it.",
+  "action": "reply",
+  "due_date": "2026-10-19"
+ },
+ "AAQkAGI2FGOH8Z23f7XSBoQdH7ebPPXONzxdDwggKwEIQJ2aD9m7deuvLcelrOL-=": {
+  "extracted": {
+   "revisit_date": "2027-01-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We're mid-raise right now (Series B), so I'd rather revisit this in Q1 once that's done.",
+  "action": "park_until",
+  "due_date": "2027-01-01"
+ },
+ "AAQkAGI2QAsmw1p4gTd8UW9qLcI5wkas69gg53xr7rQ5k1k-UIGXsKakfYS4w55O=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We'll likely look at debt after our Series B, but that's a while away.",
+  "action": "park_until",
+  "due_date": "2027-01-07"
+ },
+ "AAQkAGI2x2lIE9A2BaM9BTzT9Py85gqxztgtkMYvsH31AA7KNa76EfwFFBpokdSC=": {
+  "extracted": {
+   "bounced_address": "pieter.strand@astervolt.co"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to pieter.strand@astervolt.co couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2W2ZPwrQTLx71fI6HlO83CtWxUsoDsCxEnHqTSLdunr_XguiwRyZ-edke=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Noor Varga",
+    "title": "CFO",
+    "email": "noor.varga@delaisterra.co"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "I'm not the right person for this.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2VACrv4pW8wE9-EmJX3oi8p2SWXfYwVi9HKLDUqsbaKg1c3EIyPWzKZz-=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Esme Silva",
+    "title": "CFO",
+    "email": "esme.silva@tessaumvolt.io"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Esme Silva, our CFO, handles all debt conversations.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2hK2leUvf42e3Zgn8fHWp_SIc1rVQPGq-ni2W2JtkBLaLXNh6zmhAYrf0=": {
+  "extracted": {
+   "revisit_date": "2027-02-01",
+   "reactivation_signal": "S041"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Appreciate it, but we're not looking at debt until after our Series B.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2gDWoNCtTumQXHqH9-5FG4BKiqGxDqpolw_S2pNEqkLuPV70OZsOITxLV=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Nadia,",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2O8TDW1w1R1ACAmdAhnsqnEfMMlTsTCnztJrKoGc1tDJq-h3EUD97pey9=": {
+  "extracted": {
+   "meeting": "2026-12-11T09:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Stefan has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI29IBT_aqPtGADV4MBJhfCsaWtmCTWsRmlzxldyJGPgL3h7QbXosXh5mlV=": {
+  "extracted": {
+   "return_date": "2026-12-30"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "Hi, I'm currently on annual leave and will be back on 30 December.",
+  "action": "retry_after_return",
+  "due_date": "2026-12-31"
+ },
+ "AAQkAGI2xuysZzR0Sxi2Csptf8c3QS1qhH2mxiN1vAoEQHMtgEsumy5fb9PzAuL1=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hey Ruth,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2WmFlZcLMLeRR5NpLJGxkBkXlqbq97HLzxmRrSA_307TyynuXsCbeILd2=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2N8gDt8A8T78o5EsmawpurhmA8rnbzKgce2mlaesYvR4VMesSBvS9jQf4=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Chiara,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2O6Epo_QOUJFbh0tymJ51IVCCef3WjTFhfBOie-7pDMWX_P-oweelcHc7=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Simone,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2QrDBZVngyVwe75BGRvJymDtZDSTspFnJgPxWbcDUNYKdpQkScah2YPMU=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hey Ben,",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI25aVXDWllHcQomwfZ5qEqAJwwawp5SP3_ahSnOs6-ySuggEStoxLI04N2=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Eva,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2NNzukzHlFFOyowxDVoh6gAALm08sAeh60UfxfK3ydOC42vDq7mun4peO=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.85,
+  "evidence": "Hey Sara,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2hiaatEr89QHgarkz2m8NaWvu8nOjds48NMdfZwCVfZmQrtbtrLPAmjjJ=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hi Ben,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2qf7fopgeYZHc0fC6uE5g59fUWzDCZsFSUxicjYk2L_sjAqIG5JbmwpAk=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Gabriel,",
+  "action": "follow_up",
+  "due_date": "2026-11-25"
+ },
+ "AAQkAGI2qqAyEIZ6wVv0SnPY1n0DoNbi_F7AQvHCxF-0rWWfUBULckfkdJyukBoS=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We've been meaning to look at venture debt.",
+  "action": "reply",
+  "due_date": "2026-11-18"
+ },
+ "AAQkAGI2Qj3MAfe6zObZpRBz8GQj2Qgo0homWlSzlFsExpPNhkSUraGmSRP3n7Dr=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Good timing, our CFO and I were just talking about runway.",
+  "action": "reply",
+  "due_date": "2026-11-17"
+ },
+ "AAQkAGI26xkpqPxHGJ9_Vr2gXr11J2lDr7OhSCOU9_ioECqnZ2Qrb-GSfuVsY-Ks=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Good timing, our CFO and I were just talking about runway.",
+  "action": "reply",
+  "due_date": "2026-11-12"
+ },
+ "AAQkAGI2HedgAXannU5K2tLZdO3UWKT_KGeYDcQQRU46qFmB6wYU5yoEIKcPYH02=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to have a call.",
+  "action": "reply",
+  "due_date": "2026-11-10"
+ },
+ "AAQkAGI2eWA8bJ7Dnord6z4O0NIRBSOm3UC5kICzlUaTJnfQBX1QS_Knt0VI8-BM=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-11-09"
+ },
+ "AAQkAGI279XpY5nvcxsghK9Exew29qrhIVVP5JmjTpsAVkFdZPsEJBNxKSVhAV95=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Ben Rossi",
+    "title": "Head of Finance",
+    "email": "ben.rossi@jaspon.co"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Best to talk to Ben Rossi, who joined recently as Head of Finance.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2tFZqCtgPH0rJl70gU_7LhHlZUufKwOd8abJQBos83qGH4siUCQnyznf_=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Thanks, but we're well funded for now.",
+  "action": "park_until",
+  "due_date": "2027-02-01"
+ },
+ "AAQkAGI2J_pxQoUDZu-b8z4Iue1Df9KGhSUfAC9BW3dB2YJXH-e2flgv2eMNkrLx=": {
+  "extracted": {
+   "revisit_date": "2027-01-01",
+   "reactivation_signal": "S063"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We're mid-raise right now (Series D), so I'd rather revisit this in Q1 once that's done.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2Wype57DIgRRm_Z_49qfZf8Q3HvxL-nOKJLFNSqFULIoSXxW6-u3CGfMq=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Sebastian,",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2TWmpzyDCQQb0soR122WCsjBUmmkRBQ2ORzTA0Wwzo5wn8YEj8DzhnCUk=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Could you send over a sample term sheet so I can share it with the board?",
+  "action": "reply",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2Zsif3lwNLPIdMaJt6IaQrI0dEaN8wCzJDK3NKL_WyyfT3cICfD3rl17m=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Dear Ines,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2n9GUMrqhnpc8GWhLxhbhUwbvIMX-poiWwSS6eT7iPpecBkMHESw8ao_3=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Mei,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2342B2p9L5-3oS62q5vbtb22ZIDxtbtotReiCjP1oLU0ex1Umoz7QjyHJ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Nikolai,",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI2Fyd9Y0NmpWbK-vrydttk2IEL2EeSbt5u48P9XsWDIUrSo3qu8NYvD7Zp=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI2CYBuatMnqFdT66X5qKLa2bV1amfPLeInPBpIx0RKhj3ccZuNIjumd-8R=": {
+  "extracted": {
+   "meeting": "2026-12-07T10:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Brynum Shield and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2QlD5lx-SRP-xljKg3NY96sGxfHZKuOJ6HwqDWH1_XS0BgWjYzr2hziPY=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Kofi,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2xbHG6KF1Y_69b7hYB-qQnpqm9ly5qLp_C2SzZbn2DqfhilVeD1PteeHi=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Fiona,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2qTIUbmk3aaDhdqPDSGoiGCE-6F5XSejI_vWrrN9ZAnTjzE1zNq9c4HIQ=": {
+  "extracted": {
+   "meeting": "2026-12-10T09:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Karim has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI227PJL-2Uj6aal4f2UkI9GCMtC9cU7UVaYHBmbcaig0NXCwiLP8nOfr8a=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Hanna,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2saeRjiPwJyqjusWHBP2XNg_uUZf42srTexD2cw9LfUvPJYEuPio_yqC5=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Let me discuss with our CFO and come back to you with a few times next week.",
+  "action": "reply",
+  "due_date": "2026-12-01"
+ },
+ "AAQkAGI2q1KvNsSkq2oTfwWZ1svyYsUqc0RuwLzLSfy8_9_LjE8veI2Xz9jdsUrA=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Dear Rosa,",
+  "action": "follow_up",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI22tDqT-YtfdTgYIbeJooImSqKES6sKLuLPw9kH61Q9Y6e8biiI5M0NaPt=": {
+  "extracted": {
+   "meeting": "2026-11-30T15:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Sanne has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2PM7EiNUF7YlNklA5wwt3xeMgpIVOXHnRDSsIugSYQATw-Rg-CaFiak9L=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.85,
+  "evidence": "Dear Oskar,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2OrYyEaQqO9yobHLuJolIjTbpps7oJr5tio65xhaji5M16ugYe7yy8Cl_=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-11-26"
+ },
+ "AAQkAGI2j7LE4mAWy4SeBH47MH4z6Cshgwj7mTeLiueHrDdS-lhxp6vDbMHRhCnr=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Dear Chiara,",
+  "action": "follow_up",
+  "due_date": "2026-12-02"
+ },
+ "AAQkAGI2r0oAFTw34_1tP7KXBN5xAQK6FW3VRWKiHtGR0eFxYdlvaWxkBaOJfxa-=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Dear Lena,",
+  "action": "follow_up",
+  "due_date": "2026-11-30"
+ },
+ "AAQkAGI2vRyFT2TS9jq6fwiDqIJnY3Hg36xCiSkH_E4AeT0m-tSMNW32pbbl36ke=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Beatriz,",
+  "action": "follow_up",
+  "due_date": "2026-11-26"
+ },
+ "AAQkAGI2518Xf8gzH7Lys5T6H3b_bQc-0267qwoN3wBONZDa4XZ1Kw49U_czp1fd=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Lotte,",
+  "action": "follow_up",
+  "due_date": "2026-11-25"
+ },
+ "AAQkAGI2alpBbtJ96YlE13fqAiT4bYF7bEY7EOAUfOw36g_2rlP9Vp9mmh2XDpva=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-11-13"
+ },
+ "AAQkAGI2NXOlnmgvDNxJhi72COed6X_xNDNyjngdDkcXwX6ndf6Kd0fDFXjm1BjW=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Yes, happy to chat.",
+  "action": "reply",
+  "due_date": "2026-11-13"
+ },
+ "AAQkAGI2ny0Aonq1dTyk8dp3efzKouLdfrImn6H6LRjv896lpcKP7qIexSrf4wOX=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Could you send over a sample term sheet so I can share it with the board?",
+  "action": "reply",
+  "due_date": "2026-11-11"
+ },
+ "AAQkAGI2-sE0g8d0PoB0a9ied7BNf6P1uGTZciKLoNWRTe0Fu4LnvOP48g1tZ7ry=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Could you send over a sample term sheet so I can share it with the board?",
+  "action": "reply",
+  "due_date": "2026-11-10"
+ },
+ "AAQkAGI2mRaPAlml6CPRc9c1g9VlHnSvT-PHGtKJvt_xod8thHopNtkb71rjYSdW=": {
+  "extracted": {
+   "meeting": "2026-11-16T11:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Bruno Osei has accepted this meeting.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI272fDGtZ6OWiL3eJlCTOKmabHiP4RWDioge3OO0frG_i-aJxQzVTocPx3=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Bruno Osei",
+    "title": "Finance Director",
+    "email": "bruno.osei@umbrexcover.tech"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "I'm not the right person for this.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2thYHplK6-k5W9N_w3v6ftDcsM63SMGBfTKp_jWrBFUweOSPAv2nC1ugL=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S085"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2nJLFUSKjhQhM4gTcqgPKfVPtg_ZVoyFYU0rfLSJob-KaqLXBpHihIwIS=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Pieter Halvorsen",
+    "title": "VP Finance",
+    "email": "pieter.halvorsen@flintonassure.io"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Hi, I've moved roles internally.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2htXazPaoGhOFl90U7OvmMCIPiM_PfI52P5_GVU1g9q5uPk4VJ_bRCIu9=": {
+  "extracted": {
+   "revisit_date": "2027-03-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We're mid-raise right now (Series C), so I'd rather revisit this in March once that's done.",
+  "action": "park_until",
+  "due_date": "2027-03-01"
+ },
+ "AAQkAGI2tKDci5e5DQsCA3AUgTGbYVOm8YKxMfJpZ2KPfvfUfdCSYfZ8nwysxPrW=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but this isn't something we'll consider.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-02"
+ },
+ "AAQkAGI2A1LNVp_ECN2qkH0Qf2_8SKXa_9QvTlWs7MU6-6DzO-THcFoerxZ43sjB=": {
+  "extracted": {
+   "return_date": "2027-01-13"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I'm away travelling and will return on 13/01/2027.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-14"
+ },
+ "AAQkAGI24ZqIRqBXoEj7Gt_07DBeYylcd2WkBTHMjl0vpsLWLLBCPaXZSBuPChvi=": {
+  "extracted": {
+   "return_date": "2027-01-13"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Wednesday 13 January with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-14"
+ },
+ "AAQkAGI2csNwLPpWzq26jzaUCCccuYXf7_69e-FVuUjzuXhbpktcu9GBduq2OwEG=": {
+  "extracted": {
+   "meeting": "2026-12-14T15:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Perfect, see you Monday 14 December at 15:00.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2TZPTUE04aAVSzF_-tM3txbSGSB41mV6L7GxTRk62leZbuWkh0Snd7EhZ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Callum,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2pGTsyKijqhbKGiZuTcTi5wbCPMNilJHYXf8XptghxhkBRWYD4ZKHnfx_=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Camille,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2RfDRjNe756WK92OZaIDX1DuM0upROgkclLv1Lm5vyp1gMb_vGS_QTkT7=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Luca,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2Y5FxPOiMa8fDJ34xAqC0m4mZGvgivAHatGBQzBudStQvZatXWl-zkNMK=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "What information would you need from us to give an indicative offer?",
+  "action": "reply",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2rlPlRX__3pg_OchnmSrGDEkuXp2hFopUnrkcmlSzfwMVOJpU-v_p9D5y=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.85,
+  "evidence": "Hello Ingrid,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2934zSag7HO2oSjpu_95iDnNs3IvDu7e4xAwEkyLytya2JE2ZAakPO-Tq=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Nikolai,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2cIgAHJhPYXh0tS9pSvoAneL3yIsEi7PDC33Zyjl2NMwOyIcxJPtUQtjo=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Daan,",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2KZOfr9dighRCVdjl49naLBDj0__Gzlek7f0fEBsjOUKrN47-0vy4cwXO=": {
+  "extracted": {
+   "meeting": "2026-12-07T15:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Pinear Motion and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2Wjpm_vL8HWkM8rmsXZDGugfUXbzCyS40czoHD_QVkXc6Dl2HLcb7aRwB=": {
+  "extracted": {
+   "meeting": "2026-12-11T16:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Xelly and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2IHmbH4_LvDuquNYFKwuqB4GulPqYszC9vp4b0v-aRuU2AdH4JQsD1B23=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Luca Romano",
+    "title": "VP Finance",
+    "email": "luca.romano@halcamachines.io"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Best to talk to Luca Romano, who joined recently as VP Finance.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI27-fLkiS1qIeOeaMfBV5NYmshUlduymXi-Gev7GguzTFjVZ3n6doGkX95=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "We've looked at venture debt before and decided against it.",
+  "action": "close_and_suppress",
+  "due_date": "2027-12-02"
+ },
+ "AAQkAGI2gJuNKedlBLLi6ATCoNPVGOwFvMkKDGmGICkwcSXt9lpbXTUm8L8F9Of7=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Aleksander,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2nHoielvXnuwuemncAQmYJz7VWbCqG0icJ-WQDdGowOehf5vNPcd-IxFE=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Clara,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI20h3NctEG_mKmXMc78qqonUbd96BZvRe3XWZkbN7bgBmHAqqCXV86D_LL=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Lotte,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2XII58mUfHvZT5xzLOYX5fFjz7xIHQDKn_CiJJUbvtgHkwBiFxPAl2gp2=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Dalia,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2TW__nO93fSoqMUXEFhb5hX22VYXbEiWE9vvaWvawyhugI3jNL2pCzWXd=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Sebastian,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2jbqxNfsmE4_S8kkJktERWEatLTphxvFzxyGnWo2NaIi2yqawwlRpDIsA=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-12-01"
+ },
+ "AAQkAGI2J-IAr3VzqkvxCziimxqPyk3zVCm4ovSc2Ce4d3nql4vW37kQliY0_oWk=": {
+  "extracted": {
+   "meeting": "2026-11-30T16:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Booked in via the link for Monday 30 November at 16:00.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI23z70A6ONbRA9bYr1k6rJAgfc5XkwuWNcdmnLAJwgrFb6SzFa380kyApj=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We haven't used venture debt before but I'm open to it.",
+  "action": "reply",
+  "due_date": "2026-11-30"
+ },
+ "AAQkAGI2qMqdu9A9-dYq_sZEvDN19nZsoG8O7PRVmzilCMNce6Z3nfAY8xkZsqgf=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Nils,",
+  "action": "follow_up",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI2IG3BQ7V1v1UCgLiXaRn1xl4uNcSaloVWSeI-PLmCfylj007oxv6SFOs1=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-11-27"
+ },
+ "AAQkAGI2p_B_cGOPE8h2cQ49M-4HmlBCzgiOONW5IxEpvNrDtCK84q8Do2GFjPj7=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We've been meaning to look at venture debt.",
+  "action": "reply",
+  "due_date": "2026-11-24"
+ },
+ "AAQkAGI2lsj-7kLL490XR4zHfmyap47UK7NyK9wEloIm-1oL7hOclwbD1ncPzxuR=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "We've looked at venture debt before and decided against it.",
+  "action": "close_and_suppress",
+  "due_date": "2027-11-20"
+ },
+ "AAQkAGI2AXToSTPzuRQPMgRgaa_S1T7tOLKQyRHA-NVE7pmkYKSXj6XG0uuIjD3h=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hello Arjun,",
+  "action": "follow_up",
+  "due_date": "2026-11-27"
+ },
+ "AAQkAGI26TGHhQX9qyb410B0L-x_mOJUmX4SkEC5zIrX7X2p-ScfrPOEHRmRjHtN=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "What information would you need from us to give an indicative offer?",
+  "action": "reply",
+  "due_date": "2026-11-19"
+ },
+ "AAQkAGI2izxd4vTQ4ziRogKV4x67oERC5kBBcAbZ5eyRBYhDK1g6thHPJT5qufu3=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hello Mikkel,",
+  "action": "follow_up",
+  "due_date": "2026-11-25"
+ },
+ "AAQkAGI2gMXeRRunWBiORbyzSwtz35U-ql8BIM9Sx-GTmerc9vf7MrwMe2ayE3Ts=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-11-13"
+ },
+ "AAQkAGI2Dr0d-Zby_8-jC3rCljGn1gh03bQVUVpevCGlUOHJPjnD6IirBzzY463X=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Yes, happy to chat.",
+  "action": "reply",
+  "due_date": "2026-11-12"
+ },
+ "AAQkAGI22frDxrelELeAhXKpFS5oJsi2k0I9VLipsagk8mKdfy7PHKGEmSpUtbTJ=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks for reaching out, but we'll pass.",
+  "action": "close_and_suppress",
+  "due_date": "2027-11-06"
+ },
+ "AAQkAGI2CijqURcQoaeuj6nCdBpfD8OeojB1FeoxQKT8dxYbaWCq1p506_juFt2s=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Not for us, thanks.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-09"
+ },
+ "AAQkAGI2u0n0fDP9qGlCuGJADLNMXPDu9P5EImlvIsYp6vsCOV0ciYY3UFN2zLU4=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We don't need anything at the moment.",
+  "action": "park_until",
+  "due_date": "2027-01-06"
+ },
+ "AAQkAGI2a2HmEdJeyB6DSRp_KJ7XSD0GfEybtQ7V-RsdZEs71-O4Y9gG-kF5OkM8=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Appreciate the outreach, but we signed a debt facility with another lender last month, so we're covered.",
+  "action": "close_and_suppress",
+  "due_date": "2027-09-24"
+ },
+ "AAQkAGI2EgmOMtuskPk2N9OuyczqK-9Kxde45FK0Dd-QqQISRG-NcHU80g-d5mP5=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S091"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We don't need anything at the moment.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI22Kud_r6JYa_pIBarFhgS9uceeH1ggF5yHDpmwvRp69dD89BcKhm4lh_Z=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Omar!",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI2qyoUFflbXRCn0YDh_paHIek_OBsD4aWWoAiXUVU-gjFMKSMPjCOGvol8=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Dalia,",
+  "action": "follow_up",
+  "due_date": "2026-12-22"
+ },
+ "AAQkAGI22qYaG0qPDusWxd2Vr8Ti9K8sV6qF3MufBCtb6vXIar-fdxenxkBJD84S=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Elif!",
+  "action": "follow_up",
+  "due_date": "2026-12-21"
+ },
+ "AAQkAGI21tA5QeAxF-wezVgS3zJdgI_ENUkGcGldl9HUv34Qdad4GgHd-O54X6tI=": {
+  "extracted": {
+   "meeting": "2026-12-17T10:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Junis Pets and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2Tg1VKmmtUK2dpjdUY82X2Fuz4vjNnjuDHsm5iNZn3o-WtG0lQ3QisIxw=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Tobias,",
+  "action": "follow_up",
+  "due_date": "2026-12-18"
+ },
+ "AAQkAGI2Tp4sAG5Xsk5i9ASzVkcv6ROVudguZfPJ8VEM-Lgtunaj4wRjaaZQ0pWQ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Adrien!",
+  "action": "follow_up",
+  "due_date": "2026-12-16"
+ },
+ "AAQkAGI2OIGCr8fr3lo_9ArFY1EWecIFFovLAlOKNLZq3yhxYYRLEV0FoJKymmmD=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to have a call.",
+  "action": "reply",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2JKRNwY0XrywjAE0phF1KPv6ij_x0DlvdmvynVG9PYZhlG3TqHuXKnNcm=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Tobias!",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI2dooJdteoQUpkT33nLHnvw3ZAq5FUP8heAgDwf0_TSwxbAyqYj4bdX1Iy=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Luca,",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI20BHB4qfXRfhdtnWmKlE4w9hSO1o5ZwI7Py83TfLE_EedrX1jF1V0iR5k=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Clara,",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI2mDUoMrZ-1hZNBrZebs8gq4J0Pv6UXNcYWfoHJYTkE1UEz_tR53BK1voK=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Theo,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2Sd3dLHxPtqEVov65B70EhX8GPGQ_KivQVuCFpZK03c5jCW3vpPDefMOr=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Julien!",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2dM0LgUnobt-9h4dnLkmeapoCvq6qpZtEv2Cm9absobqyPtQa8ccjX20l=": {
+  "extracted": {
+   "return_date": "2026-12-14"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Monday 14 December with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI2ApneN3fL_67ThruXqZT8VnGn6jN6eRTOHflslsKPlk_VmPHG5mDmV_jp=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Chiara!",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2IiUhQevQw1Qtt7hqtwLRfIgtfqqvXc8eInmNi3zKETvD2Yw7EhKghDtU=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.85,
+  "evidence": "Hi Agnieszka!",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2TO_G2CYMyQ1dSUh4Of54Z03iv8jiFqFiR3DQJ6lEU-ZtVzKh-vRaAWJ2=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Felix,",
+  "action": "follow_up",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI2chdsB9b-kXy9M4JwNDVmZystJjxKyw390-XWL6kPeKZWeQ4H1t1Zab20=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Tobias Mensah",
+    "title": "Finance Director",
+    "email": "tobias.mensah@sylvexmarket.eu"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Hi, I've moved roles internally.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI280et3WqZIFAv7S8NUrJ2thaccBtaM9yHI0Y_nZJ1vbwWtKKBGPrasUBW=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hi Yara!",
+  "action": "follow_up",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI2uK2ivGH2sSSoxllMdZyiIJRsKtlArSQc7IvNw7qWY9ThgonTbVIFqGzC=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hello Jonas,",
+  "action": "follow_up",
+  "due_date": "2026-12-02"
+ },
+ "AAQkAGI2kMoGMAcAO2v2z76GPxNt4a6YiT2KZV-VtSijnXEbAlhOMxY4LFWpsNrl=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but we're not interested in venture debt.",
+  "action": "close_and_suppress",
+  "due_date": "2027-11-16"
+ },
+ "AAQkAGI2LI7wbKo7DOmeECnTuVYO_uYDpfoSr7PNy24sGZrFLgVJHuCYZXSqUMV6=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Gabriel!",
+  "action": "follow_up",
+  "due_date": "2026-11-24"
+ },
+ "AAQkAGI2A4GKYxShNZd5qb1NKZ605oy8jwcQ8FdafExRPBg-4vlLTSXY0CphYLw0=": {
+  "extracted": {
+   "meeting": "2026-11-16T09:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Hespon Wear and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2trc7uCXVRe84k8Fa03tUBu7mVdHFmB1JFJV6OhZ5ZFKw-ph7tiWnODW-=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Elena Kaur",
+    "title": "CFO",
+    "email": "elena.kaur@hesponwear.com"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "I'm not the right person for this.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2TUoSev5r-H9tbLgVvHAloUzORnwBGHYX-OJqaMenEHx3Ao0epRqbWsnh=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but this isn't something we'll consider.",
+  "action": "close_and_suppress",
+  "due_date": "2027-11-05"
+ },
+ "AAQkAGI20uqDHyBNDQtpbdu2uRDSQfkQ07g9Pj9NCihb0561JoZJgqx3YdtHY_7F=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Appreciate the outreach, but we signed a debt facility with another lender last month, so we're covered.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-29"
+ },
+ "AAQkAGI2aiiorzlKFW7Ycq43TGV1jmVFSru8t80wOm7ph4RdpS1HpI2vRS-sgp1B=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "We've looked at venture debt before and decided against it.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-15"
+ },
+ "AAQkAGI2zHGQvhdfj1myNN2SNVA7vQFluSXyz3WDco38eYa72uq00D39cZN5I3ck=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We'll likely look at debt after our Series C, but that's a while away.",
+  "action": "park_until",
+  "due_date": "2027-01-06"
+ },
+ "AAQkAGI2gzbnKonuf9kTofGht9Hv_5O-Q4YQJM5Ktrssk0DjGDuwNIUVGDoHRS-a=": {
+  "extracted": {
+   "revisit_date": null
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "park_until",
+  "due_date": "2027-01-02"
+ },
+ "AAQkAGI2mR9_dp8eDgMdgFSx82ODf9tnevVVMcSPXdJqd12ODeyrfFBb9Rbf5saO=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S084"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2yUAIs4q6uBnGYYQruNtH82fvW8P85wptFbUnRMXzpvnfmSDJA5HeC5r4=": {
+  "extracted": {
+   "return_date": "2026-12-31"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Thursday 31 December with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2027-01-04"
+ },
+ "AAQkAGI2_PW3X5kqRdm2FySyTIsCujBwhl1rewoyCs_HdibFi1DmZfzWHqunTfiY=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Diego,",
+  "action": "follow_up",
+  "due_date": "2026-12-18"
+ },
+ "AAQkAGI2Ehl9RRaeYhIqCQWZRNr3ceBBwlT5fjQ36croH1pE9KZ4JeuVQFBngfqk=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Ayesha,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2riywDhBb4MBPrwxmmnnUJH9CiRLDuNodRNzoLhiH5NHTzc2mz0LS8reE=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Dear Hugo,",
+  "action": "follow_up",
+  "due_date": "2026-12-17"
+ },
+ "AAQkAGI2nWiZkd9iP50bz69d9EPo3Bc9JUWZ8jUsuWWyshtMP3Oy-n3UG3DGdLaj=": {
+  "extracted": {
+   "meeting": "2026-12-15T14:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Kindly and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2iNgWff8yFeqKzoUVK_Zr3VYnCri54nOyrHvPyJy3u_c65V8pWU2Bh5XK=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI2adC0MAKE8Lz34r8RODehxjfcedsT-EtxEDEwfNY62OWnCrQwLF_YIJ5v=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Elif,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2dLB5EFuDwzh-As4hrSFtTEJPiAVB4gDKSkvalSNaV4BvlPVZwB0aNLuV=": {
+  "extracted": {
+   "bounced_address": "ncastillo@flintenassure.io"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to ncastillo@flintenassure.io couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI23jHu1GkZwQBAcFfxbirgE1rVo4VfjOcGNVxNPf1c2rLGTJepPqRtqZT9=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Jonas,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2pscntRoqy3htZ98vWYiEVspj8QXfcAIeLBAoa5dIldAUTe9pvTPrYRUN=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Julien,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2kdnPGxdYXs2IQnBVpaanJLIuTL6-dDXgNHjRF0DJjHvmPFxnQ3vcPAGg=": {
+  "extracted": {
+   "meeting": "2026-12-04T11:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Booked in via the link for Friday 4 December at 11:30.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2slwl0h5WY-srbbTeaz_neDFk75xoB1bfz0xoL9whsze01A2YeUQ8JNNg=": {
+  "extracted": {
+   "meeting": "2026-12-01T11:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Confirmed for Tuesday 1 December at 11:00, thanks.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2zNBZv7fENWQcBX-bLlG3_YBknfwR-ed2Xddb9tTek_0v2Jt-fKQpNcLp=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Harriet,",
+  "action": "follow_up",
+  "due_date": "2026-11-27"
+ },
+ "AAQkAGI2jaOK2DXj8G-8ycz0vvqkjor7uRFe1bQU_fawOHKVb1uEmg_s5QzavSDv=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-11-20"
+ },
+ "AAQkAGI2yzvJm_VVbr0zYZtoyGvVbZlKaSrGnKWsWrMzuferBPb7AwnCa-RN3fQj=": {
+  "extracted": {
+   "bounced_address": "viktor.romano@ferriamed.tech"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to viktor.romano@ferriamed.tech couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2asUvbwYzrzKI7ZEZqxDvFsnPrDTwOKWT9wLG0ZZkKj2aBY5q7AXasMEt=": {
+  "extracted": {
+   "revisit_date": "2027-05-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not for now, I'm afraid.",
+  "action": "park_until",
+  "due_date": "2027-05-01"
+ },
+ "AAQkAGI2k1vIePgjvNs3vPi_Dyt41BsmduoTowr1cVVIzB3riKmgt08pAmvx7Em4=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-11-10"
+ },
+ "AAQkAGI2D5erq105lZ9R-J6IF52FogIlj4Xi94EjOwWvNxYxngsdL8Qw5k3wcVS0=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S080"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2XuiT-yj4xhZ5Dl3QL4N5lbb9N7PfaKAvddcug5y4FfrCljL8Ccq9dpM4=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S060"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "We'll likely look at debt after our Series C, but that's a while away.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2-FB4S0niFykLYvonm_NR0pXRg-xPCcY8_GrZRnwKKIUqQvWYuvAnUkOr=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "We've looked at venture debt before and decided against it.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-13"
+ },
+ "AAQkAGI2q1BW__00f9jUiNN55rI2yRPaKckfPD7VxIckyhY89S2IuXIdpeFhv3k-=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Emeka,",
+  "action": "follow_up",
+  "due_date": "2026-10-13"
+ },
+ "AAQkAGI2nXndFmLXpKfw5jAKW5PcT_q0Uqi-EVk4nCVjyQuI4K9vMlBsfBDFtZ-d=": {
+  "extracted": {
+   "revisit_date": null,
+   "reactivation_signal": "S088"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Not a priority for us right now.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2wUKw1LaFWay2weUen7Ru6PMNfLMJp3o375Ie4R6VHWyKhrwGJY2v8S4G=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Emeka Fischer",
+    "title": "CFO",
+    "email": "emeka.fischer@lyro.com"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Emeka Fischer, our CFO, handles all debt conversations.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2O4MEx4PJKhOoCIF-UTBor1CTTlI727kScnSyJOf6x3Ut4m72J5mZit_Y=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Not for us, thanks.",
+  "action": "close_and_suppress",
+  "due_date": "2027-09-10"
+ },
+ "AAQkAGI2Gdv_jOuVfPJYeAyHEwC_yER9hueER3UVQZ7KGMVR-hrKxrJirHFBuzBu=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Could you send over a sample term sheet so I can share it with the board?",
+  "action": "reply",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2zH9p-uQ0KdQmotmeLNuyrmtKN8nveT9Rh5iZ8nVrt3gf8btcR9GtfbVq=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Agnieszka,",
+  "action": "follow_up",
+  "due_date": "2026-12-18"
+ },
+ "AAQkAGI2u0Ta5SAm827KmVMZMNN1k9Zwr9e_gLWh8MOCKTEKThVEn3Blp-UOeLcM=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Henrik,",
+  "action": "follow_up",
+  "due_date": "2026-12-18"
+ },
+ "AAQkAGI2WtVZ-Q_xNow9BixZFqY7glv8kIzy0WGAi8A66t8mEoG_A3lXe7KV_Miv=": {
+  "extracted": {
+   "touches": 3
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.85,
+  "evidence": "Hi Elif,",
+  "action": "close_or_try_other_contact",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2EHcLRfY2ZYnry5o8v0Ejwcp3XTgMrrBvjeYWr_Ogb5hDhehJDO9x9WUA=": {
+  "extracted": {
+   "meeting": "2026-12-09T14:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Wednesday 9 December at 14:30 is good for me.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2C-DNszaGC6zHqPmdvksYWz3Jn4aDmT5f6lshjwdg16NWrPv9OZ-g5LJg=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI2oe7vJnMI4mv4CqtBZt1SkLlNQT_JBMiqIabPMoxCbMc2Dhqqoir9i9Dz=": {
+  "extracted": {
+   "meeting": "2026-12-08T14:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Perfect, see you Tuesday 8 December at 14:00.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2Z8TsFrr7s-NFpBcoYpr5P56zTzqVUt47ts9DyrJUwEhYKrrY0YDXwSFu=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "We've been meaning to look at venture debt.",
+  "action": "reply",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI2NeQvH2jDZC04doPwlEyvzkyhd2tQ88WqecXGMeJpKYjrh8RV4ciRBGlZ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Wim,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2qwrK2hbncN5w8yW1bYrjTrfjtx8FsQdsZhY2IcUBtMQkyKHGiNZRAGLt=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Jonas,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2hduPSJqjfmlDBWlli4RK8vvBlzKrX-TNhglyVG8JGrSmOivWID78F1nh=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Jonas,",
+  "action": "follow_up",
+  "due_date": "2026-12-14"
+ },
+ "AAQkAGI2dm7tSkOQQHncoDXoQB_2WkSCjc_OAYk15bFJ3aGJP4TKFUmxkTrHdLCh=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Nils,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI2enA5WZJc-a3j8krwRtT71HaOwQDp81-3LJWvfu0y4UBTu8kjA8xwGuLh=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Beatriz,",
+  "action": "follow_up",
+  "due_date": "2026-12-11"
+ },
+ "AAQkAGI22tQ2XRQQ67K2kyASW3beEnQZpP7C0ay9ux8bg5higsr1UZV7dLeXNc-c=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Viktor,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI2RHoN9QtzYGfGwPq5GDuzPN-XHrBGBTEeFyi9v5SSUNJb-D57cOo8U17F=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.6,
+  "evidence": "Hi Sebastian,",
+  "action": "follow_up",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI2HbQdcZKl43ijWGs5pECxZSns6YsI7YGsbicEjjD5nggcK1NQ4Z3XOLow=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Matteo,",
+  "action": "follow_up",
+  "due_date": "2026-12-08"
+ },
+ "AAQkAGI28vLi2UY-LWSRlNw-4E814g2JJhkryko8cgU9lkyx_yG-Nkk0Hh8eUHwJ=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Sebastian,",
+  "action": "follow_up",
+  "due_date": "2026-12-07"
+ },
+ "AAQkAGI24ra6kafVZe6nx9JTBRhxZ7bhOlTtcFl8ZnXusm-ul5bR4o5LWYvOuKhi=": {
+  "extracted": {
+   "meeting": "2026-11-30T11:30"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.97,
+  "evidence": "Intro call: Vernio and Ashbrook Growth Capital",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2fCC1YiXJVPfxNBTLu2bvqMV42EbdueOy4v23SNvxwUyOKz5MotzzkT7h=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Sure, let's talk.",
+  "action": "reply",
+  "due_date": "2026-11-26"
+ },
+ "AAQkAGI2x-aVHokAAfStCubOVjpRQwtKY_4omLsGCKPr-5bwjX1kxthN0BDKrAPk=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Happy to learn more.",
+  "action": "reply",
+  "due_date": "2026-11-24"
+ },
+ "AAQkAGI26n3CWVsnpFxhZuO9XuDAFjGZt8yyHSURd_AdbNt5DvUZM5gATLU0Jr4d=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Could you send over a sample term sheet so I can share it with the board?",
+  "action": "reply",
+  "due_date": "2026-11-11"
+ },
+ "AAQkAGI2YvpHhJkPqM2NbalekkzckjVjbeLN4Q2xcv1fCn8B6kWQMMA0mnJud3PV=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Aleksander,",
+  "action": "follow_up",
+  "due_date": "2026-11-11"
+ },
+ "AAQkAGI2Xd2_22rfuY3Rez1ckQWE_gwsizfHOgrtKiIl0uQcV7_qUbK0iHrDdql8=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Aisha,",
+  "action": "follow_up",
+  "due_date": "2026-11-11"
+ },
+ "AAQkAGI2yMnSOnBv28pVAFGXSirkA8CLPgVfikgXEb2WxB8_RaBK8LEdPMOacU2r=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Yara,",
+  "action": "follow_up",
+  "due_date": "2026-11-05"
+ },
+ "AAQkAGI29t3DKcHgkgmOnG1QvlHKwy95p3YOf90VxNz_0mxlP8WIOe83jLMHEaO_=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but this isn't something we'll consider.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-22"
+ },
+ "AAQkAGI20M4tORMKBIuCdvwHTeHxbXqQv5TPZ7UcRNmjsCWhJa3UU0vyMzNLyHf1=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Yara Castillo",
+    "title": "Head of Finance",
+    "email": "yara.castillo@wylissystems.io"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "I'm not the right person for this.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI28Jn6B6tBiecr6ZlJGtXAUI_U9wYPLcbQ5Y6kOspJsg13ilPJ77a5cGYy=": {
+  "extracted": {
+   "revisit_date": "2027-01-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Appreciate it, but we're not looking at debt until after our Series B.",
+  "action": "park_until",
+  "due_date": "2027-01-01"
+ },
+ "AAQkAGI2cMMnmBeMraS1wp4sO_ZneD47hHAP-yCyvQup-o1Bv0-dghWakJQm9dfy=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but this isn't something we'll consider.",
+  "action": "close_and_suppress",
+  "due_date": "2027-09-15"
+ },
+ "AAQkAGI2sbqcMB51W0J-peU5-eHGylY2pTO9tadJ8dQYwgnriP6LPZOLjBAswM34=": {
+  "extracted": {
+   "return_date": "2026-12-22"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I am out of the office until Tuesday 22 December with limited access to email.",
+  "action": "retry_after_return",
+  "due_date": "2026-12-23"
+ },
+ "AAQkAGI2c-JKPfPoDIh9n-dPtCjB8IVfR07EUGGY9VpAQQ7BztoENnNoPaKfgeL4=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Hi Sanne,",
+  "action": "follow_up",
+  "due_date": "2026-12-21"
+ },
+ "AAQkAGI2PAvF00Z4Hu6B7xcUhpsLKu341TYbYWJ-uJmAYJwJhcxAClpeHxW4s3ug=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Good morning Ingrid,",
+  "action": "follow_up",
+  "due_date": "2026-12-15"
+ },
+ "AAQkAGI2N440OyO5U5SJYonJt1fNamvolLs96BaDC9Gsuk9ynIkgffz3uJ8kcnxM=": {
+  "extracted": {
+   "meeting": "2026-12-07T14:00"
+  },
+  "status": "meeting_booked",
+  "confidence": 0.88,
+  "evidence": "Thanks, I've grabbed a slot through your booking link for Monday 7 December at 14:00.",
+  "action": "update_crm_stage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI26iwToVza3DQ4YQpepsl8KZGkpZtwkJJxLYtDuFKGAO7fsRb8MFz_ipNe=": {
+  "extracted": {
+   "return_date": "2026-12-07"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.93,
+  "evidence": "I'm away travelling and will return on 07/12/2026.",
+  "action": "retry_after_return",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2YZ_UzSwQcwQ7tiTBRUVvAUnW_d1k7uzHv_TyEENmcIrGYVJY2tvuIn6R=": {
+  "extracted": {
+   "touches": 1
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Good morning Hanna,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2rD4WejPtEQmrObyIK4rACpwOa7yJtO6qXH9Yjp6xnAPit9bw6cBtNnt1=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.9,
+  "evidence": "Good morning Henrik,",
+  "action": "follow_up",
+  "due_date": "2026-12-10"
+ },
+ "AAQkAGI2pZCl4OL7BgjfoxmJn-4T-YYgBslGzzdI45CPPjFzDD_3KBbXsCLrPboP=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Anna,",
+  "action": "follow_up",
+  "due_date": "2026-12-09"
+ },
+ "AAQkAGI220eSRtVz-t4ap6WgF1OOVDbuhieKrcrVCP9Rje8pg2Xz1qJ1e5X0MyAH=": {
+  "extracted": {
+   "revisit_date": "2027-05-01"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Appreciate it, but we're not looking at debt until after our Series D.",
+  "action": "park_until",
+  "due_date": "2027-05-01"
+ },
+ "AAQkAGI26xMlaGEetYPNXO4ApNcHgaOhJkWkRPRATwiMEGVBzhjMHhewCSIXc1hx=": {
+  "extracted": {
+   "touches": 2
+  },
+  "status": "awaiting_reply",
+  "confidence": 0.7,
+  "evidence": "Hi Harriet,",
+  "action": "follow_up",
+  "due_date": "2026-12-03"
+ },
+ "AAQkAGI2_ko3VpbVhvkm2nbFdmKhaxDNYS_5TpEmfeFKaNbDWRPlAchnfHNjRswZ=": {
+  "extracted": {
+   "referred_contact": {
+    "name": "Aisha Marchetti",
+    "title": "Finance Director",
+    "email": "aisha.marchetti@valeartreasury.eu"
+   }
+  },
+  "status": "referred",
+  "confidence": 0.9,
+  "evidence": "Aisha Marchetti, our Finance Director, handles all debt conversations.",
+  "action": "add_contact_and_start_thread",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2bBqVr7Y0DBUhy9lySQuH5fpUDZGdnocu7-Tp6oCk4wri736nM62I62MG=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "What information would you need from us to give an indicative offer?",
+  "action": "reply",
+  "due_date": "2026-11-17"
+ },
+ "AAQkAGI2WIc10C-Fk19puNu8VGI4JhlfS-JXkR-Uj5Z52bonh76pcoVji89uP2E2=": {
+  "extracted": {},
+  "status": "live",
+  "confidence": 0.8,
+  "evidence": "Timing is actually decent: we're planning 2027 and debt has come up in our board discussions.",
+  "action": "reply",
+  "due_date": "2026-11-17"
+ },
+ "AAQkAGI2MOGj9TBaca7UMvhaAva5vY0HRiLFmKIPm2duKLvAE0MsP6NxaDvitAYr=": {
+  "extracted": {
+   "revisit_date": "2027-01-01",
+   "reactivation_signal": "S095"
+  },
+  "status": "not_now",
+  "confidence": 0.85,
+  "evidence": "Interesting, but we've parked all financing conversations until Q1.",
+  "action": "re_engage",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2CGckkLhmVg6mlYGL2UjEV0Pth6PTI34t5CLifbCvm1mXx2b8iYFRtsDS=": {
+  "extracted": {
+   "bounced_address": "aleksander@kaelonclear.co"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to aleksander@kaelonclear.co couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI24_GPjRiMaiVsyrPU56UlEoBEwlXNpdUpgwUQyXQUFzNE9KtSMOxZMk89=": {
+  "extracted": {
+   "bounced_address": "pkaru@junispets.eu"
+  },
+  "status": "bounced_ooo",
+  "confidence": 0.97,
+  "evidence": "Your message to pkaru@junispets.eu couldn't be delivered.",
+  "action": "fix_address",
+  "due_date": "2026-12-13"
+ },
+ "AAQkAGI2vs4sSWGa08UD_hbK-4_FX9bwpkT5CP1jAmCVezRiUVBNiMcWgQCKvbLh=": {
+  "extracted": {},
+  "status": "declined",
+  "confidence": 0.9,
+  "evidence": "Thanks, but we're not interested in venture debt.",
+  "action": "close_and_suppress",
+  "due_date": "2027-10-13"
+ }
+}

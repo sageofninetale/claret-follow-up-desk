@@ -1,0 +1,8 @@
+{
+ "at": "2026-12-13T10:47:00.216Z",
+ "dir": "/Users/aryansubhash/Desktop/FDE-Hackathon-Ready-Kit/briefs/data/claret-outreach",
+ "ours": 1,
+ "baseline": 0.475,
+ "n": 40,
+ "scorePy": "Labels: labels_dev.json (40 threads)\nPredictions matched: 40/40\n\nstatus             n  precision  recall    f1\nawaiting_reply    12       1.00    1.00  1.00\nlive               7       1.00    1.00  1.00\nmeeting_booked     5       1.00    1.00  1.00\nnot_now            6       1.00    1.00  1.00\nreferred           3       1.00    1.00  1.00\ndeclined           3       1.00    1.00  1.00\nbounced_ooo        4       1.00    1.00  1.00\n\nConfusion (rows = truth, columns = prediction):\n                  awaiting      live  meeting_   not_now  referred  declined  bounced_\nawaiting_reply          12         0         0         0         0         0         0\nlive                     0         7         0         0         0         0         0\nmeeting_booked           0         0         5         0         0         0         0\nnot_now                  0         0         0         6         0         0         0\nreferred                 0         0         0         0         3         0         0\ndeclined                 0         0         0         0         0         3         0\nbounced_ooo              0         0         0         0         0         0         4\n\nDue dates matching the default rules: 40/40 (information only)\nMacro F1: 1.000\nSTATUS ACCURACY: 40/40 = 100.0%"
+}

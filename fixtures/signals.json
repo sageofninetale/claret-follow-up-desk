@@ -1,0 +1,53 @@
+[
+ {
+  "id": "S1",
+  "company": "Quartz Legal",
+  "domain": "quartzlegal.com",
+  "date": "2026-12-10",
+  "type": "funding",
+  "headline": "Quartz Legal raises \u00a320M Series B led by Balderton",
+  "amount": "\u00a320M"
+ },
+ {
+  "id": "S2",
+  "company": "Riverbank Foods Ltd",
+  "date": "2026-12-08",
+  "type": "funding",
+  "headline": "Riverbank Foods closes \u00a312M growth round",
+  "amount": "\u00a312M"
+ },
+ {
+  "id": "S3",
+  "company": "Acme Robotics",
+  "domain": "acmerobotics.io",
+  "date": "2026-12-11",
+  "type": "news",
+  "headline": "Acme Robotics opens Berlin office and hires 40"
+ },
+ {
+  "id": "S5",
+  "company": "Lumen Retail",
+  "domain": "lumenretail.com",
+  "date": "2026-12-09",
+  "type": "funding",
+  "headline": "Lumen Retail raises \u00a315M Series B led by Atomico",
+  "amount": "\u00a315M"
+ },
+ {
+  "id": "S6",
+  "company": "Mosaic Insure",
+  "date": "2026-12-04",
+  "type": "funding",
+  "headline": "Mosaic Insure closes $25M Series B",
+  "amount": "$25M"
+ },
+ {
+  "id": "S4",
+  "company": "Kestrel Security",
+  "domain": "kestrelsec.com",
+  "date": "2026-11-30",
+  "type": "funding",
+  "headline": "Kestrel Security raises $30M Series C",
+  "amount": "$30M"
+ }
+]

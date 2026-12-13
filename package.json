@@ -1,0 +1,40 @@
+{
+  "name": "claret-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/run-tests.ts",
+    "sample-data": "node scripts/make-sample-pdf.mjs && node scripts/make-sample-xlsx.mjs",
+    "models:download": "tsx scripts/download-models.ts",
+    "postinstall": "node scripts/prune-onnx.mjs",
+    "load-real": "tsx scripts/load-real.ts",
+    "analyse": "tsx scripts/analyse.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@huggingface/transformers": "^4.3.2",
+    "exceljs": "^4.4.0",
+    "next": "16.5.1",
+    "papaparse": "^5.7.1",
+    "postal-mime": "^2.7.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

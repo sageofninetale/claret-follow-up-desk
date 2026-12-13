@@ -1,0 +1,26 @@
+[
+ {
+  "id": "u1",
+  "name": "James Holloway",
+  "email": "james.holloway@ashbrookgc.com",
+  "role": "Director"
+ },
+ {
+  "id": "u2",
+  "name": "Priya Natarajan",
+  "email": "priya.natarajan@ashbrookgc.com",
+  "role": "Associate"
+ },
+ {
+  "id": "u3",
+  "name": "Tom Whitaker",
+  "email": "tom.whitaker@ashbrookgc.com",
+  "role": "Principal"
+ },
+ {
+  "id": "u4",
+  "name": "Elena Rossi",
+  "email": "elena.rossi@ashbrookgc.com",
+  "role": "Analyst"
+ }
+]

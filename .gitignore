@@ -1,0 +1,26 @@
+# Secrets: never commit any env file
+.env
+.env*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# Offline MiniLM model (23 MB). Not needed in demo mode: similarity results are in cache/analysis.json.
+# Re-create locally with: npm run models:download
+models/
+
+# Local-only cache files (logs, per-machine state, spend log, local data pointer)
+cache/*.log
+cache/state.json
+cache/elevenlabs-usage.json
+cache/data-dir.txt
+
+# OS / editor
+.DS_Store
+*.log

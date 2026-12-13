@@ -1,0 +1,1592 @@
+[
+ {
+  "conversationId": "CONV0000",
+  "thread_id": "CONV0000",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0001",
+  "thread_id": "CONV0001",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0002",
+  "thread_id": "CONV0002",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0003",
+  "thread_id": "CONV0003",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0004",
+  "thread_id": "CONV0004",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0005",
+  "thread_id": "CONV0005",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0006",
+  "thread_id": "CONV0006",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0007",
+  "thread_id": "CONV0007",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0008",
+  "thread_id": "CONV0008",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0009",
+  "thread_id": "CONV0009",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0010",
+  "thread_id": "CONV0010",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0011",
+  "thread_id": "CONV0011",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0012",
+  "thread_id": "CONV0012",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0013",
+  "thread_id": "CONV0013",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0014",
+  "thread_id": "CONV0014",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0015",
+  "thread_id": "CONV0015",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0016",
+  "thread_id": "CONV0016",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0017",
+  "thread_id": "CONV0017",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0018",
+  "thread_id": "CONV0018",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0019",
+  "thread_id": "CONV0019",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0020",
+  "thread_id": "CONV0020",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0021",
+  "thread_id": "CONV0021",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0022",
+  "thread_id": "CONV0022",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0023",
+  "thread_id": "CONV0023",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0024",
+  "thread_id": "CONV0024",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0025",
+  "thread_id": "CONV0025",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0026",
+  "thread_id": "CONV0026",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0027",
+  "thread_id": "CONV0027",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0028",
+  "thread_id": "CONV0028",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0029",
+  "thread_id": "CONV0029",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0030",
+  "thread_id": "CONV0030",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0031",
+  "thread_id": "CONV0031",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0032",
+  "thread_id": "CONV0032",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0033",
+  "thread_id": "CONV0033",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0034",
+  "thread_id": "CONV0034",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0035",
+  "thread_id": "CONV0035",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0036",
+  "thread_id": "CONV0036",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0037",
+  "thread_id": "CONV0037",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0038",
+  "thread_id": "CONV0038",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0039",
+  "thread_id": "CONV0039",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0040",
+  "thread_id": "CONV0040",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0041",
+  "thread_id": "CONV0041",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0042",
+  "thread_id": "CONV0042",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0043",
+  "thread_id": "CONV0043",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0044",
+  "thread_id": "CONV0044",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0045",
+  "thread_id": "CONV0045",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0046",
+  "thread_id": "CONV0046",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0047",
+  "thread_id": "CONV0047",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0048",
+  "thread_id": "CONV0048",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0049",
+  "thread_id": "CONV0049",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0050",
+  "thread_id": "CONV0050",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0051",
+  "thread_id": "CONV0051",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0052",
+  "thread_id": "CONV0052",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0053",
+  "thread_id": "CONV0053",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0054",
+  "thread_id": "CONV0054",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0055",
+  "thread_id": "CONV0055",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0056",
+  "thread_id": "CONV0056",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0057",
+  "thread_id": "CONV0057",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0058",
+  "thread_id": "CONV0058",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0059",
+  "thread_id": "CONV0059",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0060",
+  "thread_id": "CONV0060",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0061",
+  "thread_id": "CONV0061",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0062",
+  "thread_id": "CONV0062",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0063",
+  "thread_id": "CONV0063",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0064",
+  "thread_id": "CONV0064",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0065",
+  "thread_id": "CONV0065",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0066",
+  "thread_id": "CONV0066",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0067",
+  "thread_id": "CONV0067",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0068",
+  "thread_id": "CONV0068",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0069",
+  "thread_id": "CONV0069",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0070",
+  "thread_id": "CONV0070",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0071",
+  "thread_id": "CONV0071",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0072",
+  "thread_id": "CONV0072",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0073",
+  "thread_id": "CONV0073",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0074",
+  "thread_id": "CONV0074",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0075",
+  "thread_id": "CONV0075",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0076",
+  "thread_id": "CONV0076",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0077",
+  "thread_id": "CONV0077",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0078",
+  "thread_id": "CONV0078",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0079",
+  "thread_id": "CONV0079",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0080",
+  "thread_id": "CONV0080",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0081",
+  "thread_id": "CONV0081",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0082",
+  "thread_id": "CONV0082",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0083",
+  "thread_id": "CONV0083",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0084",
+  "thread_id": "CONV0084",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0085",
+  "thread_id": "CONV0085",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0086",
+  "thread_id": "CONV0086",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0087",
+  "thread_id": "CONV0087",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0088",
+  "thread_id": "CONV0088",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0089",
+  "thread_id": "CONV0089",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0090",
+  "thread_id": "CONV0090",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0091",
+  "thread_id": "CONV0091",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0092",
+  "thread_id": "CONV0092",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0093",
+  "thread_id": "CONV0093",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0094",
+  "thread_id": "CONV0094",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0095",
+  "thread_id": "CONV0095",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0096",
+  "thread_id": "CONV0096",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0097",
+  "thread_id": "CONV0097",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0098",
+  "thread_id": "CONV0098",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0099",
+  "thread_id": "CONV0099",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0100",
+  "thread_id": "CONV0100",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0101",
+  "thread_id": "CONV0101",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0102",
+  "thread_id": "CONV0102",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0103",
+  "thread_id": "CONV0103",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0104",
+  "thread_id": "CONV0104",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0105",
+  "thread_id": "CONV0105",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0106",
+  "thread_id": "CONV0106",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0107",
+  "thread_id": "CONV0107",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0108",
+  "thread_id": "CONV0108",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0109",
+  "thread_id": "CONV0109",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0110",
+  "thread_id": "CONV0110",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0111",
+  "thread_id": "CONV0111",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0112",
+  "thread_id": "CONV0112",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0113",
+  "thread_id": "CONV0113",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0114",
+  "thread_id": "CONV0114",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0115",
+  "thread_id": "CONV0115",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0116",
+  "thread_id": "CONV0116",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0117",
+  "thread_id": "CONV0117",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0118",
+  "thread_id": "CONV0118",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0119",
+  "thread_id": "CONV0119",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0120",
+  "thread_id": "CONV0120",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0121",
+  "thread_id": "CONV0121",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0122",
+  "thread_id": "CONV0122",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0123",
+  "thread_id": "CONV0123",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0124",
+  "thread_id": "CONV0124",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0125",
+  "thread_id": "CONV0125",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0126",
+  "thread_id": "CONV0126",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0127",
+  "thread_id": "CONV0127",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0128",
+  "thread_id": "CONV0128",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0129",
+  "thread_id": "CONV0129",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0130",
+  "thread_id": "CONV0130",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0131",
+  "thread_id": "CONV0131",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0132",
+  "thread_id": "CONV0132",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0133",
+  "thread_id": "CONV0133",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0134",
+  "thread_id": "CONV0134",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0135",
+  "thread_id": "CONV0135",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0136",
+  "thread_id": "CONV0136",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0137",
+  "thread_id": "CONV0137",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0138",
+  "thread_id": "CONV0138",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0139",
+  "thread_id": "CONV0139",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0140",
+  "thread_id": "CONV0140",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0141",
+  "thread_id": "CONV0141",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0142",
+  "thread_id": "CONV0142",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0143",
+  "thread_id": "CONV0143",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0144",
+  "thread_id": "CONV0144",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0145",
+  "thread_id": "CONV0145",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0146",
+  "thread_id": "CONV0146",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0147",
+  "thread_id": "CONV0147",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0148",
+  "thread_id": "CONV0148",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0149",
+  "thread_id": "CONV0149",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0150",
+  "thread_id": "CONV0150",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0151",
+  "thread_id": "CONV0151",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0152",
+  "thread_id": "CONV0152",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0153",
+  "thread_id": "CONV0153",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0154",
+  "thread_id": "CONV0154",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0155",
+  "thread_id": "CONV0155",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0156",
+  "thread_id": "CONV0156",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0157",
+  "thread_id": "CONV0157",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0158",
+  "thread_id": "CONV0158",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0159",
+  "thread_id": "CONV0159",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0160",
+  "thread_id": "CONV0160",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0161",
+  "thread_id": "CONV0161",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0162",
+  "thread_id": "CONV0162",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0163",
+  "thread_id": "CONV0163",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0164",
+  "thread_id": "CONV0164",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0165",
+  "thread_id": "CONV0165",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0166",
+  "thread_id": "CONV0166",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0167",
+  "thread_id": "CONV0167",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0168",
+  "thread_id": "CONV0168",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0169",
+  "thread_id": "CONV0169",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0170",
+  "thread_id": "CONV0170",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0171",
+  "thread_id": "CONV0171",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0172",
+  "thread_id": "CONV0172",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0173",
+  "thread_id": "CONV0173",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0174",
+  "thread_id": "CONV0174",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0175",
+  "thread_id": "CONV0175",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0176",
+  "thread_id": "CONV0176",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0177",
+  "thread_id": "CONV0177",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0178",
+  "thread_id": "CONV0178",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0179",
+  "thread_id": "CONV0179",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0180",
+  "thread_id": "CONV0180",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0181",
+  "thread_id": "CONV0181",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0182",
+  "thread_id": "CONV0182",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0183",
+  "thread_id": "CONV0183",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0184",
+  "thread_id": "CONV0184",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0185",
+  "thread_id": "CONV0185",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0186",
+  "thread_id": "CONV0186",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0187",
+  "thread_id": "CONV0187",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0188",
+  "thread_id": "CONV0188",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0189",
+  "thread_id": "CONV0189",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0190",
+  "thread_id": "CONV0190",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0191",
+  "thread_id": "CONV0191",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0192",
+  "thread_id": "CONV0192",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0193",
+  "thread_id": "CONV0193",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0194",
+  "thread_id": "CONV0194",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0195",
+  "thread_id": "CONV0195",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0196",
+  "thread_id": "CONV0196",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0197",
+  "thread_id": "CONV0197",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0198",
+  "thread_id": "CONV0198",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0199",
+  "thread_id": "CONV0199",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0200",
+  "thread_id": "CONV0200",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0201",
+  "thread_id": "CONV0201",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0202",
+  "thread_id": "CONV0202",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0203",
+  "thread_id": "CONV0203",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0204",
+  "thread_id": "CONV0204",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0205",
+  "thread_id": "CONV0205",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0206",
+  "thread_id": "CONV0206",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0207",
+  "thread_id": "CONV0207",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0208",
+  "thread_id": "CONV0208",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0209",
+  "thread_id": "CONV0209",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0210",
+  "thread_id": "CONV0210",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0211",
+  "thread_id": "CONV0211",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0212",
+  "thread_id": "CONV0212",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0213",
+  "thread_id": "CONV0213",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0214",
+  "thread_id": "CONV0214",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0215",
+  "thread_id": "CONV0215",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0216",
+  "thread_id": "CONV0216",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0217",
+  "thread_id": "CONV0217",
+  "status": "Meeting booked",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0218",
+  "thread_id": "CONV0218",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0219",
+  "thread_id": "CONV0219",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0220",
+  "thread_id": "CONV0220",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0221",
+  "thread_id": "CONV0221",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0222",
+  "thread_id": "CONV0222",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0223",
+  "thread_id": "CONV0223",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0224",
+  "thread_id": "CONV0224",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0225",
+  "thread_id": "CONV0225",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0226",
+  "thread_id": "CONV0226",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0227",
+  "thread_id": "CONV0227",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0228",
+  "thread_id": "CONV0228",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0229",
+  "thread_id": "CONV0229",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0230",
+  "thread_id": "CONV0230",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0231",
+  "thread_id": "CONV0231",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0232",
+  "thread_id": "CONV0232",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0233",
+  "thread_id": "CONV0233",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0234",
+  "thread_id": "CONV0234",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0235",
+  "thread_id": "CONV0235",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0236",
+  "thread_id": "CONV0236",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0237",
+  "thread_id": "CONV0237",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0238",
+  "thread_id": "CONV0238",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0239",
+  "thread_id": "CONV0239",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0240",
+  "thread_id": "CONV0240",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0241",
+  "thread_id": "CONV0241",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0242",
+  "thread_id": "CONV0242",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0243",
+  "thread_id": "CONV0243",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0244",
+  "thread_id": "CONV0244",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0245",
+  "thread_id": "CONV0245",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0246",
+  "thread_id": "CONV0246",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0247",
+  "thread_id": "CONV0247",
+  "status": "Declined",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0248",
+  "thread_id": "CONV0248",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0249",
+  "thread_id": "CONV0249",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0250",
+  "thread_id": "CONV0250",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0251",
+  "thread_id": "CONV0251",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0252",
+  "thread_id": "CONV0252",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0253",
+  "thread_id": "CONV0253",
+  "status": "Bounced/OOO",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0254",
+  "thread_id": "CONV0254",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0255",
+  "thread_id": "CONV0255",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0256",
+  "thread_id": "CONV0256",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0257",
+  "thread_id": "CONV0257",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0258",
+  "thread_id": "CONV0258",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0259",
+  "thread_id": "CONV0259",
+  "status": "Awaiting reply",
+  "confidence": 0.97
+ },
+ {
+  "conversationId": "CONV0260",
+  "thread_id": "CONV0260",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0261",
+  "thread_id": "CONV0261",
+  "status": "Not now",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0262",
+  "thread_id": "CONV0262",
+  "status": "Live",
+  "confidence": 0.5
+ },
+ {
+  "conversationId": "CONV0263",
+  "thread_id": "CONV0263",
+  "status": "Referred",
+  "confidence": 0.6
+ },
+ {
+  "conversationId": "CONV0264",
+  "thread_id": "CONV0264",
+  "status": "Declined",
+  "confidence": 0.6
+ }
+]

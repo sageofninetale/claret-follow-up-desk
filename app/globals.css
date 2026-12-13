@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* Follow-up Desk design tokens: paper, ink and evidence, with a claret accent.
+   Tailwind palette names used in the components are remapped here so the whole
+   app shares one restrained system (no rainbow hues, no pills, flat surfaces). */
+@theme {
+  /* Core */
+  --color-paper: #F4F2EE;
+  --color-paper-2: #EBE8E2;
+  --color-ink: #111214;
+  --color-ink-2: #2A2C30;
+  --color-grey: #5E6167;
+  --color-grey-2: #8C8F94;
+  --color-line: #D8D4CD;
+  --color-line-soft: #E6E2DB;
+
+  /* Claret accent (10:1 on white). Takes red's role: attention, overdue, focus, brand mark. */
+  --color-claret: #7A1F3D;
+  --color-claret-strong: #5E1730;
+  --color-claret-tint: #F6ECEF;
+  --color-claret-line: #E2C2CC;
+
+  /* "accent" = ink: primary buttons are ink, links read as ink with an underline */
+  --color-accent: #111214;
+  --color-accent-strong: #2A2C30;
+  --color-accent-soft: #EBE8E2;
+
+  /* Neutrals (warm greys). 400 and up pass 4.5:1 on white for small text. */
+  --color-slate-50: #F7F6F3;
+  --color-slate-100: #EFECE7;
+  --color-slate-200: #D8D4CD;
+  --color-slate-300: #A9A59E;
+  --color-slate-400: #6F7277;
+  --color-slate-500: #5E6167;
+  --color-slate-600: #4A4D52;
+  --color-slate-700: #2A2C30;
+  --color-slate-800: #1C1D20;
+  --color-slate-900: #111214;
+
+  /* Attention family (rose, red) = claret */
+  --color-rose-50: #F6ECEF;
+  --color-rose-100: #F0DEE4;
+  --color-rose-200: #E2C2CC;
+  --color-rose-300: #CF9DAD;
+  --color-rose-600: #7A1F3D;
+  --color-rose-700: #7A1F3D;
+  --color-rose-800: #6A1A35;
+  --color-rose-900: #4E1327;
+  --color-red-50: #F6ECEF;
+  --color-red-200: #E2C2CC;
+  --color-red-700: #7A1F3D;
+
+  /* Positive family (emerald) = ink. Good news is calm, not green. */
+  --color-emerald-50: #F4F2EE;
+  --color-emerald-200: #D8D4CD;
+  --color-emerald-600: #111214;
+  --color-emerald-700: #2A2C30;
+  --color-emerald-800: #2A2C30;
+  --color-emerald-900: #111214;
+
+  /* Caution family (amber) = muted ochre on paper, for "check this" states */
+  --color-amber-50: #F7F2E7;
+  --color-amber-100: #EFE6D1;
+  --color-amber-200: #DDCCA6;
+  --color-amber-300: #C9B27E;
+  --color-amber-700: #6B5326;
+  --color-amber-800: #5C4720;
+  --color-amber-900: #4A3919;
+
+  /* Other hues fold into warm neutrals */
+  --color-sky-50: #F4F2EE;
+  --color-sky-200: #D8D4CD;
+  --color-sky-800: #2A2C30;
+  --color-violet-50: #F4F2EE;
+  --color-violet-200: #D8D4CD;
+  --color-violet-800: #2A2C30;
+  --color-violet-900: #111214;
+  --color-teal-50: #F4F2EE;
+  --color-teal-200: #D8D4CD;
+  --color-teal-900: #111214;
+  --color-orange-50: #F4F2EE;
+  --color-orange-200: #D8D4CD;
+  --color-orange-800: #2A2C30;
+
+  /* Square-ish radii */
+  --radius-xs: 2px;
+  --radius-sm: 2px;
+  --radius: 3px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+  --radius-2xl: 4px;
+
+  /* Flat surfaces: only a panel shadow for drawers */
+  --shadow-xl: -12px 0 32px rgb(17 18 20 / 0.12);
+
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-mono: var(--font-martian), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--color-paper); color: var(--color-ink); font-feature-settings: "kern"; }
+h1, h2, h3 { letter-spacing: -0.012em; text-wrap: balance; }
+.font-mono, kbd, time { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--color-claret); outline-offset: 3px; border-radius: 2px; }
+
+/* Mono label: small uppercase, tracked */
+.label-mono { font-family: var(--font-mono); font-size: 10.5px; line-height: 16px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.12em; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+
+/* Brand mark: one per screen, on the element that matters most */
+.brand-mark { border: 1.5px solid var(--color-ink) !important; box-shadow: 8px 8px 0 var(--color-claret); }
+.brand-mark-first > li:first-child { border: 1.5px solid var(--color-ink); box-shadow: 8px 8px 0 var(--color-claret); margin-right: 8px; margin-bottom: 20px; }
+
+/* Evidence highlight: claret underline on a faint tint */
+mark.ev { background: var(--color-claret-tint); color: var(--color-ink); padding: 0 2px; text-decoration: underline; text-decoration-color: var(--color-claret); text-decoration-thickness: 1.5px; text-underline-offset: 3px; border-radius: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+kbd { font-family: var(--font-mono); font-size: 10.5px; line-height: 1.5; border: 1px solid var(--color-line); border-bottom-width: 2px; border-radius: 2px; padding: 0 5px; background: #fff; color: var(--color-ink-2); }
+
+select, input, textarea { border-radius: 3px; }
+::selection { background: var(--color-claret-tint); }

@@ -1,0 +1,146 @@
+"use client";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
+export type D = any;
+export const STATUS_TONE: Record<string, string> = {
+  "Awaiting reply": "bg-white text-slate-600 ring-line",
+  Live: "bg-white text-ink ring-ink",
+  "Meeting booked": "bg-white text-ink ring-slate-300",
+  "Not now": "bg-paper text-slate-600 ring-line",
+  Referred: "bg-white text-ink ring-slate-300",
+  Declined: "bg-paper text-slate-500 ring-line",
+  "Bounced/OOO": "bg-paper text-slate-500 ring-line",
+};
+/* Status is told apart by a small shape, not by hue */
+const STATUS_SHAPE: Record<string, string> = {
+  "Awaiting reply": "h-2 w-2 rounded-full border-[1.5px] border-slate-500",
+  Live: "h-2 w-2 bg-ink",
+  "Meeting booked": "h-2 w-2 rounded-full bg-ink",
+  "Not now": "h-2 w-2 rounded-full border-[1.5px] border-slate-500 bg-[linear-gradient(90deg,#5E6167_50%,transparent_50%)]",
+  Referred: "h-0 w-0 border-y-[4px] border-l-[7px] border-y-transparent border-l-ink",
+  Declined: "h-[1.5px] w-2 bg-slate-500",
+  "Bounced/OOO": "h-2 w-2 border border-dashed border-slate-500",
+};
+export const STATUSES = ["Awaiting reply", "Live", "Meeting booked", "Not now", "Referred", "Declined", "Bounced/OOO"];
+export function StatusBadge({ s }: { s: string }) {
+  return <span className={`inline-flex h-[22px] items-center gap-1.5 whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ring-1 ring-inset ${STATUS_TONE[s] ?? ""}`}><span aria-hidden className={`inline-block shrink-0 ${STATUS_SHAPE[s] ?? "h-2 w-2 bg-slate-400"}`} />{s}</span>;
+}
+export function Pill({ children, tone = "slate" }: { children: ReactNode; tone?: "slate" | "green" | "red" | "amber" | "claret" | "blue" }) {
+  const t = { slate: "bg-paper-2 text-slate-700", green: "bg-ink text-white shadow-[3px_3px_0_var(--color-claret)]", red: "bg-claret-tint text-claret ring-1 ring-inset ring-claret-line", amber: "bg-amber-50 text-amber-900 ring-1 ring-inset ring-amber-300", claret: "bg-claret text-white", blue: "bg-white text-ink ring-1 ring-inset ring-ink" }[tone];
+  return <span className={`inline-flex h-[22px] items-center whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ${t}`}>{children}</span>;
+}
+export function Btn({ children, onClick, kind = "secondary", disabled, className = "", title }: { children: ReactNode; onClick?: () => void; kind?: "primary" | "secondary" | "ghost"; disabled?: boolean; className?: string; title?: string }) {
+  const k = { primary: "bg-ink text-white hover:bg-ink-2 disabled:bg-paper-2 disabled:text-[#6F7277]", secondary: "bg-white border border-grey-2 text-ink hover:border-ink hover:bg-paper disabled:text-slate-400 disabled:hover:border-grey-2", ghost: "text-slate-600 hover:bg-paper-2 hover:text-ink" }[kind];
+  return <button type="button" title={title} disabled={disabled} onClick={onClick} className={`inline-flex min-h-8 items-center justify-center gap-1.5 rounded-[3px] px-3 py-1 text-[13px] font-semibold transition-colors duration-100 disabled:cursor-not-allowed ${k} ${className}`}>{children}</button>;
+}
+export const fmt = (s?: string | null) => (s ? new Date(s.slice(0, 10) + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) : "");
+export function whenLabel(i: { status: string; due: string | null; extracted?: { meetingDate?: string | null } }, today: string): { text: string; sub?: string; late: boolean } {
+  const md = i.extracted?.meetingDate;
+  if (i.status === "Meeting booked" && md) {
+    const w = new Date(md.slice(0, 10) + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+    return { text: `${md.slice(0, 10) < today ? "Met" : "Meeting"} ${w}`, sub: i.due && i.due <= today ? "CRM update due" : undefined, late: false };
+  }
+  return { text: dueLabel(i.due, today), late: !!i.due && i.due < today };
+}
+export function dueLabel(due: string | null, today: string) {
+  if (!due) return "";
+  if (due < today) { const d = Math.round((Date.parse(today) - Date.parse(due)) / 864e5); return `Overdue ${d}d`; }
+  if (due === today) return "Due today";
+  return `Due ${fmt(due)}`;
+}
+
+export function Evidence({ text, onOpen }: { text: string; onOpen?: () => void }) {
+  if (!text) return null;
+  return (
+    <div className="flex items-start gap-2 text-sm">
+      <span className="label-mono mt-[3px] shrink-0 text-claret">Evidence</span>
+      <span className="min-w-0 text-slate-700"><mark className="ev">&ldquo;{text}&rdquo;</mark>{onOpen && <button onClick={onOpen} className="ml-2 whitespace-nowrap text-xs font-semibold text-ink underline decoration-grey-2 underline-offset-[3px] hover:decoration-ink">open thread</button>}</span>
+    </div>
+  );
+}
+
+export function ThreadDrawer({ thread, item, onClose }: { thread: D; item: D; onClose: () => void }) {
+  useEffect(() => { const k = (e: KeyboardEvent) => e.key === "Escape" && onClose(); window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, [onClose]);
+  if (!thread) return null;
+  const ev = (item?.evidence ?? "").trim();
+  const hl = (body: string) => {
+    const flat = body;
+    if (!ev) return flat;
+    const idx = flat.replace(/\s+/g, " ").indexOf(ev);
+    if (idx < 0) return flat;
+    const norm = flat.replace(/\s+/g, " ");
+    return <>{norm.slice(0, idx)}<mark className="ev">{norm.slice(idx, idx + ev.length)}</mark>{norm.slice(idx + ev.length)}</>;
+  };
+  return (
+    <div className="fixed inset-0 z-40 flex justify-end bg-ink/20" onClick={onClose}>
+      <aside className="h-full w-full max-w-xl overflow-y-auto border-l border-line bg-white p-6 shadow-xl" onClick={(e) => e.stopPropagation()}>
+        <div className="mb-3 flex items-start justify-between gap-3">
+          <div className="min-w-0"><h3 className="text-base font-semibold">{thread.subject}</h3>
+            <p className="text-xs text-slate-500">{item?.company} · matched by {thread.matchMethod}{thread.matchScore ? ` (${thread.matchScore})` : ""} · {item && <StatusBadge s={item.status} />} {item && `confidence ${Math.round(item.confidence * 100)}%`}</p>
+            {thread.reasoning && <p className="mt-1 text-xs text-slate-500">Why: {thread.reasoning}</p>}
+          </div>
+          <Btn kind="ghost" onClick={onClose}>Close</Btn>
+        </div>
+        <ol className="space-y-3">
+          {thread.messages.map((m: D) => (
+            <li key={m.id} className={`rounded-[3px] border p-3 text-sm ${m.id === item?.evidenceMsgId ? "border-claret-line border-l-[3px] border-l-claret bg-white" : m.outbound ? "border-line-soft bg-paper" : "border-line"}`}>
+              <div className="mb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                <span className="font-medium text-slate-800">{m.outbound ? "Us: " : ""}{m.fromName} {m.auto && <Pill tone="amber">{m.auto === "bounce" ? "bounce" : "auto-reply"}</Pill>}</span>
+                <span className="num text-[11px]">{new Date(m.date).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" })}</span>
+              </div>
+              <div className="whitespace-pre-wrap text-slate-700">{m.id === item?.evidenceMsgId ? hl(m.body) : m.body}</div>
+            </li>
+          ))}
+        </ol>
+      </aside>
+    </div>
+  );
+}
+
+export function useDraft() {
+  const [drafts, setDrafts] = useState<Record<string, D>>({});
+  const [loading, setLoading] = useState<Record<string, boolean>>({});
+  async function get(key: string, kind: string, slot = key) {
+    if (drafts[slot] || loading[slot]) return;
+    setLoading((l) => ({ ...l, [slot]: true }));
+    try {
+      const r = await fetch("/api/draft", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key, kind }) });
+      const j = await r.json(); setDrafts((d) => ({ ...d, [slot]: j }));
+    } finally { setLoading((l) => ({ ...l, [slot]: false })); }
+  }
+  const set = (key: string, body: string) => setDrafts((d) => ({ ...d, [key]: { ...d[key], body } }));
+  return { drafts, loading, get, set };
+}
+
+export function DraftBox({ draft, loading, editing, onEdit, onChange, autoFocusEdit }: { draft: D; loading: boolean; editing?: boolean; onEdit?: (v: boolean) => void; onChange?: (b: string) => void; autoFocusEdit?: boolean }) {
+  const [copied, setCopied] = useState(false);
+  const ta = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => { if (editing && autoFocusEdit) ta.current?.focus(); }, [editing, autoFocusEdit]);
+  if (loading) return <div className="rounded-[3px] border border-dashed border-grey-2 bg-white p-4 text-sm text-slate-500">Writing a draft in your tone from your previous sent emails...</div>;
+  if (!draft) return null;
+  if (draft.blocked) return <div className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900"><b>No draft: stop list.</b> {draft.reason}.</div>;
+  const failed = (draft.checks ?? []).filter((c: D) => !c.ok);
+  return (
+    <div className={`rounded-xl border bg-white ${failed.length ? "border-amber-300" : "border-slate-200"}`}>
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 px-3 py-2">
+        <span className="min-w-0 truncate text-sm font-medium text-slate-800">{draft.subject}</span>
+        <div className="flex items-center gap-2">
+          <span className="font-mono text-[10px] text-slate-400">{draft.source === "llm" ? `Claude, styled on ${draft.styleExamples} of your emails` : "template"}</span>
+          {onEdit && <Btn kind="ghost" onClick={() => onEdit(!editing)}>{editing ? "Done" : "Edit"}</Btn>}
+          <Btn onClick={() => { navigator.clipboard?.writeText(`${draft.subject}\n\n${draft.body}`); setCopied(true); setTimeout(() => setCopied(false), 1500); }}>{copied ? "Copied" : "Copy"}</Btn>
+        </div>
+      </div>
+      {draft.checks && <div className={`flex flex-wrap items-center gap-1.5 border-b px-3 py-1.5 text-[11px] ${failed.length ? "border-amber-200 bg-amber-50 text-amber-900" : "border-slate-100 text-emerald-800"}`}>
+        {failed.length ? <><b>Check before sending:</b>{failed.map((c: D) => <span key={c.id} className="rounded bg-amber-100 px-1.5 py-0.5">{c.label}: {c.detail}</span>)}</> : <><span className="inline-flex items-center gap-1 rounded-[2px] bg-white px-1.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-ink ring-1 ring-ink"><span aria-hidden>&#10003;</span>Checks passed</span><span className="text-slate-500">facts in thread, no commitments, right recipient, contact allowed, under 120 words{draft.regenerated ? " (fixed on second pass)" : ""}</span></>}
+        {draft.to && <span className="ml-auto text-slate-500">To: {draft.to}</span>}
+      </div>}
+      {editing ? <textarea ref={ta} value={draft.body} onChange={(e) => onChange?.(e.target.value)} onKeyDown={(e) => { if (e.key === "Escape") { e.stopPropagation(); onEdit?.(false); } e.stopPropagation(); }} className="h-48 w-full resize-y rounded-b-xl p-3 text-sm outline-none" />
+        : <pre className="whitespace-pre-wrap p-3 font-sans text-sm text-slate-700">{draft.body}</pre>}
+    </div>
+  );
+}
+
+export function ApproveBanner() {
+  return <div className="flex items-center gap-2 rounded-[3px] border border-line bg-white px-3 py-1.5 text-xs font-medium text-slate-700"><span aria-hidden className="text-ink">&#10003;</span> A human approves every send. Nothing leaves this app: drafts are copied into Outlook by the banker.</div>;
+}

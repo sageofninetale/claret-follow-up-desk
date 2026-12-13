@@ -1,0 +1,508 @@
+[
+ {
+  "company_id": "C001",
+  "name": "Acme Robotics",
+  "domain": "acmerobotics.io",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "Healthtech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Dana Park",
+    "email": "dana@acmerobotics.io",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C002",
+  "name": "Betaflow",
+  "domain": "betaflow.com",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Fintech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Marcus Lee",
+    "email": "marcus@betaflow.com",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C003",
+  "name": "Cobalt Health",
+  "domain": "cobalthealth.co.uk",
+  "owner": "tom.whitaker@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Fintech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Sophie Grant",
+    "email": "sophie@cobalthealth.co.uk",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C004",
+  "name": "Driftline",
+  "domain": "driftline.ai",
+  "owner": "elena.rossi@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Fintech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Oliver Brandt",
+    "email": "oliver@driftline.ai",
+    "title": "Founder"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C005",
+  "name": "Evergreen Grid",
+  "domain": "evergreengrid.com",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Fintech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Hannah Cole",
+    "email": "hannah@evergreengrid.com",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C006",
+  "name": "Fathom Bio",
+  "domain": "fathombio.com",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "SaaS",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Raj Mehta",
+    "email": "raj@fathombio.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C007",
+  "name": "Glasshouse Pay",
+  "domain": "glasshousepay.com",
+  "owner": "tom.whitaker@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Fintech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Lucy Adams",
+    "email": "lucy@glasshousepay.com",
+    "title": "COO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C008",
+  "name": "Helix Freight",
+  "domain": "helixfreight.eu",
+  "owner": "elena.rossi@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "Fintech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Jonas Weber",
+    "email": "jonas@helixfreight.eu",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C009",
+  "name": "Ionic Labs",
+  "domain": "ioniclabs.io",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Healthtech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Chloe Martin",
+    "email": "chloe@ioniclabs.io",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C010",
+  "name": "Juniper Learning",
+  "domain": "juniperlearning.com",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Deeptech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Ben Carter",
+    "email": "ben@juniperlearning.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C011",
+  "name": "Kestrel Security",
+  "domain": "kestrelsec.com",
+  "owner": "tom.whitaker@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Deeptech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Amira Haddad",
+    "email": "amira@kestrelsec.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C012",
+  "name": "Lumen Retail",
+  "domain": "lumenretail.com",
+  "owner": "elena.rossi@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Healthtech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Felix Novak",
+    "email": "felix@lumenretail.com",
+    "title": "Founder"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C013",
+  "name": "Mosaic Insure",
+  "domain": "mosaicinsure.co.uk",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Healthtech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Grace Liu",
+    "email": "grace@mosaicinsure.co.uk",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C014",
+  "name": "Northwind Energy",
+  "domain": "northwind-energy.com",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "Healthtech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Sam Okafor",
+    "email": "sam@northwind-energy.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C015",
+  "name": "Orbital Data",
+  "domain": "orbitaldata.io",
+  "owner": "tom.whitaker@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Deeptech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Nina Petrova",
+    "email": "nina@orbitaldata.io",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C016",
+  "name": "Pinecrest AI",
+  "domain": "pinecrest.ai",
+  "owner": "elena.rossi@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Healthtech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Leo Fischer",
+    "email": "leo@pinecrest.ai",
+    "title": "CTO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C017",
+  "name": "Quartz Legal",
+  "domain": "quartzlegal.com",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Deeptech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Ava Thompson",
+    "email": "ava@quartzlegal.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C018",
+  "name": "Riverbank Foods",
+  "domain": "riverbankfoods.co.uk",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Climate",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Isaac Byrne",
+    "email": "isaac@riverbankfoods.co.uk",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C019",
+  "name": "Solace Care",
+  "domain": "solacecare.com",
+  "owner": "tom.whitaker@ashbrookgc.com",
+  "stage": "Qualified",
+  "sector": "Fintech",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Maya Singh",
+    "email": "maya@solacecare.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C020",
+  "name": "Tessellate",
+  "domain": "tessellate.dev",
+  "owner": "elena.rossi@ashbrookgc.com",
+  "stage": "Prospect",
+  "sector": "Deeptech",
+  "last_round": "Series A",
+  "contacts": [
+   {
+    "name": "Hugo Laurent",
+    "email": "hugo@tessellate.dev",
+    "title": "Founder"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Index Ventures",
+    "partner": "Omar Patel",
+    "email": "omar@indexventures.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C021",
+  "name": "Umbra Space",
+  "domain": "umbraspace.com",
+  "owner": "james.holloway@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "Deeptech",
+  "last_round": "Series B",
+  "contacts": [
+   {
+    "name": "Zoe Clarke",
+    "email": "zoe@umbraspace.com",
+    "title": "CFO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Atomico",
+    "partner": "Lena Berg",
+    "email": "lena@atomico.com"
+   }
+  ]
+ },
+ {
+  "company_id": "C022",
+  "name": "Vantage Fleet",
+  "domain": "vantagefleet.com",
+  "owner": "priya.natarajan@ashbrookgc.com",
+  "stage": "Contacted",
+  "sector": "SaaS",
+  "last_round": "Series C",
+  "contacts": [
+   {
+    "name": "Ryan Doyle",
+    "email": "ryan@vantagefleet.com",
+    "title": "CEO"
+   }
+  ],
+  "investors": [
+   {
+    "firm": "Balderton",
+    "partner": "Jane Hart",
+    "email": "jane@balderton.com"
+   }
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "conversationId": "AAQk-conv-001",
+  "status": "Awaiting reply"
+ },
+ {
+  "conversationId": "AAQk-conv-002",
+  "status": "Awaiting reply"
+ },
+ {
+  "conversationId": "AAQk-conv-003",
+  "status": "Awaiting reply"
+ },
+ {
+  "conversationId": "AAQk-conv-005",
+  "status": "Live"
+ },
+ {
+  "conversationId": "AAQk-conv-006",
+  "status": "Live"
+ },
+ {
+  "conversationId": "AAQk-conv-008",
+  "status": "Meeting booked"
+ },
+ {
+  "conversationId": "AAQk-conv-009",
+  "status": "Meeting booked"
+ },
+ {
+  "conversationId": "AAQk-conv-010",
+  "status": "Meeting booked"
+ },
+ {
+  "conversationId": "AAQk-conv-011",
+  "status": "Not now"
+ },
+ {
+  "conversationId": "AAQk-conv-012",
+  "status": "Not now"
+ },
+ {
+  "conversationId": "AAQk-conv-013",
+  "status": "Not now"
+ },
+ {
+  "conversationId": "AAQk-conv-015",
+  "status": "Referred"
+ },
+ {
+  "conversationId": "AAQk-conv-016",
+  "status": "Referred"
+ },
+ {
+  "conversationId": "AAQk-conv-017",
+  "status": "Declined"
+ },
+ {
+  "conversationId": "AAQk-conv-018",
+  "status": "Declined"
+ },
+ {
+  "conversationId": "AAQk-conv-019",
+  "status": "Bounced/OOO"
+ },
+ {
+  "conversationId": "AAQk-conv-020",
+  "status": "Bounced/OOO"
+ },
+ {
+  "conversationId": "AAQk-conv-021",
+  "status": "Live"
+ },
+ {
+  "conversationId": "AAQk-conv-022",
+  "status": "Meeting booked"
+ },
+ {
+  "conversationId": "AAQk-conv-023",
+  "status": "Awaiting reply"
+ },
+ {
+  "conversationId": "AAQk-conv-026",
+  "status": "Not now"
+ },
+ {
+  "conversationId": "AAQk-conv-027",
+  "status": "Live"
+ },
+ {
+  "conversationId": "AAQk-conv-028",
+  "status": "Referred"
+ },
+ {
+  "conversationId": "AAQk-conv-030",
+  "status": "Awaiting reply"
+ }
+]
