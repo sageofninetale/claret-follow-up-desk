@@ -2,16 +2,17 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ActionCard, FocusMode, post } from "./Actions";
 import Calendar from "./Calendar";
+import Overview from "./Overview";
 import { Briefing, Conflicts, Evaluation, Missed, Pipeline, PrepPack, Production, Review, Settings, ThisWeek } from "./Panels";
 import { ApproveBanner, Btn, STATUS_BG, ThreadDrawer, useDraft, type D } from "./Shared";
 
-const TABS = ["My actions", "Team pipeline", "Calendar", "Conflicts", "Needs a human look", "Missed money", "This week", "Evaluation", "Settings", "How this runs at Claret"] as const;
+const TABS = ["Dashboard", "My actions", "Team pipeline", "Calendar", "Conflicts", "Needs a human look", "Missed money", "This week", "Evaluation", "Settings", "How this runs at Claret"] as const;
 type Tab = (typeof TABS)[number];
 
 export default function Dashboard() {
   const [data, setData] = useState<D>(null);
   const [me, setMe] = useState("");
-  const [tab, setTab] = useState<Tab>("My actions");
+  const [tab, setTab] = useState<Tab>("Dashboard");
   const [open, setOpen] = useState<string | null>(null);
   const [prep, setPrep] = useState<string | null>(null);
   const [focus, setFocus] = useState(false);
@@ -34,6 +35,7 @@ export default function Dashboard() {
 
   return (
     <div className="min-h-screen">
+      <div aria-hidden className="desk-band h-1.5" />
       <header className="border-b border-line bg-white">
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 px-6 py-3.5">
           <div className="flex items-center gap-3"><span aria-hidden className="mt-[3px] h-3.5 w-3.5 shrink-0 self-start bg-claret" />
@@ -44,12 +46,12 @@ export default function Dashboard() {
               <select value={me} onChange={(e) => setMe(e.target.value)} className="min-h-8 rounded-[3px] border border-grey-2 bg-white px-2 py-1 text-[13px] font-semibold text-ink hover:border-ink">{data.team.map((m: D) => <option key={m.email} value={m.email}>{m.name}</option>)}</select></label>
           </div>
         </div>
-        <nav className="mx-auto flex max-w-[1400px] gap-1 overflow-x-auto px-4 pt-0.5">
-          {TABS.map((t) => <button key={t} onClick={() => setTab(t)} className={`inline-flex items-center whitespace-nowrap border-b-2 px-3 pb-2.5 pt-2 text-[13px] ${tab === t ? "border-claret font-semibold text-ink" : "border-transparent font-medium text-slate-500 hover:text-ink"}`}>{t}{count[t] ? <span className={`num ml-1.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[2px] px-1 text-[10px] ${t === "Missed money" ? "bg-claret text-white" : "bg-paper-2 text-slate-600"}`}>{count[t]}</span> : null}</button>)}
+        <nav role="tablist" aria-label="Desk views" className="mx-auto flex max-w-[1400px] gap-1 overflow-x-auto px-4 pt-0.5">
+          {TABS.map((t) => <button key={t} onClick={() => setTab(t)} role="tab" aria-selected={tab === t} className={`desk-tab inline-flex items-center whitespace-nowrap border-b-2 border-transparent px-3 pb-2.5 pt-2 text-[13px] transition-colors ${tab === t ? "font-semibold text-ink" : "font-medium text-slate-500 hover:text-ink"}`}>{t}{count[t] ? <span className={`num ml-1.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[2px] px-1 text-[10px] ${t === "Missed money" ? "bg-claret text-white" : "bg-paper-2 text-slate-600"}`}>{count[t]}</span> : null}</button>)}
         </nav>
       </header>
 
-      <main className="mx-auto max-w-[1400px] px-6 py-6">
+      <main className="desk-lift mx-auto max-w-[1400px] px-6 py-6">
         {data.missed.length > 0 && tab === "My actions" && (
           <button onClick={() => setTab("Missed money")} className="mb-6 flex w-full items-center justify-between gap-4 rounded-[3px] border border-claret-line border-l-[3px] border-l-claret bg-white px-5 py-3.5 text-left transition-colors hover:border-claret">
             <span className="text-[14px] leading-relaxed text-slate-700"><b className="font-semibold text-claret">In this mailbox, {data.missed.length} compan{data.missed.length === 1 ? "y" : "ies"} raised after nobody followed up.</b> They said &ldquo;not now&rdquo;, we went quiet, then they closed a round: the best moment for venture debt.</span>
@@ -79,6 +81,7 @@ export default function Dashboard() {
             </div>
           </div>
         )}
+        {tab === "Dashboard" && <Overview data={data} onTab={(t) => setTab(t as Tab)} onOpen={setOpen} />}
         {tab === "Team pipeline" && <Pipeline items={data.items} team={data.team} onOpen={setOpen} />}
         {tab === "Calendar" && <Calendar items={data.items} me={me} today={data.today} onOpen={setOpen} />}
         {tab === "Conflicts" && <Conflicts conflicts={data.conflicts} onOpen={setOpen} />}

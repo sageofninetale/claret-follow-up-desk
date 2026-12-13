@@ -1,14 +1,15 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import Reveal from "@/components/Reveal";
+import { CountUp, HeroShots, InboxSorter, PipelineBar, ProductTour } from "@/components/LandingVisuals";
 
 /* Proof numbers come from the real run (cache/state.json, /api/state, 13 Dec 2026 10:47):
    evaluation.ours = 1 (40/40), evaluation.baseline = 0.475, conflicts = 19, missed = 10,
    stats.threads = 250, stats.messages = 627. */
 const PROOF = [
-  { n: "100%", unit: "40 of 40", title: "status accuracy on the labelled test set", note: "The simple last-sender rule gets 48% on the same 40 threads." },
-  { n: "19", unit: "companies", title: "contacted by two bankers at once", note: "Each one flagged with the threads side by side and a suggested owner." },
-  { n: "10", unit: "companies", title: "raised after nobody followed up", note: "Parked threads matched to funding news, with the round and the date." },
+  { n: "100%", v: 100, s: "%", unit: "40 of 40", title: "status accuracy on the labelled test set", note: "The simple last-sender rule gets 48% on the same 40 threads." },
+  { n: "19", v: 19, s: "", unit: "companies", title: "contacted by two bankers at once", note: "Each one flagged with the threads side by side and a suggested owner." },
+  { n: "10", v: 10, s: "", unit: "companies", title: "raised after nobody followed up", note: "Parked threads matched to funding news, with the round and the date." },
 ];
 
 const STEPS = [
@@ -39,6 +40,14 @@ const LAYERS = [
   { k: "L5", t: "Draft verifier", d: "No invented facts, terms or promises; right recipient; under 120 words. One retry, then shown amber." },
   { k: "L6", t: "Human in the loop", d: "Nothing is sent or written to the CRM automatically. Every correction is logged." },
 ];
+
+const USP = [
+  { n: "100%", t: "Code decides, AI explains", d: "Right on all 40 labelled threads, against 48% for the simple last-sender rule.", c: "var(--color-claret)", tint: "var(--color-claret-tint)", ink: "var(--color-claret)" },
+  { n: "10", t: "Finds money you're leaving", d: "Companies that raised after nobody followed up, each with the round and the date.", c: "var(--color-st-awaiting)", tint: "var(--color-st-awaiting-tint)", ink: "var(--color-st-awaiting-ink)" },
+  { n: "6", t: "A human sends every email", d: "Six layers of checks, and every status quotes the sentence it came from.", c: "var(--color-st-meeting)", tint: "var(--color-st-meeting-tint)", ink: "var(--color-st-meeting-ink)" },
+];
+
+const LAYER_TONES = ["#8A3A6B", "#7A2457", "#6B1A4C", "#5F0F40", "#4A0B32", "#F4EBF0"];
 
 const PROD = [
   "Read-only access through Microsoft Graph.",
@@ -79,19 +88,64 @@ export default function Landing() {
 
       <main>
         {/* Hero */}
-        <section className="mx-auto max-w-[1180px] px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24">
-          <p data-reveal className="label-mono text-claret sm:hidden">Built for Claret Capital</p>
-          <h1 data-reveal style={d(60)} className="mt-3 max-w-[920px] text-[38px] font-semibold leading-[1.04] tracking-[-0.03em] sm:mt-0 sm:text-[64px] lg:text-[76px]">
+        <div className="hero-band text-white">
+        <div aria-hidden className="hero-arc" />
+        <section className="relative z-[1] mx-auto grid max-w-[1180px] items-center gap-12 px-5 pb-28 pt-16 sm:px-8 sm:pb-36 sm:pt-20 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-10">
+          <div>
+          <p data-reveal className="label-mono text-[#EBCFDF] sm:hidden">Built for Claret Capital</p>
+          <h1 data-reveal style={d(60)} className="mt-3 max-w-[920px] text-[38px] font-semibold leading-[1.04] tracking-[-0.03em] sm:mt-0 sm:text-[56px] lg:text-[60px] text-white">
             Claret&apos;s bankers lose half a day a week chasing email.
           </h1>
-          <p data-reveal style={d(160)} className="mt-6 max-w-[620px] text-[17px] leading-[1.55] text-slate-600 sm:text-[19px]">
+          <p data-reveal style={d(160)} className="mt-6 max-w-[620px] text-[17px] leading-[1.55] text-white/80 sm:text-[19px]">
             Follow-up Desk reads the outreach mailbox, works out where every conversation stands, and tells each banker who to answer, who to nudge and who to leave alone today. It drafts the follow-up in their tone and waits for their approval.
           </p>
           <div data-reveal style={d(240)} className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <Link href="/desk" className="brand-mark inline-flex items-center gap-2 rounded-[3px] bg-ink px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-ink-2">
+            <Link href="/desk" className="hero-cta inline-flex items-center gap-2 rounded-[3px] bg-white px-6 py-3.5 text-[15px] font-semibold text-claret transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5">
               Open the desk <span aria-hidden>→</span>
             </Link>
-            <span className="font-mono text-[12px] text-slate-500">250 threads · 627 messages · 10 bankers</span>
+            <ul className="flex flex-wrap gap-2" aria-label="Data in this run">{["250 threads", "627 messages", "10 bankers"].map((c) => <li key={c} className="rounded-full border border-white/20 bg-white/[0.07] px-3 py-1 font-mono text-[12px] text-white/70">{c}</li>)}</ul>
+          </div>
+          <div data-reveal style={d(320)} className="mt-8 max-w-[560px]">
+            <Link href="/desk" aria-label="Ask the desk: open the desk" className="ask-bar flex items-center gap-3 rounded-[14px] px-4 py-3.5">
+              <span aria-hidden className="ask-dot h-2 w-2 shrink-0 rounded-full" />
+              <span className="flex-1 truncate text-[15px] text-white/75">Who should I chase today?</span>
+              <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-[8px] bg-white text-[15px] font-semibold text-claret">→</span>
+            </Link>
+            <ul className="mt-3 flex flex-wrap gap-2" aria-label="Suggestions">
+              {["Missed money", "Conflicts", "Meeting prep", "Play briefing"].map((c) => (
+                <li key={c}><Link href="/desk" className="ask-chip inline-flex rounded-full px-3 py-1.5 text-[12.5px] font-medium text-white/85">{c}</Link></li>
+              ))}
+            </ul>
+          </div>
+          </div>
+          <div data-reveal style={d(200)} className="hero-shots pt-4 sm:pl-4 sm:pt-8 lg:pl-0"><HeroShots /></div>
+        </section>
+        </div>
+
+        {/* Why this is better */}
+        <section aria-labelledby="usp" className="bg-paper">
+          <h2 id="usp" className="sr-only">Why this is better</h2>
+          <div className="mx-auto grid max-w-[1180px] gap-4 px-5 py-14 sm:px-8 sm:py-16 md:grid-cols-3">
+            {USP.map((u, i) => (
+              <div key={u.t} data-reveal style={{ ...d(i * 90), "--u": u.c, "--ut": u.tint } as CSSProperties} className="usp-card rounded-[6px] border p-6 sm:p-7">
+                <p className="num text-[40px] font-semibold leading-none tracking-[-0.03em]" style={{ color: u.ink }}>{u.n}</p>
+                <h3 className="mt-4 text-[19px] font-semibold leading-snug text-ink">{u.t}</h3>
+                <p className="mt-2 text-[14px] leading-relaxed text-slate-600">{u.d}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Inbox to sorted desk */}
+        <section aria-labelledby="sorted" className="bg-white">
+          <div className="mx-auto grid max-w-[1180px] gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-center">
+            <div data-reveal>
+              <p className="label-mono text-claret">From inbox to sorted desk</p>
+              <h2 id="sorted" className="mt-3 text-[28px] font-semibold leading-[1.12] tracking-[-0.02em] sm:text-[34px]">250 threads, seven statuses, one calm list.</h2>
+              <p className="mt-4 max-w-[440px] text-[15px] leading-relaxed text-slate-600">Every thread lands in exactly one status, backed by a quote. Hover the bar to see the mix.</p>
+              <div className="mt-8"><PipelineBar /></div>
+            </div>
+            <div data-reveal style={d(120)} className="rounded-[6px] border border-line-soft bg-paper/60 p-3 sm:p-5"><InboxSorter /></div>
           </div>
         </section>
 
@@ -102,7 +156,7 @@ export default function Landing() {
             {PROOF.map((p, i) => (
               <div key={p.title} data-reveal style={d(i * 90)} className="py-10 md:px-8 md:py-14 md:first:pl-0 md:last:pr-0">
                 <div className="flex items-baseline gap-3">
-                  <span className="num text-[56px] font-medium leading-none tracking-[-0.04em] text-claret sm:text-[64px]">{p.n}</span>
+                  <CountUp value={p.v} suffix={p.s} className="num text-[56px] font-medium leading-none tracking-[-0.04em] text-claret sm:text-[64px]" />
                   <span className="label-mono text-slate-500">{p.unit}</span>
                 </div>
                 <p className="mt-4 text-[17px] font-semibold leading-snug">{p.title}</p>
@@ -124,6 +178,14 @@ export default function Landing() {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* Product tour */}
+        <section className="border-t border-line bg-[linear-gradient(180deg,var(--color-claret-tint),var(--color-paper)_70%)]">
+          <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 sm:py-28">
+            <SectionHead label="Product tour" title="The real screens, from this morning's run." />
+            <div data-reveal className="mt-12"><ProductTour /></div>
+          </div>
         </section>
 
         {/* Features */}
@@ -151,9 +213,9 @@ export default function Landing() {
             </div>
             <ol className="flex flex-col-reverse gap-2">
               {LAYERS.map((l, i) => (
-                <li key={l.k} data-reveal style={d((5 - i) * 70)} className="grid grid-cols-[52px_minmax(0,1fr)] items-start gap-4 border border-white/15 bg-white/[0.04] px-5 py-4">
-                  <span className={`num pt-0.5 text-[13px] ${i === 5 ? "text-white" : "text-[#D9B3C9]"}`}>{l.k}</span>
-                  <div>
+                <li key={l.k} data-reveal style={d((5 - i) * 70)} className="layer-row grid grid-cols-[56px_minmax(0,1fr)] items-stretch overflow-hidden rounded-[4px] border border-white/15 bg-white/[0.05]">
+                  <span className={`num flex items-center justify-center text-[14px] font-semibold ${i === 5 ? "text-claret" : "text-white"}`} style={{ background: LAYER_TONES[i] }}>{l.k}</span>
+                  <div className="px-5 py-4">
                     <h3 className="text-[15px] font-semibold">{l.t}</h3>
                     <p className="mt-1 text-[13.5px] leading-relaxed text-white/70">{l.d}</p>
                   </div>

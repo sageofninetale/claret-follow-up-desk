@@ -55,6 +55,8 @@ try {
     const r = await page.goto(DESK, { waitUntil: "domcontentloaded" });
     ok(r && r.status() === 200, `HTTP ${r?.status()}`);
     await page.getByText("Follow-up Desk", { exact: true }).first().waitFor();
+    await page.getByText("Pipeline mix", { exact: false }).first().waitFor(); // Dashboard is the default tab
+    await goTab("My actions");
     await page.getByRole("heading", { name: /My actions today/ }).waitFor();
     return `path ${DESK_PATH}, ${myQueue.length} actions for ${me}`;
   });
@@ -149,6 +151,8 @@ try {
   // Undo our triage so the demo queue is untouched.
   for (const k of triaged.filter(Boolean)) await api("/api/state", { op: "triage", key: k, kind: null, by: "uat" });
   await page.reload({ waitUntil: "domcontentloaded" });
+  await page.getByText("Pipeline mix", { exact: false }).first().waitFor();
+  await goTab("My actions");
   await page.getByRole("heading", { name: /My actions today/ }).waitFor();
 
   await step("Needs a human look (5 items)", async () => {
