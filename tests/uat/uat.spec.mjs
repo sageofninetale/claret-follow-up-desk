@@ -232,17 +232,14 @@ try {
     return `${nc} status columns, ${cards} threads`;
   });
 
-  await step("This week", async () => {
-    await goTab("This week");
-    await page.getByText("Follow-ups done / due").first().waitFor();
-    await page.getByText("Weekly email digest for the team lead").waitFor();
-    const rows = await page.locator("main table").last().locator("tbody tr").count();
-    ok(rows >= 1, "no per-person rows");
-    return `${rows} bankers in the by-person table`;
+  await step("Dashboard overview", async () => {
+    await goTab("Dashboard");
+    await page.getByText("This week ahead").first().waitFor();
+    return "dashboard shows week ahead";
   });
 
   await step("Evaluation 100% and baseline", async () => {
-    await goTab("Evaluation");
+    await page.getByRole("button", { name: /Status accuracy|100%/ }).first().click();
     const ours = page.getByText("This agent").locator("xpath=following-sibling::div[1]");
     const base = page.getByText("Last-sender baseline").locator("xpath=following-sibling::div[1]");
     const o = (await ours.innerText()).trim(), b = (await base.innerText()).trim();

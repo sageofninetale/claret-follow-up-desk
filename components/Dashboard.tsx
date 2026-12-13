@@ -3,11 +3,12 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { ActionCard, FocusMode, post } from "./Actions";
 import Calendar from "./Calendar";
 import Overview from "./Overview";
-import { Briefing, Conflicts, Evaluation, Missed, Pipeline, PrepPack, Production, Review, Settings, ThisWeek } from "./Panels";
+import { Briefing, Conflicts, Evaluation, Missed, Pipeline, PrepPack, Production, Review, Settings } from "./Panels";
 import { ApproveBanner, Btn, STATUS_BG, ThreadDrawer, useDraft, type D } from "./Shared";
 
-const TABS = ["Dashboard", "My actions", "Team pipeline", "Calendar", "Conflicts", "Needs a human look", "Missed money", "This week", "Evaluation", "Settings", "How this runs at Claret"] as const;
-type Tab = (typeof TABS)[number];
+const TABS = ["Dashboard", "My actions", "Team pipeline", "Calendar", "Conflicts", "Needs a human look", "Missed money", "Settings", "How this runs at Claret"] as const;
+const HIDDEN = ["Evaluation"] as const;
+type Tab = (typeof TABS)[number] | (typeof HIDDEN)[number];
 
 export default function Dashboard() {
   const [data, setData] = useState<D>(null);
@@ -41,7 +42,7 @@ export default function Dashboard() {
           <div className="flex items-center gap-3"><span aria-hidden className="mt-[3px] h-3.5 w-3.5 shrink-0 self-start bg-claret" />
             <div><div className="flex flex-wrap items-baseline gap-x-2.5"><span className="text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink">Follow-up Desk</span><span className="label-mono text-slate-500">Built for Claret Capital</span></div><div className="mt-0.5 font-mono text-[10.5px] tracking-[0.02em] text-slate-500">Outreach follow-up agent · today {new Date(data.today + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</div></div></div>
           <div className="flex items-center gap-3">
-            <span className="hidden font-mono text-[10.5px] tracking-[0.02em] text-slate-500 lg:inline">{data.stats.messages} emails · {data.stats.threads} threads · {data.dataSource} · {data.backend}</span>
+            <span className="hidden items-center gap-2 rounded-full border border-claret-line bg-claret-tint px-3 py-1 text-[12px] font-medium text-claret lg:inline-flex"><span aria-hidden className="h-1.5 w-1.5 rounded-full bg-st-live" />{data.stats.threads} conversations tracked · nothing sent without you</span>
             <label className="flex items-center gap-2 text-[13px] text-slate-600">I am
               <select value={me} onChange={(e) => setMe(e.target.value)} className="min-h-8 rounded-[3px] border border-grey-2 bg-white px-2 py-1 text-[13px] font-semibold text-ink hover:border-ink">{data.team.map((m: D) => <option key={m.email} value={m.email}>{m.name}</option>)}</select></label>
           </div>
@@ -87,7 +88,6 @@ export default function Dashboard() {
         {tab === "Conflicts" && <Conflicts conflicts={data.conflicts} onOpen={setOpen} />}
         {tab === "Needs a human look" && <Review review={data.review} me={me} onOpen={setOpen} reload={load} />}
         {tab === "Missed money" && <Missed missed={data.missed} onOpen={setOpen} />}
-        {tab === "This week" && <ThisWeek w={data.weekly} onOpen={setOpen} />}
         {tab === "Evaluation" && <Evaluation ev={data.evaluation} onOpen={setOpen} source={data.dataSource} subjects={data.subjects} />}
         {tab === "Settings" && <Settings settings={data.settings} defaults={data.defaults} reload={load} me={me} />}
         {tab === "How this runs at Claret" && <Production audit={data.audit} />}
