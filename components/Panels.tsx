@@ -98,7 +98,7 @@ export function Missed({ missed, onOpen }: { missed: D[]; onOpen: (k: string) =>
   );
 }
 
-export function Evaluation({ ev, onOpen, source }: { ev: D; onOpen: (k: string) => void; source?: string }) {
+export function Evaluation({ ev, onOpen, source, subjects }: { ev: D; onOpen: (k: string) => void; source?: string; subjects?: D }) {
   const dataNote = source?.startsWith("fixture") ? "Synthetic fixture with our own answer key: a smoke test, not the real score. The real score comes from Claret's labelled threads." : `Labelled threads from ${source}. Each status is decided by rules or Claude, never edited by hand.`;
   const pct = (x: number) => `${Math.round(x * 1000) / 10}%`;
   const cols = [...STATUSES, "missing"];
@@ -119,6 +119,29 @@ export function Evaluation({ ev, onOpen, source }: { ev: D; onOpen: (k: string) 
         <div className="mb-2 text-sm font-semibold">Misses ({ev.misses.length})</div>
         <ul className="space-y-2">{ev.misses.map((m: D) => <li key={m.key} className="flex flex-wrap items-center gap-2 text-sm"><span className="font-medium">{m.company}</span> labelled <StatusBadge s={m.expected} /> we said {m.ours ? <StatusBadge s={m.ours} /> : "nothing"} <span className="text-xs text-slate-500">({Math.round(m.confidence * 100)}%)</span><span className="min-w-0 flex-1 truncate text-slate-500">&ldquo;{m.evidence}&rdquo;</span><Btn kind="ghost" onClick={() => onOpen(m.key)}>Open</Btn></li>)}</ul>
       </div>
+      {subjects ? <SubjectChart s={subjects} /> : null}
+    </div>
+  );
+}
+
+/** "What subject lines get replies": historical reply rate per subject style on this mailbox. */
+export function SubjectChart({ s }: { s: D }) {
+  const max = Math.max(...s.groups.map((g: D) => g.replyRate), 0.01);
+  const pc = (x: number) => `${Math.round(x * 100)}%`;
+  return (
+    <div className="rounded-[4px] border border-line bg-white p-4">
+      <div className="mb-1 text-sm font-semibold">What subject lines get replies</div>
+      <p className="mb-3 text-[12px] text-slate-500">Historical reply rate on this mailbox, by the style of the first email&apos;s subject ({s.threads} threads, overall {pc(s.overallReplyRate)}). Styles overlap.</p>
+      <ul className="space-y-2">{s.groups.map((g: D) => (
+        <li key={g.style} className="grid grid-cols-[minmax(0,220px)_1fr_150px] items-center gap-3 text-[12.5px]">
+          <span className="truncate text-slate-700">{g.label}</span>
+          <span className="h-2.5 overflow-hidden rounded-[2px] bg-paper-2"><span className="block h-full rounded-[2px] bg-claret" style={{ width: `${(g.replyRate / max) * 100}%` }} /></span>
+          <span className="num text-right font-mono text-[12px] text-ink">{pc(g.replyRate)} <span className="text-slate-500">n={g.n}{g.lowSample ? ", low sample" : ""}</span></span>
+        </li>))}
+      </ul>
+      {s.unused?.length ? <p className="mt-3 text-[12px] text-slate-500">Not used in this mailbox, so no rate: {s.unused.join(", ").toLowerCase()}.</p> : null}
+      {s.ab ? <p className="mt-2 text-[12.5px] text-slate-700"><b>A/B check:</b> {s.groups.find((g: D) => g.style === s.ab.a)?.label.toLowerCase()} {pc(s.ab.rateA)} (n={s.ab.nA}) vs {s.groups.find((g: D) => g.style === s.ab.b)?.label.toLowerCase()} {pc(s.ab.rateB)} (n={s.ab.nB}). {s.ab.note}</p> : null}
+      <p className="mt-2 text-[12px] text-slate-500">New-thread drafts offer two subjects (A and B) from the top styles; each pick is logged so a live A/B test can learn from real replies.</p>
     </div>
   );
 }

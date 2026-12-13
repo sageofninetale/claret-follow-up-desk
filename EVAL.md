@@ -2,7 +2,7 @@
 
 **Pass bar (set before running):** every test passes, and offline rules-only status accuracy on the fixture answer key is at least 80%. The real score is score.py on Claret's labelled threads (see the Evaluation tab).
 
-**Result: 43/43 passed** (2026-12-13T11:19Z)
+**Result: 46/46 passed** (2026-12-13T11:29Z)
 
 ## L3 rules
 
@@ -23,6 +23,12 @@
 - PASS: 'let's find time next week' stays Live
 - PASS: a clear no is Declined
 - PASS: a pointer to a colleague is Referred
+
+## Subjects
+
+- PASS: 'Introduction: Ashbrook Growth Capital' is generic and short
+- PASS: 'Venture debt for Acme' names the company and the product
+- PASS: z-test: 50/100 vs 50/100 is not significant; 80/100 vs 40/100 is
 
 ## Injection
 

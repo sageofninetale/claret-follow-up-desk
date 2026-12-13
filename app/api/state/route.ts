@@ -3,6 +3,7 @@ import { TODAY } from "@/lib/dates";
 import { getAnalysis } from "@/lib/server";
 import { loadState, saveState } from "@/lib/state";
 import { briefing, buildView } from "@/lib/view";
+import { subjectStats } from "@/lib/subjects";
 import { DEFAULT_SETTINGS, type Status } from "@/lib/types";
 import { DEMO_MODE, READ_ONLY, demoLoadState, demoStateCookie } from "@/lib/demo";
 export const dynamic = "force-dynamic";
@@ -21,7 +22,7 @@ export async function GET(req: Request) {
     // No thread bodies or CRM records here: the drawer fetches one thread from /api/thread on open.
     // Trim: drop null/false fields and the long Graph message id (the thread endpoint carries it).
     const lean = (k: string, val: unknown) => (val === null || val === false || k === "evidenceMsgId" ? undefined : val);
-    body = JSON.stringify({ today: TODAY, team: a.team, dataSource: a.dataSource, backend: a.backend, generatedAt: a.generatedAt, stats: a.stats, settings: st.settings, defaults: DEFAULT_SETTINGS, audit: st.audit.slice(-50).reverse(), ...v, briefings, demo: DEMO_MODE }, lean);
+    body = JSON.stringify({ today: TODAY, team: a.team, dataSource: a.dataSource, backend: a.backend, generatedAt: a.generatedAt, stats: a.stats, settings: st.settings, defaults: DEFAULT_SETTINGS, audit: st.audit.slice(-50).reverse(), ...v, briefings, subjects: subjectStats(a), demo: DEMO_MODE }, lean);
     if (memo.size > 50) memo.delete(memo.keys().next().value!);
     memo.set(k, body);
   }
@@ -45,6 +46,9 @@ export async function POST(req: Request) {
   } else if (b.op === "settings") {
     st.settings = { ...DEFAULT_SETTINGS, ...(b.settings ?? {}) };
     st.audit.push({ at, by: b.by, what: "Timing rules changed" });
+  } else if (b.op === "subject-pick") {
+    // Live A/B log: which subject option the banker chose. Production joins this to replies later.
+    st.audit.push({ at, by: b.by, key: b.key, what: `Subject ${b.option} picked (${b.style}): ${String(b.subject).slice(0, 80)}` });
   } else if (b.op === "reset-demo") {
     st.triage = {}; st.corrections = {};
     st.audit.push({ at, what: "Demo reset" });

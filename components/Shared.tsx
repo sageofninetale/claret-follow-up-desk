@@ -150,8 +150,12 @@ export function useDraft() {
 
 export function DraftBox({ draft, loading, editing, onEdit, onChange, autoFocusEdit }: { draft: D; loading: boolean; editing?: boolean; onEdit?: (v: boolean) => void; onChange?: (b: string) => void; autoFocusEdit?: boolean }) {
   const [copied, setCopied] = useState(false);
+  const [pick, setPick] = useState("A");
   const ta = useRef<HTMLTextAreaElement>(null);
   useEffect(() => { if (editing && autoFocusEdit) ta.current?.focus(); }, [editing, autoFocusEdit]);
+  const opts: D[] = draft?.subjectOptions ?? [];
+  const subject = opts.find((o) => o.id === pick)?.subject ?? draft?.subject;
+  const choose = (o: D) => { setPick(o.id); fetch("/api/state", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ op: "subject-pick", key: draft.key, option: o.id, style: o.style, subject: o.subject, by: typeof localStorage !== "undefined" ? localStorage.getItem("me") : null }) }).catch(() => {}); };
   if (loading) return <div className="rounded-[3px] border border-dashed border-grey-2 bg-white p-4 text-sm text-slate-500">Writing a draft in your tone from your previous sent emails...</div>;
   if (!draft) return null;
   if (draft.blocked) return <div className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900"><b>No draft: stop list.</b> {draft.reason}.</div>;
@@ -159,13 +163,18 @@ export function DraftBox({ draft, loading, editing, onEdit, onChange, autoFocusE
   return (
     <div className={`rounded-xl border bg-white ${failed.length ? "border-amber-300" : "border-slate-200"}`}>
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 px-3 py-2">
-        <span className="min-w-0 truncate text-sm font-medium text-slate-800">{draft.subject}</span>
+        <span className="min-w-0 truncate text-sm font-medium text-slate-800">{subject}</span>
         <div className="flex items-center gap-2">
           <span className="font-mono text-[10px] text-slate-400">{draft.source === "llm" ? `Claude, styled on ${draft.styleExamples} of your emails` : "template"}</span>
           {onEdit && <Btn kind="ghost" onClick={() => onEdit(!editing)}>{editing ? "Done" : "Edit"}</Btn>}
-          <Btn onClick={() => { navigator.clipboard?.writeText(`${draft.subject}\n\n${draft.body}`); setCopied(true); setTimeout(() => setCopied(false), 1500); }}>{copied ? "Copied" : "Copy"}</Btn>
+          <Btn onClick={() => { navigator.clipboard?.writeText(`${subject}\n\n${draft.body}`); setCopied(true); setTimeout(() => setCopied(false), 1500); }}>{copied ? "Copied" : "Copy"}</Btn>
         </div>
       </div>
+      {opts.length > 1 && <div className="space-y-1 border-b border-slate-100 px-3 py-2 text-[12px]" role="radiogroup" aria-label="Subject line">
+        <div className="text-[11px] text-slate-500">New thread: pick a subject. Rates are historical on this mailbox, not a prediction.</div>
+        {opts.map((o) => <label key={o.id} className="flex cursor-pointer items-baseline gap-2"><input type="radio" name={`subj-${draft.key}`} checked={pick === o.id} onChange={() => choose(o)} /><span className="font-semibold text-slate-800">{o.id}: {o.subject}</span><span className="text-[11px] text-slate-500">{o.tag}</span></label>)}
+      </div>}
+      {draft.subjectNote && <div className="border-b border-slate-100 px-3 py-1 text-[11px] text-slate-500">{draft.subjectNote}</div>}
       {draft.checks && <div className={`flex flex-wrap items-center gap-1.5 border-b px-3 py-1.5 text-[11px] ${failed.length ? "border-amber-200 bg-amber-50 text-amber-900" : "border-slate-100 text-emerald-800"}`}>
         {failed.length ? <><b>Check before sending:</b>{failed.map((c: D) => <span key={c.id} className="rounded bg-amber-100 px-1.5 py-0.5">{c.label}: {c.detail}</span>)}</> : <><span className="inline-flex items-center gap-1 rounded-[2px] bg-white px-1.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-ink ring-1 ring-ink"><span aria-hidden>&#10003;</span>Checks passed</span><span className="text-slate-500">facts in thread, no commitments, right recipient, contact allowed, under 120 words{draft.regenerated ? " (fixed on second pass)" : ""}</span></>}
         {draft.to && <span className="ml-auto text-slate-500">To: {draft.to}</span>}

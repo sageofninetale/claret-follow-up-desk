@@ -85,7 +85,7 @@ export default function Dashboard() {
         {tab === "Needs a human look" && <Review review={data.review} me={me} onOpen={setOpen} reload={load} />}
         {tab === "Missed money" && <Missed missed={data.missed} onOpen={setOpen} />}
         {tab === "This week" && <ThisWeek w={data.weekly} onOpen={setOpen} />}
-        {tab === "Evaluation" && <Evaluation ev={data.evaluation} onOpen={setOpen} source={data.dataSource} />}
+        {tab === "Evaluation" && <Evaluation ev={data.evaluation} onOpen={setOpen} source={data.dataSource} subjects={data.subjects} />}
         {tab === "Settings" && <Settings settings={data.settings} defaults={data.defaults} reload={load} me={me} />}
         {tab === "How this runs at Claret" && <Production audit={data.audit} />}
       </main>

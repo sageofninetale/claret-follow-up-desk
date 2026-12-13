@@ -1,0 +1,75 @@
+{
+ "unused": [
+  "Mentions their raise",
+  "Asks a question",
+  "Has a number or amount",
+  "Warm intro or mutual contact"
+ ],
+ "threads": 250,
+ "overallReplyRate": 0.576,
+ "groups": [
+  {
+   "style": "product",
+   "label": "Says venture debt or financing",
+   "n": 73,
+   "replied": 44,
+   "meetings": 5,
+   "replyRate": 0.6027397260273972,
+   "meetingRate": 0.0684931506849315,
+   "lowSample": false
+  },
+  {
+   "style": "short",
+   "label": "Short (under 6 words)",
+   "n": 168,
+   "replied": 100,
+   "meetings": 14,
+   "replyRate": 0.5952380952380952,
+   "meetingRate": 0.08333333333333333,
+   "lowSample": false
+  },
+  {
+   "style": "company",
+   "label": "Names the company",
+   "n": 162,
+   "replied": 94,
+   "meetings": 12,
+   "replyRate": 0.5802469135802469,
+   "meetingRate": 0.07407407407407407,
+   "lowSample": false
+  },
+  {
+   "style": "generic",
+   "label": "Generic (Introduction, Quick intro)",
+   "n": 88,
+   "replied": 50,
+   "meetings": 10,
+   "replyRate": 0.5681818181818182,
+   "meetingRate": 0.11363636363636363,
+   "lowSample": false
+  },
+  {
+   "style": "long",
+   "label": "Long (6+ words)",
+   "n": 82,
+   "replied": 44,
+   "meetings": 8,
+   "replyRate": 0.5365853658536586,
+   "meetingRate": 0.0975609756097561,
+   "lowSample": false
+  }
+ ],
+ "ab": {
+  "a": "company",
+  "b": "generic",
+  "nA": 162,
+  "nB": 88,
+  "rateA": 0.5802469135802469,
+  "rateB": 0.5681818181818182,
+  "z": 0.18435946078006527,
+  "p": 0.8537314952542867,
+  "significant": false,
+  "note": "Not statistically significant (p = 0.85): this mailbox is too small to say one style is better. Treat it as a hypothesis for a live A/B test."
+ },
+ "basis": "Historical reply rate on this mailbox: a thread counts as replied if any human (not an auto-reply or bounce) wrote back. Styles overlap, so one subject can sit in several groups."
+}

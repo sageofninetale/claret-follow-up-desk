@@ -16,7 +16,8 @@
     "analyse": "tsx scripts/analyse.ts",
     "test:uat": "node tests/uat/uat.spec.mjs",
     "test:uat:headed": "HEADED=1 node tests/uat/uat.spec.mjs",
-    "test:perf": "node tests/uat/perf.mjs"
+    "test:perf": "node tests/uat/perf.mjs",
+    "subjects": "tsx scripts/subjects.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
