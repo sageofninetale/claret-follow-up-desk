@@ -82,7 +82,7 @@ export default function Dashboard() {
             </div>
           </div>
         )}
-        {tab === "Dashboard" && <Overview data={data} onTab={(t) => setTab(t as Tab)} onOpen={setOpen} />}
+        {tab === "Dashboard" && <Overview data={data} me={me} onTab={(t) => setTab(t as Tab)} onOpen={setOpen} />}
         {tab === "Team pipeline" && <Pipeline items={data.items} team={data.team} onOpen={setOpen} />}
         {tab === "Calendar" && <Calendar items={data.items} me={me} today={data.today} onOpen={setOpen} />}
         {tab === "Conflicts" && <Conflicts conflicts={data.conflicts} onOpen={setOpen} />}
