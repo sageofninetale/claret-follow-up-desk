@@ -14,11 +14,11 @@
   --color-line: #D8D4CD;
   --color-line-soft: #E6E2DB;
 
-  /* Claret accent (10:1 on white). Takes red's role: attention, overdue, focus, brand mark. */
-  --color-claret: #7A1F3D;
-  --color-claret-strong: #5E1730;
-  --color-claret-tint: #F6ECEF;
-  --color-claret-line: #E2C2CC;
+  /* Claret accent: Claret Capital's plum #5F0F40 (from claret-capital.com theme CSS), 13:1 on white. Takes red's role: attention, overdue, focus, brand mark. */
+  --color-claret: #5F0F40;
+  --color-claret-strong: #4A0B32;
+  --color-claret-tint: #F4EBF0;
+  --color-claret-line: #DCC3D2;
 
   /* "accent" = ink: primary buttons are ink, links read as ink with an underline */
   --color-accent: #111214;
@@ -38,17 +38,17 @@
   --color-slate-900: #111214;
 
   /* Attention family (rose, red) = claret */
-  --color-rose-50: #F6ECEF;
-  --color-rose-100: #F0DEE4;
-  --color-rose-200: #E2C2CC;
-  --color-rose-300: #CF9DAD;
-  --color-rose-600: #7A1F3D;
-  --color-rose-700: #7A1F3D;
-  --color-rose-800: #6A1A35;
-  --color-rose-900: #4E1327;
-  --color-red-50: #F6ECEF;
-  --color-red-200: #E2C2CC;
-  --color-red-700: #7A1F3D;
+  --color-rose-50: #F4EBF0;
+  --color-rose-100: #ECDCE5;
+  --color-rose-200: #DCC3D2;
+  --color-rose-300: #C59AB4;
+  --color-rose-600: #5F0F40;
+  --color-rose-700: #5F0F40;
+  --color-rose-800: #540D39;
+  --color-rose-900: #3E0A2A;
+  --color-red-50: #F4EBF0;
+  --color-red-200: #DCC3D2;
+  --color-red-700: #5F0F40;
 
   /* Positive family (emerald) = ink. Good news is calm, not green. */
   --color-emerald-50: #F4F2EE;
@@ -94,7 +94,7 @@
   /* Flat surfaces: only a panel shadow for drawers */
   --shadow-xl: -12px 0 32px rgb(17 18 20 / 0.12);
 
-  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-sans: var(--font-brand-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --font-mono: var(--font-martian), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -119,3 +119,8 @@ kbd { font-family: var(--font-mono); font-size: 10.5px; line-height: 1.5; border
 
 select, input, textarea { border-radius: 3px; }
 ::selection { background: var(--color-claret-tint); }
+
+/* Landing page reveals: seek-safe CSS transitions, only after JS opts in */
+html.reveal-on [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity 700ms cubic-bezier(.2,.7,.2,1), transform 700ms cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+html.reveal-on [data-reveal][data-shown="1"] { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { html.reveal-on [data-reveal] { opacity: 1; transform: none; transition: none; } }

@@ -91,7 +91,7 @@ export function Evaluation({ ev, onOpen, source }: { ev: D; onOpen: (k: string) 
   const cols = [...STATUSES, "missing"];
   return (
     <div className="space-y-5">
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-3 gap-3 [&>*]:mb-2">
         <div className="rounded-[4px] border border-line bg-white p-4"><div className="label-mono text-slate-500">Last-sender baseline</div><div className="text-3xl font-semibold text-slate-500">{pct(ev.baseline)}</div><div className="text-xs text-slate-500">our message last = Awaiting, else Live</div></div>
         <div className="brand-mark mb-2 mr-2 rounded-[4px] bg-white p-4"><div className="label-mono text-claret">This agent</div><div className="text-3xl font-semibold text-accent">{pct(ev.ours)}</div><div className="text-xs text-slate-500">{Math.round(ev.ours * ev.n)} of {ev.n} labelled threads</div></div>
         {ev.withCorrections !== ev.ours ? <div className="rounded-[4px] border border-line bg-white p-4"><div className="label-mono text-slate-500">After human review</div><div className="text-3xl font-semibold text-emerald-700">{pct(ev.withCorrections)}</div><div className="text-xs text-slate-500">with one-click corrections applied</div></div>
@@ -262,7 +262,7 @@ export function Briefing({ text, person }: { text: string; person: string }) {
     <div className="rounded-[4px] border border-line bg-white p-4">
       <div className="mb-2 flex items-center justify-between gap-2"><div className="text-sm font-semibold">Morning briefing</div>
         <div className="flex items-center gap-2"><Btn kind={playing ? "secondary" : "primary"} onClick={async () => { if (playing) { stop.current?.(); setPlaying(false); return; } setPlaying(true); setW(0); stop.current = await speak(text, person, setW, () => { setPlaying(false); setW(-1); }, setDur); }}>{playing ? "Stop" : "Play briefing"}</Btn><span className="text-xs tabular-nums text-slate-500">{mmss}</span></div></div>
-      <p className="text-[15px] leading-relaxed text-slate-700">{words.map((x, i) => <span key={i} className={i === w ? "rounded bg-accent px-0.5 text-white" : i < w ? "text-slate-900" : ""}>{x} </span>)}</p>
+      <p className="text-[14px] leading-relaxed text-slate-700">{words.map((x, i) => <span key={i} className={i === w ? "rounded bg-accent px-0.5 text-white" : i < w ? "text-slate-900" : ""}>{x} </span>)}</p>
     </div>
   );
 }

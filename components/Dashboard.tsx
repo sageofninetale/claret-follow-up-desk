@@ -36,7 +36,7 @@ export default function Dashboard() {
       <header className="border-b border-line bg-white">
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 px-6 py-3.5">
           <div className="flex items-center gap-3"><span aria-hidden className="mt-[3px] h-3.5 w-3.5 shrink-0 self-start bg-claret" />
-            <div><div className="flex flex-wrap items-baseline gap-x-2.5"><span className="text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink">Follow-up Desk</span><span className="label-mono text-slate-500">for Claret Capital</span></div><div className="mt-0.5 font-mono text-[10.5px] tracking-[0.02em] text-slate-500">Outreach follow-up agent · today {new Date(data.today + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</div></div></div>
+            <div><div className="flex flex-wrap items-baseline gap-x-2.5"><span className="text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink">Follow-up Desk</span><span className="label-mono text-slate-500">Built for Claret Capital</span></div><div className="mt-0.5 font-mono text-[10.5px] tracking-[0.02em] text-slate-500">Outreach follow-up agent · today {new Date(data.today + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</div></div></div>
           <div className="flex items-center gap-3">
             <span className="hidden font-mono text-[10.5px] tracking-[0.02em] text-slate-500 lg:inline">{data.stats.messages} emails · {data.stats.threads} threads · {data.dataSource} · {data.backend}</span>
             <label className="flex items-center gap-2 text-[13px] text-slate-600">I am
@@ -57,8 +57,8 @@ export default function Dashboard() {
         )}
 
         {tab === "My actions" && (
-          <div className="grid grid-cols-3 gap-6">
-            <div className="col-span-2 space-y-4">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div className="space-y-4 lg:col-span-2">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-[22px] font-semibold tracking-[-0.015em] text-ink">My actions today <span className="num text-[15px] font-normal text-slate-500">({mine.length})</span></h2>
                 <div className="flex gap-2"><Btn kind="primary" disabled={!mine.length} onClick={() => setFocus(true)}>Start triage <kbd className="ml-1">T</kbd></Btn></div>

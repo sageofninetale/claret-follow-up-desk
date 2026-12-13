@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FollowUpDesk//EN
+BEGIN:VEVENT
+UID:1797159588901@followupdesk
+DTSTAMP:20261213T105948Z
+DTSTART;TZID=Europe/London:20261211T140000
+DTEND;TZID=Europe/London:20261211T143000
+SUMMARY:Lumiar Clear x Ashbrook: venture debt intro
+DESCRIPTION:PREP PACK: Lumiar Clear\nStage: Contacted fintech\n\nStory so f
+ ar: Eleanor contacted Sara Rossi\, CFO of Lumiar Clear\, a Paris B2B payme
+ nts company\, on 2 Dec about a venture debt facility following its €10.5m 
+ Series A led by Ironleaf Capital in July 2025. Sara replied with interest 
+ and asked how long closing takes and whether investor sign-off is needed\;
+  Eleanor said six to eight weeks and that Ashbrook works alongside existin
+ g investors. Both agreed a call for Friday 11 December at 14:00\, but no t
+ ime zone was given (London or Paris)\, and that date is already two days p
+ ast\, so it is unclear whether the call happened.\n\nWhat's new:\n- none\n
+ \nQuestions:\n- Your Series A of €10.5m closed in July 2025\, about 17 mon
+ ths ago\, and you have 34 staff. What is your current cash balance\, month
+ ly net burn and runway in months\, and how much would a facility of €3-5m 
+ extend it?\n- What are your current ARR\, payment volume processed and ble
+ nded take rate\, and how have they grown since the Series A? What share of
+  revenue comes from your top 10 clients?\n- When do you plan to raise a Se
+ ries B\, and have Ironleaf Capital and Tallis Bridge Capital told you how 
+ much they would put into an insider bridge or the next round?\n- How would
+  you use the debt: to fund growth hires\, to extend runway to the Series B
+ \, or to cover working capital or settlement float? Are any client or safe
+ guarded funds held on balance sheet that we must exclude from a minimum ca
+ sh covenant?\n- Which licence do you operate under (for example a payment 
+ institution or EMI licence from the ACPR)\, and what regulatory capital mu
+ st you hold? Do you have any existing debt\, liens or negative pledges tha
+ t would affect our security package or covenants?
+ATTENDEE;CN=Eleanor Whitcombe:mailto:eleanor.whitcombe@ashbrookgc.com
+ATTENDEE;CN=Sara Rossi:mailto:sara.rossi@lumiarclear.co
+END:VEVENT
+END:VCALENDAR

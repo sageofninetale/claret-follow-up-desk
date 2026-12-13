@@ -5,10 +5,10 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 export type D = any;
 export const STATUS_TONE: Record<string, string> = {
   "Awaiting reply": "bg-white text-slate-600 ring-line",
-  Live: "bg-white text-ink ring-grey-2",
-  "Meeting booked": "bg-white text-ink ring-slate-300",
+  Live: "bg-white text-ink ring-line",
+  "Meeting booked": "bg-white text-ink ring-line",
   "Not now": "bg-paper text-slate-600 ring-line",
-  Referred: "bg-white text-ink ring-slate-300",
+  Referred: "bg-white text-ink ring-line",
   Declined: "bg-paper text-slate-500 ring-line",
   "Bounced/OOO": "bg-paper text-slate-500 ring-line",
 };
@@ -17,14 +17,14 @@ const STATUS_SHAPE: Record<string, string> = {
   "Awaiting reply": "h-2 w-2 rounded-full border-[1.5px] border-slate-500",
   Live: "h-2 w-2 bg-ink",
   "Meeting booked": "h-2 w-2 rounded-full bg-ink",
-  "Not now": "h-2 w-2 rounded-full border-[1.5px] border-slate-500 bg-[linear-gradient(90deg,#5E6167_50%,transparent_50%)]",
+  "Not now": "relative h-2 w-2 overflow-hidden rounded-full border-[1.5px] border-slate-500",
   Referred: "h-0 w-0 border-y-[4px] border-l-[7px] border-y-transparent border-l-ink",
   Declined: "h-[1.5px] w-2 bg-slate-500",
   "Bounced/OOO": "h-2 w-2 border border-dashed border-slate-500",
 };
 export const STATUSES = ["Awaiting reply", "Live", "Meeting booked", "Not now", "Referred", "Declined", "Bounced/OOO"];
 export function StatusBadge({ s }: { s: string }) {
-  return <span className={`inline-flex h-[22px] items-center gap-1.5 whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ring-1 ring-inset ${STATUS_TONE[s] ?? ""}`}><span aria-hidden className={`inline-block shrink-0 ${STATUS_SHAPE[s] ?? "h-2 w-2 bg-slate-400"}`} />{s}</span>;
+  return <span className={`inline-flex h-[22px] items-center gap-1.5 whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ring-1 ring-inset ${STATUS_TONE[s] ?? ""}`}><span aria-hidden className={`inline-block shrink-0 ${STATUS_SHAPE[s] ?? "h-2 w-2 bg-slate-400"}`}>{s === "Not now" ? <span className="absolute inset-y-0 left-0 w-1/2 bg-slate-500" /> : null}</span>{s}</span>;
 }
 export function Pill({ children, tone = "slate" }: { children: ReactNode; tone?: "slate" | "green" | "red" | "amber" | "claret" | "blue" }) {
   const t = { slate: "bg-paper-2 text-slate-700", green: "bg-ink text-white border-l-[3px] border-l-claret", red: "bg-claret-tint text-claret ring-1 ring-inset ring-claret-line", amber: "bg-amber-50 text-amber-900 ring-1 ring-inset ring-amber-300", claret: "bg-claret text-white", blue: "bg-white text-ink ring-1 ring-inset ring-ink" }[tone];
@@ -84,7 +84,7 @@ export function ThreadDrawer({ thread, item, onClose }: { thread: D; item: D; on
         </div>
         <ol className="space-y-3">
           {thread.messages.map((m: D) => (
-            <li key={m.id} className={`rounded-[3px] border p-3 text-sm ${m.id === item?.evidenceMsgId ? "border-claret-line border-l-[3px] border-l-claret bg-white" : m.outbound ? "border-line-soft bg-paper" : "border-line"}`}>
+            <li key={m.id} className={`rounded-[3px] border p-3 text-sm ${m.id === item?.evidenceMsgId ? "border-claret-line border-l-[3px] !border-l-claret bg-white" : m.outbound ? "border-line-soft bg-paper" : "border-line"}`}>
               <div className="mb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
                 <span className="font-medium text-slate-800">{m.outbound ? "Us: " : ""}{m.fromName} {m.auto && <Pill tone="amber">{m.auto === "bounce" ? "bounce" : "auto-reply"}</Pill>}</span>
                 <span className="num text-[11px]">{new Date(m.date).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" })}</span>

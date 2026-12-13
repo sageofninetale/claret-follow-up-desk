@@ -1,0 +1,129 @@
+{
+  "at": "2026-12-13T10:59:52.385Z",
+  "url": "http://localhost:3001/desk",
+  "pass": 15,
+  "fail": 0,
+  "pageErrors": [],
+  "results": [
+    {
+      "step": "01",
+      "name": "Load desk",
+      "status": "PASS",
+      "detail": "path /desk, 6 actions for eleanor.whitcombe@ashbrookgc.com",
+      "ms": 474,
+      "shot": "shots/01-load-desk.png"
+    },
+    {
+      "step": "02",
+      "name": "Missed-money banner and list",
+      "status": "PASS",
+      "detail": "10 companies listed",
+      "ms": 332,
+      "shot": "shots/02-missed-money-banner-and-list.png"
+    },
+    {
+      "step": "03",
+      "name": "My actions cards with evidence quotes",
+      "status": "PASS",
+      "detail": "6 cards, 6 evidence quotes, briefing 0:20 (not played)",
+      "ms": 62,
+      "shot": "shots/03-my-actions-cards-with-evidence-quotes.png"
+    },
+    {
+      "step": "04",
+      "name": "Open thread drawer",
+      "status": "PASS",
+      "detail": "2 messages, 1 highlighted evidence",
+      "ms": 98,
+      "shot": "shots/04-open-thread-drawer.png"
+    },
+    {
+      "step": "05",
+      "name": "Open draft: checks passed chip and approve banner",
+      "status": "PASS",
+      "detail": "card 1",
+      "ms": 170,
+      "shot": "shots/05-open-draft-checks-passed-chip-and-approve-banner.png"
+    },
+    {
+      "step": "06",
+      "name": "Triage mode: T, Enter, S, Down, Esc",
+      "status": "PASS",
+      "detail": "counter 0 to 2 of 6; Down moved 3 to 4; Esc closed (S was followed by 1 to complete the snooze)",
+      "ms": 450,
+      "shot": "shots/06-triage-mode-t-enter-s-down-esc.png"
+    },
+    {
+      "step": "07",
+      "name": "Needs a human look (5 items)",
+      "status": "PASS",
+      "detail": "5 items, badge 5",
+      "ms": 250,
+      "shot": "shots/07-needs-a-human-look-5-items.png"
+    },
+    {
+      "step": "08",
+      "name": "Debt-window badge",
+      "status": "PASS",
+      "detail": "4 badge(s) for marcus.adeyemi@ashbrookgc.com (first banker has none; switched 'I am')",
+      "ms": 310,
+      "shot": "shots/08-debt-window-badge.png"
+    },
+    {
+      "step": "09",
+      "name": "Prep pack opens and .ics downloads",
+      "status": "PASS",
+      "detail": "Lumiar-Clear-meeting.ics (2245 bytes), pack 2 of 2",
+      "ms": 509,
+      "shot": "shots/09-prep-pack-opens-and-ics-downloads.png"
+    },
+    {
+      "step": "10",
+      "name": "Conflicts (19) with handover note",
+      "status": "PASS",
+      "detail": "19 conflicts; note: \"Hi Daniel, quick one on Lyro: we have both been in touch. Wi...\"",
+      "ms": 308,
+      "shot": "shots/10-conflicts-19-with-handover-note.png"
+    },
+    {
+      "step": "11",
+      "name": "Team pipeline",
+      "status": "PASS",
+      "detail": "7 status columns, 250 threads",
+      "ms": 323,
+      "shot": "shots/11-team-pipeline.png"
+    },
+    {
+      "step": "12",
+      "name": "This week",
+      "status": "PASS",
+      "detail": "10 bankers in the by-person table",
+      "ms": 248,
+      "shot": "shots/12-this-week.png"
+    },
+    {
+      "step": "13",
+      "name": "Evaluation 100% and baseline",
+      "status": "PASS",
+      "detail": "agent 100%, baseline 47.5%",
+      "ms": 242,
+      "shot": "shots/13-evaluation-100-and-baseline.png"
+    },
+    {
+      "step": "14",
+      "name": "Settings: change a rule, recompute, reset",
+      "status": "PASS",
+      "detail": "follow-up days 7 to 10: due dates/actions recomputed; reset to 7",
+      "ms": 1355,
+      "shot": "shots/14-settings-change-a-rule-recompute-reset.png"
+    },
+    {
+      "step": "15",
+      "name": "How this runs at Claret: trust stack L1 to L6",
+      "status": "PASS",
+      "detail": "L1 to L6 visible",
+      "ms": 265,
+      "shot": "shots/15-how-this-runs-at-claret-trust-stack-l1-to-l6.png"
+    }
+  ]
+}

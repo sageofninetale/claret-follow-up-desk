@@ -113,7 +113,7 @@ export function buildView(a: Analysis, st: AppState, today = TODAY) {
     const recOwner = tie && co?.owner && l.some((x) => x.owner === co.owner) ? co.owner : top.owner;
     const why = tie && recOwner === co?.owner ? "Both threads equally warm, so the CRM owner keeps it" : `${teamName.get(top.owner) ?? top.owner} has the most advanced thread (${top.status}, last activity ${fmt(top.lastActivity)})`;
     return { companyId: id, company: co?.name ?? top.company, crmOwner: co?.owner ?? "", threads: l.map((x) => ({ key: x.key, owner: x.owner, ownerName: x.ownerName, status: x.status, last: x.lastActivity })), recommendedOwner: recOwner, recommendedOwnerName: teamName.get(recOwner) ?? recOwner, why,
-      handover: l.filter((x) => x.owner !== recOwner).map((x) => ({ to: x.owner, toName: x.ownerName, note: handoverNote(x.ownerName, teamName.get(recOwner) ?? recOwner, co?.name ?? x.company, ranked.find((y) => y.owner === recOwner) ?? top) })) };
+      handover: l.filter((x, i) => x.owner !== recOwner && l.findIndex((y) => y.owner === x.owner) === i).map((x) => ({ to: x.owner, toName: x.ownerName, note: handoverNote(x.ownerName, teamName.get(recOwner) ?? recOwner, co?.name ?? x.company, ranked.find((y) => y.owner === recOwner) ?? top) })) };
   });
 
   // Missed money: said Not now, nobody followed up, then they raised

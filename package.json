@@ -13,7 +13,10 @@
     "models:download": "tsx scripts/download-models.ts",
     "postinstall": "node scripts/prune-onnx.mjs",
     "load-real": "tsx scripts/load-real.ts",
-    "analyse": "tsx scripts/analyse.ts"
+    "analyse": "tsx scripts/analyse.ts",
+    "test:uat": "node tests/uat/uat.spec.mjs",
+    "test:uat:headed": "HEADED=1 node tests/uat/uat.spec.mjs",
+    "test:perf": "node tests/uat/perf.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
@@ -33,6 +36,7 @@
     "@types/papaparse": "^5.5.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "playwright-core": "^1.66.0",
     "tailwindcss": "^4.3.5",
     "tsx": "^4",
     "typescript": "^5"
