@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { post } from "./Actions";
-import { Btn, Evidence, Pill, STATUSES, STATUS_BG, STATUS_BORDER_L, STATUS_BORDER_T, StatusBadge, fmt, type D } from "./Shared";
+import { Btn, Evidence, Pill, STATUSES, STATUS_BG, STATUS_BORDER_L, STATUS_BORDER_T, StatusBadge, fmt, type D, STATUS_CARD } from "./Shared";
 
 export function Pipeline({ items, team, onOpen }: { items: D[]; team: D[]; onOpen: (k: string) => void }) {
   const [owner, setOwner] = useState("all");
@@ -28,7 +28,7 @@ export function Pipeline({ items, team, onOpen }: { items: D[]; team: D[]; onOpe
           <div key={s} className="min-w-0">
             <div className={`mb-3 flex items-center justify-between gap-1 border-t-4 pt-2 ${STATUS_BORDER_T[s]}`}><span className="truncate text-[12px] font-semibold text-ink">{s}</span><span className="num rounded-[2px] bg-white px-1.5 font-mono text-[11px] text-slate-500">{col.length}</span></div>
             <ul className="space-y-2">
-              {col.map((i: D, n: number) => <li key={i.key} className={n >= 8 && !open ? "hidden" : undefined}><button onClick={() => onOpen(i.key)} title={`${i.ownerName} · last ${fmt(i.lastActivity)}${i.conflictHold ? " · On hold: colleague owns it" : ""}`} className={`w-full rounded-[3px] border-l-[3px] bg-white px-3 py-2.5 text-left shadow-[0_1px_0_rgba(17,18,20,0.04)] transition-shadow hover:shadow-[0_2px_8px_rgba(17,18,20,0.08)] ${STATUS_BORDER_L[s]}`}>
+              {col.map((i: D, n: number) => <li key={i.key} className={n >= 8 && !open ? "hidden" : undefined}><button onClick={() => onOpen(i.key)} title={`${i.ownerName} · last ${fmt(i.lastActivity)}${i.conflictHold ? " · On hold: colleague owns it" : ""}`} className={`w-full rounded-[3px] border border-l-[6px] px-3 py-2.5 text-left shadow-[0_1px_0_rgba(17,18,20,0.04)] transition-shadow hover:shadow-[0_2px_8px_rgba(17,18,20,0.08)] ${STATUS_CARD[s]}`}>
                 <div className="truncate text-[14px] font-medium leading-snug text-ink">{i.company}</div>
                 {i.contact && <div className="mt-0.5 truncate text-[12px] text-slate-500">{i.contact}</div>}
                 <div className="mt-1.5 flex items-center justify-between gap-2 font-mono text-[12px] text-slate-500"><span aria-label={`Owner ${i.ownerName}`}>{String(i.ownerName).split(" ").map((w: string) => w[0]).join("").slice(0, 2).toUpperCase()}</span>{i.due && !i.conflictHold ? <span className="truncate">{fmt(i.due)}</span> : null}</div>

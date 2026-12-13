@@ -19,6 +19,15 @@ export const STATUS_BG: Record<string, string> = {
 export const STATUS_BORDER_L: Record<string, string> = {
   "Awaiting reply": "border-l-st-awaiting", Live: "border-l-st-live", "Meeting booked": "border-l-st-meeting", "Not now": "border-l-st-notnow", Referred: "border-l-st-referred", Declined: "border-l-st-declined", "Bounced/OOO": "border-l-st-bounced",
 };
+export const STATUS_CARD: Record<string, string> = {
+  "Awaiting reply": "bg-st-awaiting-tint border-st-awaiting-line border-l-st-awaiting",
+  Live: "bg-st-live-tint border-st-live-line border-l-st-live",
+  "Meeting booked": "bg-st-meeting-tint border-st-meeting-line border-l-st-meeting",
+  "Not now": "bg-st-notnow-tint border-st-notnow-line border-l-st-notnow",
+  Referred: "bg-st-referred-tint border-st-referred-line border-l-st-referred",
+  Declined: "bg-st-declined-tint border-st-declined-line border-l-st-declined",
+  "Bounced/OOO": "bg-st-bounced-tint border-st-bounced-line border-l-st-bounced",
+};
 export const STATUS_BORDER_T: Record<string, string> = {
   "Awaiting reply": "border-t-st-awaiting", Live: "border-t-st-live", "Meeting booked": "border-t-st-meeting", "Not now": "border-t-st-notnow", Referred: "border-t-st-referred", Declined: "border-t-st-declined", "Bounced/OOO": "border-t-st-bounced",
 };
