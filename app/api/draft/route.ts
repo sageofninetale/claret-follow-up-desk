@@ -21,8 +21,8 @@ export async function POST(req: Request) {
   out.key = t.key;
   if (NEW_THREAD.has(kind)) {
     // New thread: two subject options from the best historical styles on this mailbox; the banker picks one.
-    const sig = a.signals.find((x) => x.id === t.signal?.id);
-    const opts = subjectOptions(a, t, { signalHeadline: kind === "reconnect" ? sig?.headline ?? t.signal?.headline : null });
+    const sig = a.signals.find((x) => x.id === t.signal?.id) ?? t.signal;
+    const opts = subjectOptions(a, t, kind === "intro" ? { referrer: t.contactName, referral: t.extracted.referral?.name } : { signal: sig ? { headline: sig.headline, date: sig.date, type: sig.type } : null });
     if (opts.length) { out.subjectOptions = opts; out.subject = opts[0].subject; }
   } else if (kind !== "warmintro") {
     // Inside an existing thread: keep "Re: original subject" so Outlook threads it.

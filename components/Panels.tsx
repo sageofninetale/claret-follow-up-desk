@@ -295,10 +295,19 @@ export function Briefing({ text, person }: { text: string; person: string }) {
   const words = text.split(/\s+/);
   useEffect(() => () => stop.current?.(), []);
   return (
-    <div className="rounded-[4px] border border-line bg-white p-4">
-      <div className="mb-2 flex items-center justify-between gap-2"><div className="text-sm font-semibold">Morning briefing</div>
-        <div className="flex items-center gap-2"><Btn kind={playing ? "secondary" : "primary"} onClick={async () => { if (playing) { stop.current?.(); setPlaying(false); return; } setPlaying(true); setW(0); stop.current = await speak(text, person, setW, () => { setPlaying(false); setW(-1); }, setDur); }}>{playing ? "Stop" : "Play briefing"}</Btn><span className="text-xs tabular-nums text-slate-500">{mmss}</span></div></div>
-      <p className="text-[14px] leading-relaxed text-slate-700">{words.map((x, i) => <span key={i} className={i === w ? "rounded bg-accent px-0.5 text-white" : i < w ? "text-slate-900" : ""}>{x} </span>)}</p>
+    <div className="overflow-hidden rounded-[4px] border border-claret bg-white">
+      <div className="bg-claret px-4 py-4 text-white">
+        <div className="label-mono text-white/70">Morning briefing · voice</div>
+        <div className="mt-1 text-[17px] font-semibold leading-snug">Your morning in {mmss}</div>
+        <div className="mt-3 flex items-center gap-3">
+          <button aria-label={playing ? "Stop" : "Play briefing"} onClick={async () => { if (playing) { stop.current?.(); setPlaying(false); return; } setPlaying(true); setW(0); stop.current = await speak(text, person, setW, () => { setPlaying(false); setW(-1); }, setDur); }} className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-claret shadow-sm transition hover:bg-white/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">
+            <span aria-hidden className="grid h-6 w-6 place-items-center rounded-full bg-claret text-[11px] text-white">{playing ? "■" : "▶"}</span>{playing ? "Stop" : "Play briefing"}
+          </button>
+          <div aria-hidden className="flex h-6 flex-1 items-end gap-[3px]">{Array.from({ length: 28 }, (_, i) => <span key={i} className={`w-[3px] rounded-full bg-white/80 ${playing ? "animate-pulse" : "opacity-50"}`} style={{ height: `${30 + ((i * 37) % 70)}%`, animationDelay: `${(i % 7) * 90}ms` }} />)}</div>
+          <span className="num text-xs text-white/80">{mmss}</span>
+        </div>
+      </div>
+      <p className="p-4 text-[14px] leading-relaxed text-slate-700">{words.map((x, i) => <span key={i} className={i === w ? "rounded bg-claret px-0.5 text-white" : i < w ? "text-slate-900" : ""}>{x} </span>)}</p>
     </div>
   );
 }

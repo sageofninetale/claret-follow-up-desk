@@ -66,20 +66,27 @@ export function subjectStats(a: Analysis): SubjectStats {
   return v;
 }
 
-/** Two subject options for a NEW thread, built from the two best-performing applicable styles. */
-export function subjectOptions(a: Analysis, t: ThreadAnalysis, ctx: { signalHeadline?: string | null; warmPartner?: string | null; contactName?: string }) {
+/** Deterministic hook templates: each subject is built around one true fact (round and amount, new finance hire, or the referrer). */
+export function hookSubjects(co: string, h: string, date: string, referrer?: string | null): { venture: string; company: string; hook: string } {
+  const pos = co.endsWith("s") ? `${co}'` : `${co}'s`;
+  const round = h.match(/\b(Series [A-E]|seed)\b/i)?.[0]?.replace(/^seed$/i, "seed round");
+  const amt = h.match(/[€£$]\s?\d+(?:\.\d+)?\s?(m|bn)\b/i)?.[0]?.replace(/(\d+)\.\d+/, "$1").replace(/\s/g, "");
+  const hire = h.replace(/Chief Financial Officer/i, "CFO").match(/appoints (.+?) as (.+)$/i);
+  const firstName = referrer?.split(" ")[0];
+  if (referrer) return { venture: `${firstName} suggested we speak: venture debt for ${co}`, company: `${co} + Ashbrook, via ${firstName}`, hook: `Referred by ${referrer}` };
+  if (hire) return { venture: `Welcome, ${hire[1].split(" ")[0]}: debt options for ${co}`, company: `${pos} new ${hire[2].replace(/^(a|the)\s/i, "")}: venture debt intro`, hook: `${hire[1]} hired as ${hire[2]}, ${shortDate(date)}` };
+  if (round) return { venture: `Venture debt after ${pos} ${amt ? amt + " " : ""}${round}`, company: `${pos} ${round}: extending runway, no dilution`, hook: `${round}${amt ? " " + amt : ""}, ${shortDate(date)}` };
+  return { venture: `Venture debt for ${co}`, company: `${co} + Ashbrook Growth Capital`, hook: "" };
+}
+
+/** Two subject options for a NEW thread, built from the two best-performing applicable styles,
+ * each written around one true fact from the thread (deterministic templates, no LLM). */
+export type HookCtx = { signal?: { headline: string; date: string; type?: string } | null; referrer?: string | null; referral?: string | null };
+const shortDate = (d: string) => new Date(d.slice(0, 10) + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+export function subjectOptions(a: Analysis, t: ThreadAnalysis, ctx: HookCtx) {
   const stats = subjectStats(a);
-  const co = t.companyName;
-  const round = ctx.signalHeadline?.match(/Series [A-E]|seed round|seed/i)?.[0];
-  const make: Partial<Record<StyleId, string | null>> = {
-    company: `${co} + Ashbrook Growth Capital`,
-    product: `Venture debt for ${co}`,
-    signal: round ? `Congratulations on the ${round}, ${co}` : null,
-    question: `Venture debt alongside ${co}'s next round?`,
-    warm: ctx.warmPartner ? `Intro via ${ctx.warmPartner}: ${co}` : null,
-    generic: "Introduction: Ashbrook Growth Capital",
-  };
-  const usable = stats.groups.filter((g) => make[g.style]);
-  const pick = usable.slice(0, 2);
-  return pick.map((g, i) => ({ id: i === 0 ? "A" : "B", style: g.style, subject: make[g.style]!, tag: `${g.label}: historical reply rate ${Math.round(g.replyRate * 100)}% (n=${g.n})${g.lowSample ? ", low sample" : ""}` }));
+  const o = hookSubjects(t.companyName, ctx.signal?.headline ?? "", ctx.signal?.date ?? "", ctx.referrer);
+  const make: Partial<Record<StyleId, string>> = { product: o.venture, company: o.company, generic: "Introduction: Ashbrook Growth Capital" };
+  const pick = stats.groups.filter((g) => make[g.style]).slice(0, 2);
+  return pick.map((g, i) => ({ id: i === 0 ? "A" : "B", style: g.style, subject: make[g.style]!, hook: g.style === "generic" ? "" : o.hook, tag: `${g.label}: historical reply rate ${Math.round(g.replyRate * 100)}% (n=${g.n})${g.lowSample ? ", low sample" : ""}` }));
 }

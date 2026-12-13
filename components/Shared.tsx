@@ -171,8 +171,8 @@ export function DraftBox({ draft, loading, editing, onEdit, onChange, autoFocusE
         </div>
       </div>
       {opts.length > 1 && <div className="space-y-1 border-b border-slate-100 px-3 py-2 text-[12px]" role="radiogroup" aria-label="Subject line">
-        <div className="text-[11px] text-slate-500">New thread: pick a subject. Rates are historical on this mailbox, not a prediction.</div>
-        {opts.map((o) => <label key={o.id} className="flex cursor-pointer items-baseline gap-2"><input type="radio" name={`subj-${draft.key}`} checked={pick === o.id} onChange={() => choose(o)} /><span className="font-semibold text-slate-800">{o.id}: {o.subject}</span><span className="text-[11px] text-slate-500">{o.tag}</span></label>)}
+        <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-500"><span>New thread: pick a subject. Rates are historical on this mailbox, not a prediction.</span>{opts.find((o) => o.hook)?.hook ? <span className="whitespace-nowrap rounded-[2px] bg-paper-2 px-1.5 py-px font-mono text-[10px] text-slate-600 ring-1 ring-inset ring-line" title="The fact both subjects use, from the signal or the thread">Hook: {opts.find((o) => o.hook).hook}</span> : null}</div>
+        {opts.map((o) => <label key={o.id} className="flex cursor-pointer flex-wrap items-baseline gap-x-2"><input type="radio" name={`subj-${draft.key}`} checked={pick === o.id} onChange={() => choose(o)} /><span className="font-semibold text-slate-800">{o.id}: {o.subject}</span><span className="text-[11px] text-slate-500">{o.tag}</span></label>)}
       </div>}
       {draft.subjectNote && <div className="border-b border-slate-100 px-3 py-1 text-[11px] text-slate-500">{draft.subjectNote}</div>}
       {draft.checks && <div className={`flex flex-wrap items-center gap-1.5 border-b px-3 py-1.5 text-[11px] ${failed.length ? "border-amber-200 bg-amber-50 text-amber-900" : "border-slate-100 text-emerald-800"}`}>
