@@ -90,7 +90,7 @@ export default function Dashboard() {
 
       <KeyT onT={() => tab === "My actions" && mine.length && !focus && setFocus(true)} />
       {focus && <FocusMode queue={mine} today={data.today} team={data.team} me={me} d={d} onExit={() => { setFocus(false); load(); }} onPrep={(k) => setPrep(k)} paused={!!prep || !!open} />}
-      {open && <ThreadDrawer thread={data.threads[open]} item={itemOf(open)} onClose={() => setOpen(null)} />}
+      {open && <ThreadDrawer threadKey={open} item={itemOf(open)} onClose={() => setOpen(null)} />}
       {prep && <PrepPack k={prep} onClose={() => setPrep(null)} onOpen={() => { setOpen(prep); setPrep(null); }} />}
     </div>
   );

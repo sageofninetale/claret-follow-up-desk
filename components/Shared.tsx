@@ -60,7 +60,23 @@ export function Evidence({ text, onOpen }: { text: string; onOpen?: () => void }
   );
 }
 
-export function ThreadDrawer({ thread, item, onClose }: { thread: D; item: D; onClose: () => void }) {
+const threadCache = new Map<string, D>();
+/** Loads one thread from /api/thread on demand, with a small client cache. */
+export function useThread(key: string | null): D | null {
+  const [t, setT] = useState<D | null>(key ? threadCache.get(key) ?? null : null);
+  useEffect(() => {
+    if (!key) { setT(null); return; }
+    const hit = threadCache.get(key);
+    if (hit) { setT(hit); return; }
+    let live = true; setT(null);
+    fetch(`/api/thread?key=${encodeURIComponent(key)}`).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j) return; if (threadCache.size > 40) threadCache.delete(threadCache.keys().next().value!); threadCache.set(key, j); if (live) setT(j); });
+    return () => { live = false; };
+  }, [key]);
+  return t;
+}
+
+export function ThreadDrawer({ threadKey, item, onClose }: { threadKey: string; item: D; onClose: () => void }) {
+  const thread = useThread(threadKey);
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === "Escape" && onClose(); window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, [onClose]);
   if (!thread) return null;
   const ev = (item?.evidence ?? "").trim();
@@ -84,12 +100,12 @@ export function ThreadDrawer({ thread, item, onClose }: { thread: D; item: D; on
         </div>
         <ol className="space-y-3">
           {thread.messages.map((m: D) => (
-            <li key={m.id} className={`rounded-[3px] border p-3 text-sm ${m.id === item?.evidenceMsgId ? "border-claret-line border-l-[3px] !border-l-claret bg-white" : m.outbound ? "border-line-soft bg-paper" : "border-line"}`}>
+            <li key={m.id} className={`rounded-[3px] border p-3 text-sm ${m.id === (thread.evidenceMsgId ?? item?.evidenceMsgId) ? "border-claret-line border-l-[3px] !border-l-claret bg-white" : m.outbound ? "border-line-soft bg-paper" : "border-line"}`}>
               <div className="mb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
                 <span className="font-medium text-slate-800">{m.outbound ? "Us: " : ""}{m.fromName} {m.auto && <Pill tone="amber">{m.auto === "bounce" ? "bounce" : "auto-reply"}</Pill>}</span>
                 <span className="num text-[11px]">{new Date(m.date).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" })}</span>
               </div>
-              <div className="whitespace-pre-wrap text-slate-700">{m.id === item?.evidenceMsgId ? hl(m.body) : m.body}</div>
+              <div className="whitespace-pre-wrap text-slate-700">{m.id === (thread.evidenceMsgId ?? item?.evidenceMsgId) ? hl(m.body) : m.body}</div>
             </li>
           ))}
         </ol>

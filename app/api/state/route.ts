@@ -7,13 +7,25 @@ import { DEFAULT_SETTINGS, type Status } from "@/lib/types";
 import { DEMO_MODE, READ_ONLY, demoLoadState, demoStateCookie } from "@/lib/demo";
 export const dynamic = "force-dynamic";
 
+// Memoized: the parsed analysis is cached in lib/server; the serialized view is cached per state
+// (default state is shared by every first-time visitor), so a repeat GET is a string lookup.
+const memo = new Map<string, string>();
 export async function GET(req: Request) {
   const a = await getAnalysis();
   const st = READ_ONLY ? demoLoadState(req) : loadState();
-  const v = buildView(a, st);
-  const briefings = Object.fromEntries(a.team.map((m) => [m.email, briefing(m.name, v.todayItems.filter((i) => i.owner === m.email), v.missed.length)]));
-  const threads = Object.fromEntries(a.threads.map((t) => [t.key, { subject: t.subject, messages: t.messages.map((m) => ({ id: m.id, from: m.from, fromName: m.fromName, to: m.to, date: m.date, subject: m.subject, body: m.body, outbound: m.outbound, auto: m.auto })), reasoning: t.reasoning, matchMethod: t.matchMethod, matchScore: t.matchScore, signal: t.signal }]));
-  return NextResponse.json({ today: TODAY, team: a.team, companies: a.companies, dataSource: a.dataSource, backend: a.backend, generatedAt: a.generatedAt, stats: a.stats, settings: st.settings, defaults: DEFAULT_SETTINGS, audit: st.audit.slice(-50).reverse(), ...v, briefings, threads, demo: DEMO_MODE });
+  const k = `${a.generatedAt}|${JSON.stringify(st)}`;
+  let body = memo.get(k);
+  if (!body) {
+    const v = buildView(a, st);
+    const briefings = Object.fromEntries(a.team.map((m) => [m.email, briefing(m.name, v.todayItems.filter((i) => i.owner === m.email), v.missed.length)]));
+    // No thread bodies or CRM records here: the drawer fetches one thread from /api/thread on open.
+    // Trim: drop null/false fields and the long Graph message id (the thread endpoint carries it).
+    const lean = (k: string, val: unknown) => (val === null || val === false || k === "evidenceMsgId" ? undefined : val);
+    body = JSON.stringify({ today: TODAY, team: a.team, dataSource: a.dataSource, backend: a.backend, generatedAt: a.generatedAt, stats: a.stats, settings: st.settings, defaults: DEFAULT_SETTINGS, audit: st.audit.slice(-50).reverse(), ...v, briefings, demo: DEMO_MODE }, lean);
+    if (memo.size > 50) memo.delete(memo.keys().next().value!);
+    memo.set(k, body);
+  }
+  return new Response(body, { headers: { "content-type": "application/json" } });
 }
 
 export async function POST(req: Request) {
