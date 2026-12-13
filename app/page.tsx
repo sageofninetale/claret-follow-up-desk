@@ -108,7 +108,7 @@ export default function Landing() {
           <div data-reveal style={d(320)} className="mt-8 max-w-[560px]">
             <Link href="/desk" aria-label="Ask the desk: open the desk" className="ask-bar flex items-center gap-3 rounded-[14px] px-4 py-3.5">
               <span aria-hidden className="ask-dot h-2 w-2 shrink-0 rounded-full" />
-              <span className="flex-1 truncate text-[15px] text-white/75">Who should I chase today?</span>
+              <span className="flex-1 truncate text-[15px] text-white/90">Who should I chase today?</span>
               <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-[8px] bg-white text-[15px] font-semibold text-claret">→</span>
             </Link>
             <ul className="mt-3 flex flex-wrap gap-2" aria-label="Suggestions">
