@@ -79,9 +79,9 @@ export function Review({ review: all, me, onOpen, reload }: { review: D[]; me: s
 export function Missed({ missed, onOpen }: { missed: D[]; onOpen: (k: string) => void }) {
   if (!missed.length) return <p className="text-sm text-slate-500">No parked company has raised since we last spoke.</p>;
   return (
-    <table className="w-full text-sm"><thead><tr className="text-left label-mono text-slate-500"><th className="py-2">Company</th><th>Parked (said not now)</th><th>Then raised</th><th>Owner</th><th></th></tr></thead>
-      <tbody>{missed.map((m: D) => <tr key={m.key} className="border-t border-line-soft align-top"><td className="py-2 font-medium">{m.company}</td><td className="pr-3 text-slate-600">{fmt(m.parkedOn)}: &ldquo;{m.evidence}&rdquo;</td><td className="pr-3"><span className="font-medium text-emerald-800">{fmt(m.raisedOn)}</span> {m.headline}</td><td>{m.owner}</td><td><Btn onClick={() => onOpen(m.key)}>Thread</Btn></td></tr>)}</tbody>
-    </table>
+    <div className="overflow-x-auto rounded-[4px] border border-line bg-white px-5 pb-1"><table className="w-full text-sm"><thead><tr className="label-mono border-b-[1.5px] border-ink text-left text-slate-500"><th className="py-3 pr-3">Company</th><th>Parked (said not now)</th><th>Then raised</th><th>Owner</th><th></th></tr></thead>
+      <tbody>{missed.map((m: D) => <tr key={m.key} className="border-t border-line-soft align-top"><td className="py-3 pr-3 font-semibold text-ink">{m.company}</td><td className="py-3 pr-4 text-slate-600">{fmt(m.parkedOn)}: &ldquo;{m.evidence}&rdquo;</td><td className="py-3 pr-4"><span className="num mr-1 text-[12px] font-medium text-claret">{fmt(m.raisedOn)}</span> {m.headline}</td><td className="whitespace-nowrap py-3 pr-4 text-slate-600">{m.owner}</td><td className="py-2 text-right"><Btn onClick={() => onOpen(m.key)}>Thread</Btn></td></tr>)}</tbody>
+    </table></div>
   );
 }
 

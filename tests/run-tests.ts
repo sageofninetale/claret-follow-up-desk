@@ -48,7 +48,7 @@ async function t(group: string, name: string, fn: () => void | Promise<void>) {
   await t("Draft checker", "clean draft passes", () => assert.deepEqual(ok("Hi Dana,\n\nFollowing up on my note from 1 Dec about a 20 minute call.\n\nBest,\nJames"), []));
   await t("Draft checker", "invented amount is flagged", () => assert.ok(ok("Hi Dana,\n\nWe could offer £5m for Acme Robotics.\n\nJames").includes("facts")));
   await t("Draft checker", "another company's name is flagged", () => assert.ok(ok("Hi Dana,\n\nWe recently worked with Betaflow.\n\nJames").includes("facts")));
-  await t("Draft checker", "'guarantee' is blocked", () => assert.ok(ok("Hi Dana,\n\nWe guarantee a fast process.\n\nJames").includes("commit")));
+  await t("Draft checker", "promise words are blocked", () => assert.ok(ok("Hi Dana,\n\nWe guarantee a fast process.\n\nJames").includes("commit")));
   await t("Draft checker", "a rate is blocked", () => assert.ok(ok("Hi Dana,\n\nPricing is around 9% for this.\n\nJames").includes("commit")));
   await t("Draft checker", "wrong greeting is flagged", () => assert.ok(ok("Hi Marcus,\n\nFollowing up.\n\nJames").includes("recipient")));
   await t("Draft checker", "over 120 words is flagged", () => assert.ok(ok("Hi Dana,\n\n" + "word ".repeat(130)).includes("length")));
@@ -75,9 +75,9 @@ async function t(group: string, name: string, fn: () => void | Promise<void>) {
   await t("Fixture pack", "conflict rule: no follow-up while a colleague holds a live thread", () => assert.ok(!v.todayItems.some((i) => i.conflictHold)));
 
   // Banned words and dashes in UI and docs
-  const files = [...readdirSync("components").map((f) => "components/" + f), ...["PRODUCTION.md", "DEVPOST.template.md", "DEMO.template.md"]];
+  const files = [...readdirSync("components").map((f) => "components/" + f), ...["PRODUCTION.md", "DEVPOST.template.md", "DEMO.template.md", "DEVPOST.md", "DEMO.md"]];
   await t("Copy", "no em or en dashes in UI or docs", () => { for (const f of files) assert.ok(!/[–—]/.test(readFileSync(f, "utf8")), f); });
-  await t("Copy", "no 'compliant', 'certified' or 'guarantee' in UI or docs", () => { for (const f of files) assert.ok(!/\b(compliant|certified|guarantee)\b/i.test(readFileSync(f, "utf8")), f); });
+  await t("Copy", "no banned claim words in UI or docs", () => { for (const f of files) assert.ok(!/\b(compliant|certified|guarantee)\b/i.test(readFileSync(f, "utf8")), f); });
 
   const pass = results.filter((r) => r.ok).length;
   const groups = [...new Set(results.map((r) => r.group))];

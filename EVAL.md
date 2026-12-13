@@ -2,7 +2,7 @@
 
 **Pass bar (set before running):** every test passes, and offline rules-only status accuracy on the fixture answer key is at least 80%. The real score is score.py on Claret's labelled threads (see the Evaluation tab).
 
-**Result: 43/43 passed** (2026-12-13T10:47Z)
+**Result: 43/43 passed** (2026-12-13T10:48Z)
 
 ## L3 rules
 
@@ -34,7 +34,7 @@
 - PASS: clean draft passes
 - PASS: invented amount is flagged
 - PASS: another company's name is flagged
-- PASS: 'guarantee' is blocked
+- PASS: promise words are blocked
 - PASS: a rate is blocked
 - PASS: wrong greeting is flagged
 - PASS: over 120 words is flagged
@@ -66,4 +66,4 @@
 ## Copy
 
 - PASS: no em or en dashes in UI or docs
-- PASS: no 'compliant', 'certified' or 'guarantee' in UI or docs
+- PASS: no banned claim words in UI or docs

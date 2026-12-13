@@ -113,7 +113,7 @@ export function FocusMode({ queue, today, team, me, d, onExit, onPrep, paused }:
           <div className="mx-auto max-w-3xl space-y-4">
             <div className="flex flex-wrap items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.08em] text-slate-500"><span>{idx + 1} / {queue.length}</span><span>·</span><span>{whenLabel(cur, today).text}{whenLabel(cur, today).sub ? ` · ${whenLabel(cur, today).sub}` : ""}</span><span>·</span><span>Owner {cur.ownerName}</span></div>
             <div className="flex flex-wrap items-center gap-2"><h2 className="text-[28px] font-semibold tracking-[-0.018em] text-ink">{cur.company}</h2><span className="text-slate-500">{cur.contact}</span><ItemBadges i={cur} /></div>
-            <div className="brand-mark mb-2 mr-2 rounded-[4px] bg-white p-5">
+            <div className="brand-mark !mb-6 mr-2 rounded-[4px] bg-white p-5">
               <p className="text-[17px] font-semibold text-ink">{cur.action}</p>
               <p className="mt-1 text-sm text-slate-600">Why it is here: {cur.reason}</p>
               <div className="mt-2"><Evidence text={cur.evidence} /></div>

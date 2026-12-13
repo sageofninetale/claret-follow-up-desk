@@ -14,6 +14,6 @@
 
 **2:20 Voice briefing (10 s).** Click Play briefing: the captions follow the voice. (Demo clarity)
 
-**2:30 The score (15 s).** Evaluation tab: "ACCURACY_OURS on the labelled threads versus ACCURACY_BASELINE for the last-sender rule." Point at the confusion table and the misses. (Technical quality)
+**2:30 The score (15 s).** Evaluation tab: "ACCURACY_OURS on the labelled threads, scored by Claret's own score.py, versus ACCURACY_BASELINE for the last-sender rule (the brief's bar is about 60%). Rules alone get RULES_ONLY; Claude only judges the ambiguous replies, and due dates match 40 of 40." Point at the confusion table and the misses. (Technical quality)
 
 **2:45 Path to production (15 s).** "How this runs at Claret" tab: read-only Graph Mail.Read, a 7am scheduled run, CRM changes only as suggestions a person approves, a human approves every send, data stays in their UK or EU tenant, and the correction log drives accuracy monitoring. "We would like to run it in shadow mode with two of your bankers next week." (Client value)
