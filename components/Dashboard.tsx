@@ -1,10 +1,11 @@
 "use client";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ActionCard, FocusMode, post } from "./Actions";
+import Calendar from "./Calendar";
 import { Briefing, Conflicts, Evaluation, Missed, Pipeline, PrepPack, Production, Review, Settings, ThisWeek } from "./Panels";
-import { ApproveBanner, Btn, ThreadDrawer, useDraft, type D } from "./Shared";
+import { ApproveBanner, Btn, STATUS_BG, ThreadDrawer, useDraft, type D } from "./Shared";
 
-const TABS = ["My actions", "Team pipeline", "Conflicts", "Needs a human look", "Missed money", "This week", "Evaluation", "Settings", "How this runs at Claret"] as const;
+const TABS = ["My actions", "Team pipeline", "Calendar", "Conflicts", "Needs a human look", "Missed money", "This week", "Evaluation", "Settings", "How this runs at Claret"] as const;
 type Tab = (typeof TABS)[number];
 
 export default function Dashboard() {
@@ -64,14 +65,14 @@ export default function Dashboard() {
                 <div className="flex gap-2"><Btn kind="primary" disabled={!mine.length} onClick={() => setFocus(true)}>Start triage <kbd className="ml-1">T</kbd></Btn></div>
               </div>
               <ApproveBanner />
-              {mine.length ? <ul className="brand-mark-first space-y-3">{mine.map((i: D) => <ActionCard key={i.key} i={i} today={data.today} d={d} onOpen={() => setOpen(i.key)} onPrep={() => setPrep(i.key)} />)}</ul>
+              {mine.length ? <ul className="brand-mark-first space-y-4">{mine.map((i: D) => <ActionCard key={i.key} i={i} today={data.today} d={d} onOpen={() => setOpen(i.key)} onPrep={() => setPrep(i.key)} />)}</ul>
                 : <p className="rounded-[3px] border border-dashed border-grey-2 bg-white p-6 text-sm text-slate-500">Nothing due today for {person?.name}. Upcoming items are in the Team pipeline.</p>}
             </div>
             <div className="space-y-6">
               <Briefing text={data.briefings[me] ?? ""} person={me} />
               <div className="rounded-[4px] border border-line bg-white p-5 text-sm">
                 <div className="label-mono mb-2 border-b-[1.5px] border-ink pb-2 text-slate-600">Team at a glance</div>
-                <ul className="divide-y divide-line-soft">{Object.entries(data.counts).map(([s, n]) => <li key={s} className="flex justify-between py-1.5"><span className="text-slate-600">{s}</span><span className="num text-[12.5px] text-ink">{n as number}</span></li>)}</ul>
+                <ul className="space-y-2.5 pt-1">{(() => { const max = Math.max(1, ...Object.values(data.counts).map((v) => v as number)); return Object.entries(data.counts).map(([s, n]) => <li key={s} className="grid grid-cols-[96px_1fr_24px] items-center gap-3"><span className="truncate text-[12px] text-slate-600">{s}</span><span className="h-2 overflow-hidden rounded-[2px] bg-paper-2"><span className={`block h-full rounded-[2px] ${STATUS_BG[s] ?? "bg-ink"}`} style={{ width: `${((n as number) / max) * 100}%` }} /></span><span className="num text-right font-mono text-[12px] text-ink">{n as number}</span></li>); })()}</ul>
                 <div className="mt-3 flex flex-wrap gap-2"><Btn onClick={rerun} disabled={!!busy}>{busy || "Re-run analysis"}</Btn><Btn kind="ghost" onClick={async () => { await post({ op: "reset-demo" }); load(); }}>Reset triage</Btn></div>
                 <p className="mt-3 text-[11.5px] leading-relaxed text-slate-500">{data.stats.ruleClassified} threads by deterministic rules, {data.stats.llmClassified} by Claude. Results cached.</p>
               </div>
@@ -79,6 +80,7 @@ export default function Dashboard() {
           </div>
         )}
         {tab === "Team pipeline" && <Pipeline items={data.items} team={data.team} onOpen={setOpen} />}
+        {tab === "Calendar" && <Calendar items={data.items} me={me} today={data.today} onOpen={setOpen} />}
         {tab === "Conflicts" && <Conflicts conflicts={data.conflicts} onOpen={setOpen} />}
         {tab === "Needs a human look" && <Review review={data.review} me={me} onOpen={setOpen} reload={load} />}
         {tab === "Missed money" && <Missed missed={data.missed} onOpen={setOpen} />}

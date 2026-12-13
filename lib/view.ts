@@ -9,7 +9,7 @@ export interface ActionItem {
   action: string; due: string | null; reason: string; evidence: string; evidenceMsgId: string | null;
   draftKind: "followup" | "reply" | "reconnect" | "intro" | "retry" | "none" | "meeting"; priority: number;
   debtWindow: { date: string; headline: string; amount?: string } | null; wakeUp: boolean; needsReview: boolean;
-  extracted: ThreadAnalysis["extracted"]; touches: number; suspicious?: string | null; conflictHold?: string | null; warmRoute?: { firm: string; partner?: string; email?: string; backsLive: number } | null; lastActivity: string; triage?: AppState["triage"][string];
+  extracted: ThreadAnalysis["extracted"]; touches: number; suspicious?: string | null; conflictHold?: string | null; warmRoute?: { firm: string; partner?: string; email?: string; backsLive: number } | null; lastActivity: string; triage?: AppState["triage"][string]; meetingAt?: { start: string; tz: string };
 }
 const WARMTH: Record<Status, number> = { "Meeting booked": 6, Live: 5, Referred: 4, "Not now": 3, "Awaiting reply": 2, "Bounced/OOO": 1, Declined: 0 };
 
@@ -76,7 +76,7 @@ export function buildView(a: Analysis, st: AppState, today = TODAY) {
       key: t.key, company: t.companyName, companyId: t.companyId, contact: t.contactName, contactEmail: t.contactEmail, owner, ownerName: teamName.get(owner) ?? owner,
       actionKey, status, modelStatus: t.status, corrected: !!corr, confidence: t.confidence, method: t.method, action, due, reason, evidence: t.evidence, evidenceMsgId: t.evidenceMsgId,
       draftKind, priority, debtWindow, wakeUp, needsReview: !corr && (t.confidence < cfg.reviewConfidenceThreshold || !!t.suspicious), suspicious: t.suspicious ?? null, extracted: t.extracted, touches: t.touchesSinceReply,
-      lastActivity: t.messages.at(-1)!.date, triage: tri,
+      lastActivity: t.messages.at(-1)!.date, triage: tri, meetingAt: status === "Meeting booked" ? meetingAt(t) : undefined,
     };
   });
 
@@ -171,6 +171,16 @@ export function buildView(a: Analysis, st: AppState, today = TODAY) {
 }
 
 const PHRASE: Record<string, string> = { "Meeting booked": "we have a meeting booked", Live: "they are actively replying to me", Referred: "they have referred me to a colleague", "Not now": "they asked me to come back later", "Awaiting reply": "I am waiting on their reply", "Bounced/OOO": "my last email bounced or hit an out-of-office", Declined: "they declined" };
+/** Local meeting start for the calendar: the Graph invite's start if present, else the agreed date plus a time found in the evidence. */
+function meetingAt(t: ThreadAnalysis): { start: string; tz: string } | undefined {
+  const inv = [...t.messages].reverse().find((m) => m.meeting?.start);
+  if (inv?.meeting) return { start: inv.meeting.start.slice(0, 16), tz: inv.meeting.tz || "Europe/London" };
+  const d = t.extracted.meetingDate;
+  if (!d) return undefined;
+  const tm = (t.evidence || "").match(/\b([01]?\d|2[0-3])[:.]([0-5]\d)\b/);
+  return { start: tm ? `${d}T${tm[1].padStart(2, "0")}:${tm[2]}` : d, tz: "Europe/London" };
+}
+
 export function handoverNote(fromName: string, toName: string, company: string, mine: { status: string; contact: string; lastActivity: string }) {
   return `Hi ${fromName.split(" ")[0]}, quick one on ${company}: we have both been in touch. With ${mine.contact || "their team"}, ${PHRASE[mine.status] ?? mine.status.toLowerCase()} (last activity ${fmt(mine.lastActivity)}), so I suggest I stay the single point of contact and you pause your sequence. I will keep you posted. Thanks, ${toName.split(" ")[0]}`;
 }

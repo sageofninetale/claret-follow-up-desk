@@ -4,27 +4,37 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 /* eslint-disable @typescript-eslint/no-explicit-any */
 export type D = any;
 export const STATUS_TONE: Record<string, string> = {
-  "Awaiting reply": "bg-white text-slate-600 ring-line",
-  Live: "bg-white text-ink ring-line",
-  "Meeting booked": "bg-white text-ink ring-line",
-  "Not now": "bg-paper text-slate-600 ring-line",
-  Referred: "bg-white text-ink ring-line",
-  Declined: "bg-paper text-slate-500 ring-line",
-  "Bounced/OOO": "bg-paper text-slate-500 ring-line",
+  "Awaiting reply": "bg-st-awaiting-tint text-st-awaiting-ink ring-st-awaiting-line",
+  Live: "bg-st-live-tint text-st-live-ink ring-st-live-line",
+  "Meeting booked": "bg-st-meeting-tint text-st-meeting-ink ring-st-meeting-line",
+  "Not now": "bg-st-notnow-tint text-st-notnow-ink ring-st-notnow-line",
+  Referred: "bg-st-referred-tint text-st-referred-ink ring-st-referred-line",
+  Declined: "bg-st-declined-tint text-st-declined-ink ring-st-declined-line",
+  "Bounced/OOO": "bg-st-bounced-tint text-st-bounced-ink ring-st-bounced-line",
 };
-/* Status is told apart by a small shape, not by hue */
+/* Solid status colour (bars, rules, left borders). Literal class names so Tailwind picks them up. */
+export const STATUS_BG: Record<string, string> = {
+  "Awaiting reply": "bg-st-awaiting", Live: "bg-st-live", "Meeting booked": "bg-st-meeting", "Not now": "bg-st-notnow", Referred: "bg-st-referred", Declined: "bg-st-declined", "Bounced/OOO": "bg-st-bounced",
+};
+export const STATUS_BORDER_L: Record<string, string> = {
+  "Awaiting reply": "border-l-st-awaiting", Live: "border-l-st-live", "Meeting booked": "border-l-st-meeting", "Not now": "border-l-st-notnow", Referred: "border-l-st-referred", Declined: "border-l-st-declined", "Bounced/OOO": "border-l-st-bounced",
+};
+export const STATUS_BORDER_T: Record<string, string> = {
+  "Awaiting reply": "border-t-st-awaiting", Live: "border-t-st-live", "Meeting booked": "border-t-st-meeting", "Not now": "border-t-st-notnow", Referred: "border-t-st-referred", Declined: "border-t-st-declined", "Bounced/OOO": "border-t-st-bounced",
+};
+/* Status keeps its small shape too, so meaning never depends on colour alone */
 const STATUS_SHAPE: Record<string, string> = {
-  "Awaiting reply": "h-2 w-2 rounded-full border-[1.5px] border-slate-500",
-  Live: "h-2 w-2 bg-ink",
-  "Meeting booked": "h-2 w-2 rounded-full bg-ink",
-  "Not now": "relative h-2 w-2 overflow-hidden rounded-full border-[1.5px] border-slate-500",
-  Referred: "h-0 w-0 border-y-[4px] border-l-[7px] border-y-transparent border-l-ink",
-  Declined: "h-[1.5px] w-2 bg-slate-500",
-  "Bounced/OOO": "h-2 w-2 border border-dashed border-slate-500",
+  "Awaiting reply": "h-2 w-2 rounded-full border-[1.5px] border-st-awaiting-ink",
+  Live: "h-2 w-2 bg-st-live-ink",
+  "Meeting booked": "h-2 w-2 rounded-full bg-st-meeting-ink",
+  "Not now": "relative h-2 w-2 overflow-hidden rounded-full border-[1.5px] border-st-notnow-ink",
+  Referred: "h-0 w-0 border-y-[4px] border-l-[7px] border-y-transparent border-l-st-referred-ink",
+  Declined: "h-[1.5px] w-2 bg-st-declined-ink",
+  "Bounced/OOO": "h-2 w-2 border border-dashed border-st-bounced-ink",
 };
 export const STATUSES = ["Awaiting reply", "Live", "Meeting booked", "Not now", "Referred", "Declined", "Bounced/OOO"];
 export function StatusBadge({ s }: { s: string }) {
-  return <span className={`inline-flex h-[22px] items-center gap-1.5 whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ring-1 ring-inset ${STATUS_TONE[s] ?? ""}`}><span aria-hidden className={`inline-block shrink-0 ${STATUS_SHAPE[s] ?? "h-2 w-2 bg-slate-400"}`}>{s === "Not now" ? <span className="absolute inset-y-0 left-0 w-1/2 bg-slate-500" /> : null}</span>{s}</span>;
+  return <span className={`inline-flex h-[22px] items-center gap-1.5 whitespace-nowrap rounded-[2px] px-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.08em] ring-1 ring-inset ${STATUS_TONE[s] ?? ""}`}><span aria-hidden className={`inline-block shrink-0 ${STATUS_SHAPE[s] ?? "h-2 w-2 bg-slate-400"}`}>{s === "Not now" ? <span className="absolute inset-y-0 left-0 w-1/2 bg-st-notnow-ink" /> : null}</span>{s}</span>;
 }
 export function Pill({ children, tone = "slate" }: { children: ReactNode; tone?: "slate" | "green" | "red" | "amber" | "claret" | "blue" }) {
   const t = { slate: "bg-paper-2 text-slate-700", green: "bg-ink text-white border-l-[3px] border-l-claret", red: "bg-claret-tint text-claret ring-1 ring-inset ring-claret-line", amber: "bg-amber-50 text-amber-900 ring-1 ring-inset ring-amber-300", claret: "bg-claret text-white", blue: "bg-white text-ink ring-1 ring-inset ring-ink" }[tone];

@@ -1,29 +1,42 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { post } from "./Actions";
-import { Btn, Evidence, Pill, STATUSES, STATUS_TONE, StatusBadge, fmt, type D } from "./Shared";
+import { Btn, Evidence, Pill, STATUSES, STATUS_BG, STATUS_BORDER_L, STATUS_BORDER_T, StatusBadge, fmt, type D } from "./Shared";
 
 export function Pipeline({ items, team, onOpen }: { items: D[]; team: D[]; onOpen: (k: string) => void }) {
   const [owner, setOwner] = useState("all");
   const list = items.filter((i: D) => owner === "all" || i.owner === owner);
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   return (
     <div>
-      <div className="mb-3 flex flex-wrap items-center gap-2 text-sm"><span className="text-slate-500">Owner</span>
+      <div className="mb-6 flex flex-wrap items-center gap-2 text-sm"><span className="text-slate-500">Owner</span>
         {[{ email: "all", name: "Everyone" }, ...team].map((m: D) => <button key={m.email} onClick={() => setOwner(m.email)} className={`min-h-8 rounded-[3px] px-3 py-1 text-[13px] font-medium ${owner === m.email ? "bg-ink text-white" : "bg-white text-slate-700 ring-1 ring-inset ring-grey-2 hover:ring-ink"}`}>{m.name}</button>)}
       </div>
-      <div className="grid grid-cols-7 gap-2">
-        {STATUSES.map((s) => { const col = list.filter((i: D) => i.status === s); return (
-          <div key={s} className="min-w-0 rounded-[3px] border border-line-soft bg-paper-2/60 p-2">
-            <div className="mb-2 flex items-center justify-between gap-1 px-1"><span className="truncate text-xs font-semibold text-slate-700">{s}</span><span className="num text-[10.5px] text-slate-500">{col.length}</span></div>
-            <ul className="space-y-1.5">
-              {col.map((i: D) => <li key={i.key}><button onClick={() => onOpen(i.key)} className={`w-full rounded-[3px] bg-white p-2 text-left ring-1 ring-inset hover:ring-ink ${STATUS_TONE[s].split(" ").find((c) => c.startsWith("ring-"))}`}>
-                <div className="truncate text-[13px] font-medium text-slate-900">{i.company}</div>
-                <div className="truncate text-[11px] text-slate-500">{i.ownerName.split(" ")[0]} · last {fmt(i.lastActivity)}</div>
-                {i.due && <div className={`truncate text-[11px] ${i.conflictHold ? "text-slate-400" : "text-slate-600"}`}>{i.conflictHold ? "On hold: colleague owns it" : `Next: ${fmt(i.due)}`}</div>}
-                {(i.debtWindow || i.needsReview) && <div className="mt-1 flex flex-wrap gap-1">{i.debtWindow && <Pill tone="green">Debt window</Pill>}{i.needsReview && <Pill tone="amber">Review</Pill>}</div>}
+      {(() => { const total = list.length || 1; return (
+        <div className="mb-8 rounded-[4px] bg-white p-5">
+          <div className="mb-3 flex items-baseline justify-between gap-3"><span className="text-[14px] font-semibold text-ink">Pipeline mix</span><span className="num font-mono text-[12px] text-slate-500">{list.length} threads</span></div>
+          <div className="flex h-4 w-full overflow-hidden rounded-[3px] bg-paper-2" role="img" aria-label={STATUSES.map((s) => `${s} ${list.filter((i: D) => i.status === s).length}`).join(", ")}>
+            {STATUSES.map((s) => { const n = list.filter((i: D) => i.status === s).length; return n ? <div key={s} className={`${STATUS_BG[s]} h-full border-r-2 border-white last:border-r-0`} style={{ width: `${(n / total) * 100}%` }} title={`${s}: ${n}`} /> : null; })}
+          </div>
+          <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+            {STATUSES.map((s) => <span key={s} className="inline-flex items-center gap-1.5 font-mono text-[12px] text-slate-500"><span aria-hidden className={`h-2.5 w-2.5 rounded-[2px] ${STATUS_BG[s]}`} />{s} <span className="num text-ink">{list.filter((i: D) => i.status === s).length}</span></span>)}
+          </div>
+        </div>); })()}
+      <div className="overflow-x-auto pb-1">
+      <div className="grid min-w-[1050px] grid-cols-7 gap-3">
+        {STATUSES.map((s) => { const col = list.filter((i: D) => i.status === s); const more = col.length - 8; const open = !!expanded[s]; return (
+          <div key={s} className="min-w-0">
+            <div className={`mb-3 flex items-center justify-between gap-1 border-t-4 pt-2 ${STATUS_BORDER_T[s]}`}><span className="truncate text-[12px] font-semibold text-ink">{s}</span><span className="num rounded-[2px] bg-white px-1.5 font-mono text-[11px] text-slate-500">{col.length}</span></div>
+            <ul className="space-y-2">
+              {col.map((i: D, n: number) => <li key={i.key} className={n >= 8 && !open ? "hidden" : undefined}><button onClick={() => onOpen(i.key)} title={`${i.ownerName} · last ${fmt(i.lastActivity)}${i.conflictHold ? " · On hold: colleague owns it" : ""}`} className={`w-full rounded-[3px] border-l-[3px] bg-white px-3 py-2.5 text-left shadow-[0_1px_0_rgba(17,18,20,0.04)] transition-shadow hover:shadow-[0_2px_8px_rgba(17,18,20,0.08)] ${STATUS_BORDER_L[s]}`}>
+                <div className="truncate text-[14px] font-medium leading-snug text-ink">{i.company}</div>
+                {i.contact && <div className="mt-0.5 truncate text-[12px] text-slate-500">{i.contact}</div>}
+                <div className="mt-1.5 flex items-center justify-between gap-2 font-mono text-[12px] text-slate-500"><span aria-label={`Owner ${i.ownerName}`}>{String(i.ownerName).split(" ").map((w: string) => w[0]).join("").slice(0, 2).toUpperCase()}</span>{i.due && !i.conflictHold ? <span className="truncate">{fmt(i.due)}</span> : null}</div>
               </button></li>)}
             </ul>
+            {more > 0 && <button onClick={() => setExpanded((e) => ({ ...e, [s]: !open }))} className="mt-2 w-full rounded-[3px] px-2 py-1.5 text-left font-mono text-[12px] text-slate-500 hover:text-ink">{open ? "Show less" : `+${more} more`}</button>}
           </div>); })}
+      </div>
       </div>
     </div>
   );
@@ -274,12 +287,12 @@ export function ThisWeek({ w, onOpen }: { w: D; onOpen: (k: string) => void }) {
       <div className="col-span-3 space-y-4">
         <div className="grid grid-cols-3 gap-3">
           <div className="rounded-[4px] border border-line bg-white p-3"><div className="label-mono text-slate-500">Follow-ups done / due</div><div className="text-2xl font-semibold">{w.followUps.done} / {w.followUps.due}</div></div>
-          <div className="rounded-[4px] border border-line bg-white p-3"><div className="label-mono text-slate-500">Meetings booked this week</div><div className="text-2xl font-semibold text-sky-800">{w.meetingsThisWeek.length}</div></div>
+          <div className="rounded-[4px] border border-line bg-white p-3"><div className="label-mono text-slate-500">Meetings booked this week</div><div className="text-2xl font-semibold text-st-meeting-ink">{w.meetingsThisWeek.length}</div></div>
           <div className="rounded-[4px] border border-line bg-white p-3"><div className="label-mono text-slate-500">Revived by funding signals</div><div className="text-2xl font-semibold text-emerald-700">{w.revived.length}</div></div>
         </div>
         <div className="rounded-[4px] border border-line bg-white p-3"><div className="mb-2 text-sm font-semibold">Threads by status: this week vs last (by last activity)</div>
           <table className="w-full text-sm"><thead><tr className="label-mono text-left text-slate-500"><th className="py-1">Status</th><th>This week</th><th>Last week</th><th></th></tr></thead>
-            <tbody>{w.byStatusWeek.map((r: D) => <tr key={r.status} className="border-t border-line-soft"><td className="py-1"><StatusBadge s={r.status} /></td><td className="font-medium">{r.thisWeek}</td><td className="text-slate-500">{r.lastWeek}</td><td className="w-1/3"><div className="h-2 rounded bg-slate-100"><div className="h-2 rounded bg-accent" style={{ width: `${Math.min(100, r.thisWeek * 12)}%` }} /></div></td></tr>)}</tbody></table></div>
+            <tbody>{w.byStatusWeek.map((r: D) => <tr key={r.status} className="border-t border-line-soft"><td className="py-1"><StatusBadge s={r.status} /></td><td className="font-medium">{r.thisWeek}</td><td className="text-slate-500">{r.lastWeek}</td><td className="w-1/3"><div className="h-2 rounded bg-slate-100"><div className={`h-2 rounded ${STATUS_BG[r.status] ?? "bg-accent"}`} style={{ width: `${Math.min(100, r.thisWeek * 12)}%` }} /></div></td></tr>)}</tbody></table></div>
         <div className="rounded-[4px] border border-line bg-white p-3"><div className="mb-2 text-sm font-semibold">By person</div>
           <table className="w-full text-sm"><thead><tr className="label-mono text-left text-slate-500"><th className="py-1">Banker</th><th>Threads</th><th>Reply rate</th><th>Follow-ups done / due</th><th>Meetings</th></tr></thead>
             <tbody>{w.perPerson.map((p: D) => <tr key={p.email} className="border-t border-line-soft"><td className="py-1 font-medium">{p.name}</td><td>{p.threads}</td><td>{Math.round(p.replyRate * 100)}%</td><td>{p.followUpsDone} / {p.followUpsDue}</td><td>{p.meetings}</td></tr>)}</tbody></table></div>

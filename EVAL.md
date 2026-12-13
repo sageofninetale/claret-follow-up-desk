@@ -2,7 +2,7 @@
 
 **Pass bar (set before running):** every test passes, and offline rules-only status accuracy on the fixture answer key is at least 80%. The real score is score.py on Claret's labelled threads (see the Evaluation tab).
 
-**Result: 43/43 passed** (2026-12-13T11:11Z)
+**Result: 43/43 passed** (2026-12-13T11:19Z)
 
 ## L3 rules
 

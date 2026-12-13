@@ -20,6 +20,36 @@
   --color-claret-tint: #F4EBF0;
   --color-claret-line: #DCC3D2;
 
+  /* Status colours: traffic light by health and who acts. base = bars and rules, ink = label text (all 6.6:1 or better on tint), tint = chip fill, line = 1px border. */
+  --color-st-meeting: #17573A;
+  --color-st-meeting-ink: #0F4129;
+  --color-st-meeting-tint: #E1EDE6;
+  --color-st-meeting-line: #9CC4AE;
+  --color-st-live: #3E9462;
+  --color-st-live-ink: #1D5E38;
+  --color-st-live-tint: #E9F4ED;
+  --color-st-live-line: #AFD7BF;
+  --color-st-awaiting: #C08A1E;
+  --color-st-awaiting-ink: #6E4A00;
+  --color-st-awaiting-tint: #FBF1DC;
+  --color-st-awaiting-line: #E3C584;
+  --color-st-referred: #2F6CAD;
+  --color-st-referred-ink: #1C4A7D;
+  --color-st-referred-tint: #E7EFF8;
+  --color-st-referred-line: #AEC6E3;
+  --color-st-notnow: #6B7A8F;
+  --color-st-notnow-ink: #414D61;
+  --color-st-notnow-tint: #ECEFF3;
+  --color-st-notnow-line: #C3CAD4;
+  --color-st-bounced: #D2642C;
+  --color-st-bounced-ink: #8F3810;
+  --color-st-bounced-tint: #FCEBE1;
+  --color-st-bounced-line: #EDB99C;
+  --color-st-declined: #A8464A;
+  --color-st-declined-ink: #7F2A2E;
+  --color-st-declined-tint: #F7E7E7;
+  --color-st-declined-line: #DDB2B4;
+
   /* "accent" = ink: primary buttons are ink, links read as ink with an underline */
   --color-accent: #111214;
   --color-accent-strong: #2A2C30;
