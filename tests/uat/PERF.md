@@ -1,35 +1,35 @@
 # Follow-up Desk: performance
 
-Run 2026-12-13 11:00 UTC against `http://localhost:3001` (desk at `/desk`). Headless Google Chrome, 1440x900, no throttling, cold browser context per load. Page vitals are the median of 3 loads. API and UI figures are p50/p95 by nearest rank (with 10 samples, p95 is the slowest call).
+Run 2026-12-13 11:07 UTC against `https://claret-follow-up-desk.vercel.app` (desk at `/desk`). Headless Google Chrome, 1440x900, no throttling, cold browser context per load. Page vitals are the median of 3 loads. API and UI figures are p50/p95 by nearest rank (with 10 samples, p95 is the slowest call).
 
 ## Budgets
 
 | Measure | Result | Budget | Pass/fail |
 |---|---|---|---|
-| Landing (/) LCP | 0.08 s | under 2.50 s | PASS |
+| Landing (/) LCP | 0.52 s | under 2.50 s | PASS |
 | Landing (/) CLS | 0.000 | under 0.100 | PASS |
-| Desk (/desk) LCP | 0.30 s | under 2.50 s | PASS |
+| Desk (/desk) LCP | 1.04 s | under 2.50 s | PASS |
 | Desk (/desk) CLS | 0.000 | under 0.100 | PASS |
-| /api/state p95 | 49 ms | under 500 ms | PASS |
-| Cached draft p95 | 8 ms | under 300 ms | PASS |
-| Triage open p95 | 34 ms | under 300 ms | PASS |
+| /api/state p95 | 572 ms | under 500 ms | FAIL |
+| Cached draft p95 | 247 ms | under 300 ms | PASS |
+| Triage open p95 | 17 ms | under 300 ms | PASS |
 
-Overall: **PASS** (7 of 7 within budget).
+Overall: **FAIL** (6 of 7 within budget).
 
 ## Page loads (median)
 
 | Page | TTFB | DOMContentLoaded | Load | LCP | CLS | JS transferred |
 |---|---|---|---|---|---|---|
-| Landing (/) | 27 ms | 57 ms | 143 ms | 76 ms | 0.000 | 790 KB (16 files) |
-| Desk (/desk) | 18 ms | 36 ms | 140 ms | 300 ms | 0.000 | 818 KB (17 files) |
+| Landing (/) | 389 ms | 513 ms | 563 ms | 524 ms | 0.000 | 160 KB (8 files) |
+| Desk (/desk) | 228 ms | 397 ms | 490 ms | 1036 ms | 0.000 | 156 KB (7 files) |
 
 ## API latency (10 calls each)
 
 | Route | p50 | p95 | First (warm-up) call |
 |---|---|---|---|
-| `/api/state` | 43 ms | 49 ms | n/a |
-| `/api/draft (cached)` | 5 ms | 8 ms | 12 ms |
-| `/api/prep (cached)` | 4 ms | 5 ms | 14 ms |
+| `/api/state` | 463 ms | 572 ms | n/a |
+| `/api/draft (cached)` | 160 ms | 247 ms | 331 ms |
+| `/api/prep (cached)` | 146 ms | 157 ms | 151 ms |
 
 Draft key `AAQkAGI2eR1EHGFOS-FtIMpvWThiBx3HVDyiQkvpfbitcw4svNfQLFqPzOc2_hGy=`, prep key `AAQkAGI2uO2K7bEyHNdghue__DHwbqRQeMZjhaXH5_5QIWAG7lspkaTJ3YugH8_-=`. `/api/tts` and `/api/analyse` are not timed: TTS can spend ElevenLabs credits and analyse re-runs the Claude pipeline.
 
@@ -37,8 +37,8 @@ Draft key `AAQkAGI2eR1EHGFOS-FtIMpvWThiBx3HVDyiQkvpfbitcw4svNfQLFqPzOc2_hGy=`, p
 
 | Interaction | p50 | p95 |
 |---|---|---|
-| Triage open (T to overlay painted) | 32 ms | 34 ms |
-| Draft panel open (click to draft painted, cached) | 44 ms | 69 ms |
+| Triage open (T to overlay painted) | 8 ms | 17 ms |
+| Draft panel open (click to draft painted, cached) | 205 ms | 304 ms |
 
 ## Notes
 

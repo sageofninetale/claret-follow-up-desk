@@ -252,19 +252,19 @@ try {
     const input = page.locator("label").filter({ hasText: "Awaiting reply: follow up after" }).locator("input");
     const v0 = Number(await input.inputValue());
     const fp = (s) => JSON.stringify(s.items.map((i) => [i.key, i.due, i.action]));
-    const before = fp(await api("/api/state"));
+    const before = fp(await page.evaluate(() => fetch("/api/state", { cache: "no-store" }).then((r) => r.json())));
     await input.fill(String(v0 + 3));
     const resp = page.waitForResponse((r) => r.url().includes("/api/state") && r.request().method() === "GET");
     await page.getByRole("button", { name: "Save and recompute" }).click();
     await resp;
     await page.getByText("Saved. Actions recomputed.").waitFor();
-    const mid = await api("/api/state");
+    const mid = await page.evaluate(() => fetch("/api/state", { cache: "no-store" }).then((r) => r.json()));
     ok(mid.settings.followUpWorkingDays === v0 + 3, "setting not saved");
     const changed = fp(mid) !== before;
     ok(changed, "items did not change after the rule change");
     await page.getByRole("button", { name: "Reset to brief defaults" }).click();
     await page.waitForTimeout(800);
-    const after = await api("/api/state");
+    const after = await page.evaluate(() => fetch("/api/state", { cache: "no-store" }).then((r) => r.json()));
     ok(after.settings.followUpWorkingDays === after.defaults.followUpWorkingDays, "reset did not restore default");
     ok(fp(after) === before || JSON.stringify(origSettings) !== JSON.stringify(after.defaults), "items not back to original after reset");
     return `follow-up days ${v0} to ${v0 + 3}: due dates/actions recomputed; reset to ${after.settings.followUpWorkingDays}`;
@@ -280,7 +280,7 @@ try {
   });
 } finally {
   // Restore settings if the run changed them and did not reset.
-  try { const s = await api("/api/state"); if (JSON.stringify(s.settings) !== JSON.stringify(origSettings)) await api("/api/state", { op: "settings", settings: origSettings, by: "uat" }); } catch {}
+  try { const s = await page.evaluate(() => fetch("/api/state", { cache: "no-store" }).then((r) => r.json())); if (JSON.stringify(s.settings) !== JSON.stringify(origSettings)) await api("/api/state", { op: "settings", settings: origSettings, by: "uat" }); } catch {}
   await browser.close();
 }
 
